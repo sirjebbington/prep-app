@@ -4,6 +4,7 @@ import ReactMarkdown from 'react-markdown';
 import remarkGfm from 'remark-gfm';
 import { api } from '../api/client';
 import type { CategoryCode, SyllabusTreeNodeOut } from '../api/types';
+import { InfoTip } from '../components/InfoTip';
 import { useActiveExam } from '../context/ExamContext';
 import { formatPaperCode } from '../lib/format';
 import { getCategory, getSkillChecklist, setSkillChecklist } from '../lib/prefs';
@@ -214,8 +215,13 @@ export function GuidePage() {
         className="rounded-2xl bg-white dark:bg-stone-900 border border-stone-200/90 dark:border-stone-800 p-5 sm:p-6 space-y-5 shadow-sm"
       >
         <div className="flex flex-wrap items-center justify-between gap-2">
-          <h2 className="text-lg font-bold text-stone-900 dark:text-stone-100">
-            Exam Pattern &amp; Qualifying Rules
+          <h2 className="text-lg font-bold text-stone-900 dark:text-stone-100 inline-flex items-center gap-1.5">
+            <span>Exam Pattern &amp; Qualifying Rules</span>
+            <InfoTip
+              title="Exam Pattern & Qualifying Rules"
+              align="left"
+              text="OPSC ASO merit is calculated on 400 written marks (Papers I–III) with −0.25 negative marking. Paper IV Computer Skill Test is qualifying only (40% = 20/50 marks)."
+            />
           </h2>
           <div className="flex flex-wrap gap-2 text-xs">
             <span className="px-2.5 py-1 rounded-full bg-teal-50 dark:bg-teal-950/60 text-teal-800 dark:text-teal-300 font-semibold border border-teal-200/80 dark:border-teal-800">
@@ -286,8 +292,13 @@ export function GuidePage() {
           {Object.keys(sectionalPctMap).length > 0 && (
             <div className="rounded-xl bg-cream-50 dark:bg-stone-800/50 border border-stone-200/80 dark:border-stone-800 p-4 space-y-2.5">
               <div className="flex items-center justify-between">
-                <h3 className="text-sm font-bold text-stone-900 dark:text-stone-100">
-                  Sectional Qualifying Minimums
+                <h3 className="text-sm font-bold text-stone-900 dark:text-stone-100 inline-flex items-center gap-1.5">
+                  <span>Sectional Qualifying Minimums</span>
+                  <InfoTip
+                    title="Sectional Cutoffs"
+                    align="left"
+                    text="You must clear your category's qualifying percentage in EVERY written paper individually after negative marking (e.g., UR/SEBC requires ≥35/100 in P-I & P-II and ≥70/200 in P-III)."
+                  />
                 </h3>
                 <span className="text-xs text-teal-700 dark:text-teal-400 font-semibold">
                   Category: {category}
@@ -344,8 +355,13 @@ export function GuidePage() {
         className="rounded-2xl bg-white dark:bg-stone-900 border border-stone-200/90 dark:border-stone-800 p-5 sm:p-6 space-y-5 shadow-sm"
       >
         <div>
-          <h2 className="text-lg font-bold text-stone-900 dark:text-stone-100">
-            Interactive Negative-Marking Calculator (−{nm})
+          <h2 className="text-lg font-bold text-stone-900 dark:text-stone-100 inline-flex items-center gap-1.5">
+            <span>Interactive Negative-Marking Calculator (−{nm})</span>
+            <InfoTip
+              title="Negative-Marking & EV Calculator"
+              align="left"
+              text="Use the sliders to compute net marks (Right − 0.25 × Wrong) and test when guessing pays off. At −0.25, 20% accuracy is break-even and a true 50-50 yields +0.375 marks/question."
+            />
           </h2>
           <p className="text-xs sm:text-sm text-stone-500 dark:text-stone-400 mt-0.5">
             Model net scores, compare elimination expected value, and check your personal guessing
@@ -548,8 +564,13 @@ export function GuidePage() {
       >
         <div className="flex flex-wrap items-center justify-between gap-2">
           <div>
-            <h2 className="text-lg font-bold text-stone-900 dark:text-stone-100">
-              Syllabus Checklist &amp; Mastery
+            <h2 className="text-lg font-bold text-stone-900 dark:text-stone-100 inline-flex items-center gap-1.5">
+              <span>Syllabus Checklist &amp; Mastery</span>
+              <InfoTip
+                title="Syllabus Mastery %"
+                align="left"
+                text="Mastery % tracks published flashcards in each topic that have reached FSRS Review state with ≥7 days stability. Click Cards or PYQs on any topic to drill it directly."
+              />
             </h2>
             <p className="text-xs text-stone-500 dark:text-stone-400">
               English &amp; Odia (ଓଡ଼ିଆ) topic hierarchy with live flashcard mastery and PYQ counts.
@@ -827,8 +848,13 @@ export function GuidePage() {
           <section className="rounded-2xl bg-white dark:bg-stone-900 border border-stone-200/90 dark:border-stone-800 p-5 sm:p-6 space-y-4 shadow-sm">
             <div className="flex items-center justify-between gap-2">
               <div>
-                <h2 className="text-lg font-bold text-stone-900 dark:text-stone-100">
-                  Paper IV Computer Skill Test Checklist
+                <h2 className="text-lg font-bold text-stone-900 dark:text-stone-100 inline-flex items-center gap-1.5">
+                  <span>Paper IV Computer Skill Test Checklist</span>
+                  <InfoTip
+                    title="Paper IV Practical Checklist"
+                    align="left"
+                    text="Interactive hands-on checklist covering MS Windows, Word, Excel, PowerPoint, Access & Internet tasks for the 50-mark, 60-minute practical test. Checked items save automatically on your device."
+                  />
                 </h2>
                 <p className="text-xs text-stone-500 dark:text-stone-400">
                   Saved locally on this device · Hands-on practical readiness

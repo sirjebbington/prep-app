@@ -195,6 +195,10 @@
             {
               "title": "Hands-on MS Office Suite (Windows, Word, Excel, PowerPoint, Access)",
               "note": "Timed 60-minute practical drills replicating the 5-task OPSC Skill Test format."
+            },
+            {
+              "title": "MS Windows Practical Guide",
+              "note": "Master File Explorer shortcuts (Win+E, F2, Ctrl+Shift+N), ZIP archives, Task Manager, and Control Panel."
             }
           ]
         }
@@ -203,49 +207,55 @@
         {
           "area": "MS Windows",
           "items": [
-            "Create nested folders, copy/move/rename files, and compress/extract ZIP archives",
-            "Use File Explorer search, file properties, Control Panel / Settings, and Task Manager",
-            "Take screenshots, manage desktop shortcuts, and configure print/display settings"
+            "Create nested folders (Ctrl+Shift+N), copy/move/rename (F2) files, and compress/extract ZIP archives",
+            "Use File Explorer search filters, file properties, Control Panel / Settings, and Task Manager (Ctrl+Shift+Esc)",
+            "Take screenshots (Win+Shift+S), manage desktop shortcuts, and configure print/display settings",
+            "Restore files from Recycle Bin vs permanent delete (Shift+Delete) and switch windows (Alt+Tab)"
           ]
         },
         {
           "area": "MS Word",
           "items": [
-            "Format official letters/notices with exact margins, line spacing, headers, footers, and page numbers",
-            "Create and style tables (merge/split cells, borders, shading, auto-fit, sorting)",
-            "Apply bullets/numbering, Find & Replace, Drop Cap, Watermark, and Columns",
-            "Execute Mail Merge (letter + recipient table) cleanly"
+            "Format official letters/notices with exact margins, line spacing (1.15/1.5), headers, footers, and page numbers",
+            "Create and style tables (merge/split cells, borders, shading, auto-fit, sorting, repeat header row)",
+            "Apply bullets/numbering, Find & Replace (Ctrl+H), Drop Cap, Watermark, Page Borders, and multi-column layout",
+            "Execute Mail Merge (main letter document + Excel/table recipient list + merge fields + finish & merge)",
+            "Insert Page Break (Ctrl+Enter), Section Breaks, Hyperlinks (Ctrl+K), Footnotes, and Export to PDF"
           ]
         },
         {
           "area": "MS Excel",
           "items": [
-            "Write formulas using SUM, AVERAGE, COUNT, MIN, MAX, IF, COUNTIF, SUMIF, and VLOOKUP",
-            "Use relative vs absolute cell references ($A$1 toggled via F4)",
-            "Sort, auto-filter, apply conditional formatting, and freeze panes",
-            "Create formatted Bar, Column, Line, and Pie charts with titles and data labels"
+            "Write formulas using SUM, AVERAGE, COUNT, COUNTA, MIN, MAX, IF, AND/OR, COUNTIF, SUMIF, and VLOOKUP",
+            "Use relative vs mixed vs absolute cell references ($A$1 toggled via F4)",
+            "Sort multi-column tables, apply AutoFilter (Ctrl+Shift+L), Conditional Formatting, and Freeze Panes",
+            "Format numbers as Currency (₹), Percentage (%), Date, Wrap Text, and Merge & Center headers",
+            "Create formatted Bar, Column, Line, and Pie charts with chart title, axis labels, legend, and data labels"
           ]
         },
         {
           "area": "MS PowerPoint",
           "items": [
-            "Build a 5-slide structured presentation with consistent theme, layouts, and Slide Master",
-            "Insert tables, SmartArt, charts, images, and slide numbers/footers",
-            "Apply clean slide transitions and entrance animations with timing"
+            "Build a 5-slide structured presentation with consistent theme, layouts, New Slide (Ctrl+M), and Slide Master",
+            "Insert tables, SmartArt, charts, images, Action Buttons, and slide numbers/date footers",
+            "Apply clean slide transitions and entrance/emphasis animations with Rehearse Timings",
+            "Run slideshow from beginning (F5) or current slide (Shift+F5) and print Handouts (4/6 slides per page)"
           ]
         },
         {
           "area": "MS Access",
           "items": [
-            "Create a database table in Design View with primary key and proper data types",
-            "Enter records, build Select Queries with criteria/sorting, and generate Forms and Reports"
+            "Create a database table in Design View with Primary Key, proper Data Types (Short Text, Number, Date/Time, Currency, AutoNumber), and Field Properties",
+            "Establish One-to-Many table relationships with Referential Integrity",
+            "Enter records, build Select Queries with criteria (=, >, LIKE, BETWEEN) and sorting, and generate Forms and Reports"
           ]
         },
         {
           "area": "Internet & Email Usage",
           "items": [
-            "Compose formal email with To, CC, BCC, subject, signature, and file attachments",
-            "Use browser bookmarks, downloads, PDF export, and safe search operators"
+            "Compose formal email with To, CC, BCC, subject line, professional signature, and PDF/Office file attachments",
+            "Use browser bookmarks (Ctrl+D), downloads (Ctrl+J), incognito mode, PDF print/save, and safe search operators",
+            "Verify HTTPS padlock, distinguish phishing URLs, and manage browser cache/history cleanly"
           ]
         }
       ]
@@ -630,6 +640,62 @@
       "source_type": "search_query",
       "url_or_query": "ISRO launch",
       "default_topic_id": "p1-sci-space",
+      "is_current_affairs": true,
+      "enabled": true
+    },
+    {
+      "name": "Indian Express Explained",
+      "source_type": "rss",
+      "url_or_query": "https://indianexpress.com/section/explained/feed/",
+      "default_topic_id": "p1-ca-national",
+      "is_current_affairs": true,
+      "enabled": true
+    },
+    {
+      "name": "Odisha Economic Survey & Budget",
+      "source_type": "search_query",
+      "url_or_query": "Odisha budget economic survey",
+      "default_topic_id": "p1-odisha-econ",
+      "is_current_affairs": true,
+      "enabled": true
+    },
+    {
+      "name": "Supreme Court Constitutional Judgments",
+      "source_type": "search_query",
+      "url_or_query": "Supreme Court India constitution bench judgment",
+      "default_topic_id": "p1-polity-judiciary",
+      "is_current_affairs": true,
+      "enabled": true
+    },
+    {
+      "name": "India Environment & Ramsar Wetlands",
+      "source_type": "search_query",
+      "url_or_query": "India Ramsar wetland wildlife sanctuary environment ministry",
+      "default_topic_id": "p1-env-bio",
+      "is_current_affairs": true,
+      "enabled": true
+    },
+    {
+      "name": "India Sports & National Awards",
+      "source_type": "search_query",
+      "url_or_query": "India Padma awards National Sports awards championship",
+      "default_topic_id": "p1-ca-sports",
+      "is_current_affairs": true,
+      "enabled": true
+    },
+    {
+      "name": "International Summits (G20, BRICS, UN, ASEAN)",
+      "source_type": "search_query",
+      "url_or_query": "India G20 BRICS ASEAN UN summit",
+      "default_topic_id": "p1-ca-intl",
+      "is_current_affairs": true,
+      "enabled": true
+    },
+    {
+      "name": "DRDO Missile & Defence Tech Tests",
+      "source_type": "search_query",
+      "url_or_query": "DRDO missile test Chandipur Odisha",
+      "default_topic_id": "p1-def-tech",
       "is_current_affairs": true,
       "enabled": true
     }

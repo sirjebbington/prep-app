@@ -1,6 +1,7 @@
 import type { CardOut, ConfidenceLevel, RatingValue } from '../api/types';
 import { hasCloze, renderClozeSegments } from '../lib/cloze';
 import { formatPaperCode } from '../lib/format';
+import { InfoTip } from './InfoTip';
 
 interface CardViewProps {
   card: CardOut;
@@ -162,8 +163,13 @@ export function CardView({
             {!revealed && (
               <div className="space-y-2">
                 <div className="flex items-center justify-between text-xs text-stone-500 dark:text-stone-400">
-                  <span className="font-semibold uppercase tracking-wide">
-                    Exam-Confidence Mode
+                  <span className="font-semibold uppercase tracking-wide inline-flex items-center gap-1.5">
+                    <span>Exam-Confidence Mode</span>
+                    <InfoTip
+                      title="Exam-Confidence Mode"
+                      align="left"
+                      text="Tag your certainty before checking: Sure (confident), 50-50 (eliminated 2 options → +0.375 expected marks at −0.25), Guess (low certainty), or Skip (0 marks). Your real net score is tracked in Stats."
+                    />
                   </span>
                   <span>+1.00 right · −{negativeMarking} wrong</span>
                 </div>

@@ -13,6 +13,7 @@ import type {
   SyllabusTreeNodeOut,
 } from '../api/types';
 import { CardView } from '../components/CardView';
+import { InfoTip } from '../components/InfoTip';
 import { useActiveExam } from '../context/ExamContext';
 import { useHotkeys } from '../hooks/useHotkeys';
 import { makeClientReviewId } from '../lib/format';
@@ -276,6 +277,18 @@ export function CardsPage() {
     setRevealed(true);
   }, [currentCard, revealed]);
 
+  const goToCard = useCallback(
+    (nextIndex: number) => {
+      if (nextIndex < 0 || nextIndex >= cards.length) return;
+      setCurrentIndex(nextIndex);
+      setRevealed(false);
+      setSelectedOption(null);
+      setConfidence(null);
+      cardShownAtRef.current = Date.now();
+    },
+    [cards.length]
+  );
+
   const handleToggleBookmark = useCallback(async () => {
     if (!currentCard) return;
     const cardId = currentCard.id;
@@ -439,6 +452,12 @@ export function CardsPage() {
       b: () => {
         if (currentCard) void handleToggleBookmark();
       },
+      ArrowLeft: () => {
+        if (currentIndex > 0) goToCard(currentIndex - 1);
+      },
+      ArrowRight: () => {
+        if (currentIndex < cards.length - 1) goToCard(currentIndex + 1);
+      },
     },
     Boolean(currentCard)
   );
@@ -504,29 +523,36 @@ export function CardsPage() {
 
         <div className="flex items-center gap-2">
           {/* Mode Segmented Toggle */}
-          <div className="inline-flex rounded-xl bg-stone-200/70 dark:bg-stone-800 p-1">
-            <button
-              type="button"
-              onClick={() => updateFilter({ mode: 'due' })}
-              className={`min-h-[36px] px-3.5 rounded-lg text-xs font-semibold transition-all ${
-                mode === 'due'
-                  ? 'bg-white dark:bg-stone-900 text-teal-800 dark:text-teal-300 shadow-sm'
-                  : 'text-stone-600 dark:text-stone-400'
-              }`}
-            >
-              Due
-            </button>
-            <button
-              type="button"
-              onClick={() => updateFilter({ mode: 'all' })}
-              className={`min-h-[36px] px-3.5 rounded-lg text-xs font-semibold transition-all ${
-                mode === 'all'
-                  ? 'bg-white dark:bg-stone-900 text-teal-800 dark:text-teal-300 shadow-sm'
-                  : 'text-stone-600 dark:text-stone-400'
-              }`}
-            >
-              All
-            </button>
+          <div className="inline-flex items-center gap-1.5">
+            <div className="inline-flex rounded-xl bg-stone-200/70 dark:bg-stone-800 p-1">
+              <button
+                type="button"
+                onClick={() => updateFilter({ mode: 'due' })}
+                className={`min-h-[36px] px-3.5 rounded-lg text-xs font-semibold transition-all ${
+                  mode === 'due'
+                    ? 'bg-white dark:bg-stone-900 text-teal-800 dark:text-teal-300 shadow-sm'
+                    : 'text-stone-600 dark:text-stone-400'
+                }`}
+              >
+                Due
+              </button>
+              <button
+                type="button"
+                onClick={() => updateFilter({ mode: 'all' })}
+                className={`min-h-[36px] px-3.5 rounded-lg text-xs font-semibold transition-all ${
+                  mode === 'all'
+                    ? 'bg-white dark:bg-stone-900 text-teal-800 dark:text-teal-300 shadow-sm'
+                    : 'text-stone-600 dark:text-stone-400'
+                }`}
+              >
+                All
+              </button>
+            </div>
+            <InfoTip
+              title="Due vs All Mode"
+              align="right"
+              text="Due shows cards scheduled by FSRS for today plus your daily new-card cap in a 60% Static / 40% Current Affairs mix. All lets you browse every matching card in the deck freely using Previous / Next."
+            />
           </div>
 
           <button
@@ -550,6 +576,16 @@ export function CardsPage() {
           filtersOpen ? 'block' : 'hidden md:block'
         } rounded-2xl bg-white dark:bg-stone-900 border border-stone-200/90 dark:border-stone-800 p-4 space-y-3 shadow-sm`}
       >
+        <div className="flex items-center justify-between gap-2">
+          <span className="text-[11px] font-semibold uppercase tracking-wide text-stone-500 dark:text-stone-400 inline-flex items-center gap-1.5">
+            <span>Syllabus Scope</span>
+            <InfoTip
+              title="Syllabus Filters"
+              align="left"
+              text="Narrow your flashcard deck to a specific OPSC ASO Paper, Subject, or Topic (including Odia grammar and Paper IV Computer practicals)."
+            />
+          </span>
+        </div>
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
           <select
             aria-label="Filter by Paper"
@@ -608,8 +644,13 @@ export function CardsPage() {
         <div className="flex flex-wrap items-center justify-between gap-2.5 pt-1">
           {/* Current Affairs Chips */}
           <div className="flex items-center gap-1.5 flex-wrap">
-            <span className="text-[11px] font-semibold uppercase tracking-wide text-stone-500 dark:text-stone-400 mr-1">
-              CA:
+            <span className="text-[11px] font-semibold uppercase tracking-wide text-stone-500 dark:text-stone-400 mr-1 inline-flex items-center gap-1">
+              <span>CA:</span>
+              <InfoTip
+                title="Current Affairs Window"
+                align="left"
+                text="Filter to Current Affairs cards tagged within the last 3, 6, or 12 months. Choose All to study both Static GK and Current Affairs together."
+              />
             </span>
             {CA_CHIPS.map((chip) => {
               const active = caMonths === chip.value;
@@ -632,46 +673,65 @@ export function CardsPage() {
 
           {/* Toggle Pills */}
           <div className="flex items-center gap-1.5 flex-wrap">
-            <button
-              type="button"
-              onClick={() => updateFilter({ pyq_only: pyqOnly ? null : '1' })}
-              className={`min-h-[34px] px-3 rounded-lg text-xs font-semibold border transition-colors ${
-                pyqOnly
-                  ? 'bg-teal-700 text-white border-teal-700'
-                  : 'bg-cream-50 dark:bg-stone-800 border-stone-200 dark:border-stone-700 text-stone-700 dark:text-stone-300'
-              }`}
-            >
-              PYQ-only
-            </button>
+            <div className="inline-flex items-center gap-1">
+              <button
+                type="button"
+                onClick={() => updateFilter({ pyq_only: pyqOnly ? null : '1' })}
+                className={`min-h-[34px] px-3 rounded-lg text-xs font-semibold border transition-colors ${
+                  pyqOnly
+                    ? 'bg-teal-700 text-white border-teal-700'
+                    : 'bg-cream-50 dark:bg-stone-800 border-stone-200 dark:border-stone-700 text-stone-700 dark:text-stone-300'
+                }`}
+              >
+                PYQ-only
+              </button>
+              <InfoTip
+                title="PYQ-Only Deck"
+                text="Show only flashcards you converted from Previous Year Questions using 'Send to Flashcards'."
+              />
+            </div>
 
-            <button
-              type="button"
-              onClick={() =>
-                updateFilter({
-                  leech: leech ? null : '1',
-                  mode: !leech ? 'all' : mode,
-                })
-              }
-              className={`min-h-[34px] px-3 rounded-lg text-xs font-semibold border transition-colors ${
-                leech
-                  ? 'bg-rose-600 text-white border-rose-600'
-                  : 'bg-cream-50 dark:bg-stone-800 border-stone-200 dark:border-stone-700 text-stone-700 dark:text-stone-300'
-              }`}
-            >
-              Leech Deck
-            </button>
+            <div className="inline-flex items-center gap-1">
+              <button
+                type="button"
+                onClick={() =>
+                  updateFilter({
+                    leech: leech ? null : '1',
+                    mode: !leech ? 'all' : mode,
+                  })
+                }
+                className={`min-h-[34px] px-3 rounded-lg text-xs font-semibold border transition-colors ${
+                  leech
+                    ? 'bg-rose-600 text-white border-rose-600'
+                    : 'bg-cream-50 dark:bg-stone-800 border-stone-200 dark:border-stone-700 text-stone-700 dark:text-stone-300'
+                }`}
+              >
+                Leech Deck
+              </button>
+              <InfoTip
+                title="Leech / Confusion Deck"
+                text="Auto-flags cards where you pressed 'Again' 4 or more times so you can drill stubborn confusion points."
+              />
+            </div>
 
-            <button
-              type="button"
-              onClick={() => updateFilter({ bookmarked: bookmarked ? null : '1' })}
-              className={`min-h-[34px] px-3 rounded-lg text-xs font-semibold border transition-colors ${
-                bookmarked
-                  ? 'bg-amber-600 text-white border-amber-600'
-                  : 'bg-cream-50 dark:bg-stone-800 border-stone-200 dark:border-stone-700 text-stone-700 dark:text-stone-300'
-              }`}
-            >
-              Bookmarked
-            </button>
+            <div className="inline-flex items-center gap-1">
+              <button
+                type="button"
+                onClick={() => updateFilter({ bookmarked: bookmarked ? null : '1' })}
+                className={`min-h-[34px] px-3 rounded-lg text-xs font-semibold border transition-colors ${
+                  bookmarked
+                    ? 'bg-amber-600 text-white border-amber-600'
+                    : 'bg-cream-50 dark:bg-stone-800 border-stone-200 dark:border-stone-700 text-stone-700 dark:text-stone-300'
+                }`}
+              >
+                Bookmarked
+              </button>
+              <InfoTip
+                title="Bookmarked Cards"
+                align="right"
+                text="Shows only cards you starred using the bookmark button or the 'B' keyboard shortcut."
+              />
+            </div>
 
             {activeFilterCount > 0 && (
               <button
@@ -756,6 +816,15 @@ export function CardsPage() {
             </p>
           </div>
           <div className="flex flex-wrap items-center justify-center gap-2.5 pt-2">
+            {cards.length > 0 && currentIndex >= cards.length && (
+              <button
+                type="button"
+                onClick={() => goToCard(cards.length - 1)}
+                className="min-h-[44px] px-4 rounded-xl text-sm font-semibold border border-stone-200 dark:border-stone-700 text-stone-700 dark:text-stone-200 hover:bg-stone-100 dark:hover:bg-stone-800"
+              >
+                ← Back to Last Card
+              </button>
+            )}
             <button
               type="button"
               onClick={() => {
@@ -778,13 +847,20 @@ export function CardsPage() {
         </div>
       ) : (
         <div className="space-y-4">
-          {/* Progress bar */}
-          <div className="flex items-center justify-between text-xs text-stone-500 dark:text-stone-400 px-1">
-            <span>
-              Card <strong>{currentIndex + 1}</strong> of <strong>{cards.length}</strong>
-            </span>
+          {/* Progress bar + Prev / Next Navigation */}
+          <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-stone-500 dark:text-stone-400 px-1">
+            <div className="flex items-center gap-2">
+              <span>
+                Card <strong>{currentIndex + 1}</strong> of <strong>{cards.length}</strong>
+              </span>
+              <InfoTip
+                title="Card Navigation"
+                align="left"
+                text="Use Previous and Next (or Left/Right arrow keys) to browse cards freely without rating, or rate Again / Hard / Good / Easy after revealing to schedule via FSRS."
+              />
+            </div>
             <span className="hidden sm:inline">
-              Shortcuts: Space flip · 1–4 rate · B bookmark
+              Shortcuts: Space flip · ←/→ prev/next · 1–4 rate · B bookmark
             </span>
           </div>
           <div className="h-1.5 rounded-full bg-stone-200 dark:bg-stone-800 overflow-hidden">
@@ -818,41 +894,74 @@ export function CardsPage() {
             />
           </div>
 
+          {/* Previous / Next Card Navigation Bar */}
+          <div className="flex items-center justify-between gap-3">
+            <button
+              type="button"
+              disabled={currentIndex <= 0}
+              onClick={() => goToCard(currentIndex - 1)}
+              className="min-h-[44px] px-4 sm:px-5 rounded-xl text-sm font-semibold border border-stone-200 dark:border-stone-700 bg-white dark:bg-stone-900 text-stone-800 dark:text-stone-100 hover:bg-stone-50 dark:hover:bg-stone-800 disabled:opacity-40 transition-colors"
+            >
+              ← Previous
+            </button>
+            <span className="text-xs font-medium text-stone-500 dark:text-stone-400">
+              {currentIndex + 1} / {cards.length}
+            </span>
+            <button
+              type="button"
+              disabled={currentIndex >= cards.length - 1}
+              onClick={() => goToCard(currentIndex + 1)}
+              className="min-h-[44px] px-4 sm:px-5 rounded-xl text-sm font-semibold border border-stone-200 dark:border-stone-700 bg-white dark:bg-stone-900 text-stone-800 dark:text-stone-100 hover:bg-stone-50 dark:hover:bg-stone-800 disabled:opacity-40 transition-colors"
+            >
+              Next →
+            </button>
+          </div>
+
           {/* FSRS Rating Bar — pinned above mobile bottom nav when revealed, static on md+ */}
           {revealed && (
             <div className="fixed bottom-16 inset-x-0 z-20 px-4 py-2.5 bg-cream-100/95 dark:bg-stone-950/95 backdrop-blur-md border-t border-stone-200 dark:border-stone-800 md:static md:p-0 md:bg-transparent md:dark:bg-transparent md:border-none md:backdrop-blur-none">
-              <div className="max-w-3xl mx-auto grid grid-cols-4 gap-2 sm:gap-3">
-                {RATING_BUTTONS.map((btn) => {
-                  const isSuggested =
-                    isCurrentMcq && computedMcqOutcome.suggestedRating === btn.rating;
-                  return (
-                    <button
-                      key={btn.rating}
-                      type="button"
-                      disabled={submittingRating}
-                      onClick={() => {
-                        void handleRate(btn.rating);
-                      }}
-                      className={`min-h-[48px] px-2 py-2 rounded-xl border font-semibold text-xs sm:text-sm flex flex-col items-center justify-center transition-all active:scale-95 disabled:opacity-50 ${
-                        btn.baseClass
-                      } ${
-                        isSuggested
-                          ? 'ring-2 ring-teal-600 dark:ring-teal-400 shadow-sm'
-                          : ''
-                      }`}
-                    >
-                      <span className="flex items-center gap-1">
-                        <span className="font-mono text-[11px] opacity-70">{btn.keyHint}</span>
-                        <span>{btn.label}</span>
-                      </span>
-                      {isSuggested && (
-                        <span className="text-[10px] font-medium opacity-80 leading-none mt-0.5">
-                          Suggested
+              <div className="max-w-3xl mx-auto space-y-2">
+                <div className="hidden md:flex items-center gap-1.5 text-xs text-stone-500 dark:text-stone-400">
+                  <span className="font-semibold uppercase tracking-wide">Rate Recall (FSRS)</span>
+                  <InfoTip
+                    title="FSRS Recall Ratings"
+                    align="left"
+                    text="1 Again = forgot (short relearn step, adds a lapse); 2 Hard = recalled with effort; 3 Good = solid recall (ideal); 4 Easy = effortless (longer interval, capped before your exam date)."
+                  />
+                </div>
+                <div className="grid grid-cols-4 gap-2 sm:gap-3">
+                  {RATING_BUTTONS.map((btn) => {
+                    const isSuggested =
+                      isCurrentMcq && computedMcqOutcome.suggestedRating === btn.rating;
+                    return (
+                      <button
+                        key={btn.rating}
+                        type="button"
+                        disabled={submittingRating}
+                        onClick={() => {
+                          void handleRate(btn.rating);
+                        }}
+                        className={`min-h-[48px] px-2 py-2 rounded-xl border font-semibold text-xs sm:text-sm flex flex-col items-center justify-center transition-all active:scale-95 disabled:opacity-50 ${
+                          btn.baseClass
+                        } ${
+                          isSuggested
+                            ? 'ring-2 ring-teal-600 dark:ring-teal-400 shadow-sm'
+                            : ''
+                        }`}
+                      >
+                        <span className="flex items-center gap-1">
+                          <span className="font-mono text-[11px] opacity-70">{btn.keyHint}</span>
+                          <span>{btn.label}</span>
                         </span>
-                      )}
-                    </button>
-                  );
-                })}
+                        {isSuggested && (
+                          <span className="text-[10px] font-medium opacity-80 leading-none mt-0.5">
+                            Suggested
+                          </span>
+                        )}
+                      </button>
+                    );
+                  })}
+                </div>
               </div>
             </div>
           )}

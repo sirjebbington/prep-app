@@ -10,6 +10,7 @@ import {
   setCategory,
   setSidebarCollapsed,
 } from '../lib/prefs';
+import { InfoTip } from './InfoTip';
 import { SyncPill } from './SyncPill';
 import { ThemeToggle } from './ThemeToggle';
 
@@ -182,12 +183,19 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         <div className="p-3 border-t border-stone-100 dark:border-stone-800 space-y-2.5">
           {!collapsed && (
             <div className="space-y-1">
-              <label
-                htmlFor="sidebar-category"
-                className="block text-[11px] font-semibold uppercase tracking-wider text-stone-500 dark:text-stone-400"
-              >
-                Qualifying Category
-              </label>
+              <div className="flex items-center gap-1.5">
+                <label
+                  htmlFor="sidebar-category"
+                  className="block text-[11px] font-semibold uppercase tracking-wider text-stone-500 dark:text-stone-400"
+                >
+                  Qualifying Category
+                </label>
+                <InfoTip
+                  title="Sectional Qualifying Category"
+                  align="left"
+                  text="Highlights your category's per-paper qualifying minimum in Mocks and Prep Guide (OPSC ASO: UR/SEBC 35%, SC/ST 30%, PwD 28%)."
+                />
+              </div>
               <select
                 id="sidebar-category"
                 value={category}
@@ -204,7 +212,16 @@ export function AppShell({ children }: { children: React.ReactNode }) {
           )}
 
           <div className={`flex items-center ${collapsed ? 'flex-col gap-2' : 'justify-between gap-2'}`}>
-            <SyncPill compact={collapsed} />
+            <div className="inline-flex items-center gap-1.5">
+              <SyncPill compact={collapsed} />
+              {!collapsed && (
+                <InfoTip
+                  title="Offline PWA Sync"
+                  align="left"
+                  text="Today's study plan and due flashcards are cached in IndexedDB. Reviews taken offline queue locally and flush automatically on reconnect."
+                />
+              )}
+            </div>
             <ThemeToggle />
           </div>
         </div>

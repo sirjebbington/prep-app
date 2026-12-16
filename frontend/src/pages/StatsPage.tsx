@@ -3,6 +3,7 @@ import { Link, useNavigate } from 'react-router-dom';
 import { api } from '../api/client';
 import type { CategoryCode, ConfidenceLevel, DashboardStatsOut } from '../api/types';
 import { useAuth } from '../auth/AuthContext';
+import { InfoTip } from '../components/InfoTip';
 import { PhaseBadge } from '../components/PhaseBadge';
 import { SimpleBarChart } from '../components/SimpleBarChart';
 import { ThemeToggle } from '../components/ThemeToggle';
@@ -116,8 +117,13 @@ export function StatsPage() {
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
             {/* Countdown */}
             <div className="rounded-2xl bg-white dark:bg-stone-900 border border-stone-200/90 dark:border-stone-800 p-4 shadow-sm">
-              <div className="text-xs font-semibold uppercase tracking-wide text-stone-500 dark:text-stone-400">
-                Countdown
+              <div className="text-xs font-semibold uppercase tracking-wide text-stone-500 dark:text-stone-400 inline-flex items-center gap-1.5">
+                <span>Countdown</span>
+                <InfoTip
+                  title="Exam Countdown"
+                  align="left"
+                  text="Days left until your active study plan's target exam date (IST). FSRS also uses this date to cap maximum flashcard intervals."
+                />
               </div>
               <div className="text-2xl sm:text-3xl font-bold text-teal-700 dark:text-teal-400 mt-1">
                 {stats.days_left !== null ? `${stats.days_left}d` : '—'}
@@ -129,8 +135,12 @@ export function StatsPage() {
 
             {/* Study Streak */}
             <div className="rounded-2xl bg-white dark:bg-stone-900 border border-stone-200/90 dark:border-stone-800 p-4 shadow-sm">
-              <div className="text-xs font-semibold uppercase tracking-wide text-stone-500 dark:text-stone-400">
-                Study Streak
+              <div className="text-xs font-semibold uppercase tracking-wide text-stone-500 dark:text-stone-400 inline-flex items-center gap-1.5">
+                <span>Study Streak</span>
+                <InfoTip
+                  title="Study Streak"
+                  text="Consecutive days (Asia/Kolkata timezone) where you reviewed at least one flashcard, completed a study task, or logged study minutes."
+                />
               </div>
               <div className="text-2xl sm:text-3xl font-bold text-amber-600 dark:text-amber-400 mt-1">
                 {stats.streak_days} {stats.streak_days === 1 ? 'day' : 'days'}
@@ -172,8 +182,13 @@ export function StatsPage() {
 
             {/* Card Inventory */}
             <div className="rounded-2xl bg-white dark:bg-stone-900 border border-stone-200/90 dark:border-stone-800 p-4 shadow-sm">
-              <div className="text-xs font-semibold uppercase tracking-wide text-stone-500 dark:text-stone-400">
-                Card Inventory
+              <div className="text-xs font-semibold uppercase tracking-wide text-stone-500 dark:text-stone-400 inline-flex items-center gap-1.5">
+                <span>Card Inventory</span>
+                <InfoTip
+                  title="Card Inventory"
+                  align="right"
+                  text="Due = previously studied cards ready for review now; New = unseen cards; Leeches = cards lapsed 4+ times."
+                />
               </div>
               <div className="text-2xl sm:text-3xl font-bold text-stone-900 dark:text-stone-100 mt-1">
                 {stats.cards.due_now} <span className="text-sm font-normal text-stone-400">due</span>
@@ -190,8 +205,13 @@ export function StatsPage() {
           {/* Paper Coverage + 14-day Review Chart */}
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-5">
             <section className="lg:col-span-5 rounded-2xl bg-white dark:bg-stone-900 border border-stone-200/90 dark:border-stone-800 p-5 space-y-4 shadow-sm">
-              <h2 className="text-base font-bold text-stone-900 dark:text-stone-100">
-                Paper-wise Coverage
+              <h2 className="text-base font-bold text-stone-900 dark:text-stone-100 inline-flex items-center gap-1.5">
+                <span>Paper-wise Coverage</span>
+                <InfoTip
+                  title="Paper-wise Coverage"
+                  align="left"
+                  text="Shows completed topic study minutes vs total planned topic minutes in your active study plan (or share of reviewed topics when no plan is active)."
+                />
               </h2>
               {stats.paper_coverage.length === 0 ? (
                 <p className="text-sm text-stone-500">No papers configured.</p>
@@ -249,8 +269,13 @@ export function StatsPage() {
           <section className="rounded-2xl bg-white dark:bg-stone-900 border border-stone-200/90 dark:border-stone-800 p-5 space-y-4 shadow-sm">
             <div className="flex flex-wrap items-center justify-between gap-2">
               <div>
-                <h2 className="text-base font-bold text-stone-900 dark:text-stone-100">
-                  Negative-Marking Confidence Calibration (−{stats.confidence.negative_marking})
+                <h2 className="text-base font-bold text-stone-900 dark:text-stone-100 inline-flex items-center gap-1.5">
+                  <span>Negative-Marking Confidence Calibration (−{stats.confidence.negative_marking})</span>
+                  <InfoTip
+                    title="Confidence Calibration"
+                    align="left"
+                    text="Evaluates your MCQ flashcard accuracy per confidence tag. Once you log ≥5 '50-50' attempts, the verdict tells you whether your 50-50 guesses are adding or losing net marks."
+                  />
                 </h2>
                 <p className="text-xs text-stone-500 dark:text-stone-400">
                   Tracks your real expected value across Sure, 50-50, Guess, and Skip MCQ attempts.
@@ -384,8 +409,13 @@ export function StatsPage() {
             <section className="rounded-2xl bg-white dark:bg-stone-900 border border-rose-200/80 dark:border-rose-900/60 p-5 space-y-3 shadow-sm">
               <div className="flex items-center justify-between gap-2">
                 <div>
-                  <h2 className="text-base font-bold text-stone-900 dark:text-stone-100">
-                    Leech Alerts ({stats.cards.leeches})
+                  <h2 className="text-base font-bold text-stone-900 dark:text-stone-100 inline-flex items-center gap-1.5">
+                    <span>Leech Alerts ({stats.cards.leeches})</span>
+                    <InfoTip
+                      title="Leech Alerts"
+                      align="left"
+                      text="Cards automatically flagged after 4+ lapses ('Again'). Tap 'Study Leeches' to drill them in isolation and add memory hooks."
+                    />
                   </h2>
                   <p className="text-xs text-stone-500 dark:text-stone-400">
                     Cards lapsed ≥ 4 times — need mnemonics or focused drills.

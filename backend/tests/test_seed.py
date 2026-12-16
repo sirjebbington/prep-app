@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+from collections import Counter
 from pathlib import Path
 import unicodedata
 
@@ -53,9 +54,39 @@ def test_opsc_aso_seed_integrity(db: Session) -> None:
     assert qual["PwD"] == 28
 
     counts = _table_counts(db)
-    assert 35 <= counts["cards"] <= 45
-    assert counts["pyqs"] == 20
-    assert counts["source_profiles"] >= 4
+    assert counts["cards"] >= 420
+    assert counts["pyqs"] >= 400
+    assert counts["source_profiles"] >= 15
+
+    # Every syllabus topic across all 4 papers has published cards
+    topics = (
+        db.execute(
+            select(SyllabusNode).where(
+                SyllabusNode.exam_id == "opsc-aso",
+                SyllabusNode.level == "topic",
+            )
+        )
+        .scalars()
+        .all()
+    )
+    assert len(topics) == 92
+    card_counts = Counter(
+        db.execute(
+            select(Card.topic_id).where(Card.exam_id == "opsc-aso", Card.status == "published")
+        )
+        .scalars()
+        .all()
+    )
+    for t in topics:
+        assert card_counts[t.id] >= 4, f"Topic {t.id} has only {card_counts[t.id]} cards"
+
+    # Full-paper PYQ capacity across all 3 written papers
+    pyq_by_paper = Counter(
+        db.execute(select(Pyq.paper_code).where(Pyq.exam_id == "opsc-aso")).scalars().all()
+    )
+    assert pyq_by_paper["paper_1"] >= 100
+    assert pyq_by_paper["paper_2"] >= 100
+    assert pyq_by_paper["paper_3"] >= 200
 
     odia_nodes = (
         db.execute(

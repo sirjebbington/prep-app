@@ -16,6 +16,7 @@ import type {
   PyqOut,
   SyllabusTreeNodeOut,
 } from '../api/types';
+import { InfoTip } from '../components/InfoTip';
 import { Modal } from '../components/Modal';
 import { useActiveExam } from '../context/ExamContext';
 import { useHotkeys } from '../hooks/useHotkeys';
@@ -801,27 +802,34 @@ export function PyqsPage() {
           </p>
         </div>
 
-        <div className="inline-flex rounded-xl bg-stone-200/70 dark:bg-stone-800 p-1 self-start">
-          {(
-            [
-              { id: 'practice', label: 'Practice' },
-              { id: 'mock', label: session ? 'Mock (Live)' : 'Mock' },
-              { id: 'history', label: 'History' },
-            ] as const
-          ).map((tab) => (
-            <button
-              key={tab.id}
-              type="button"
-              onClick={() => switchTab(tab.id)}
-              className={`min-h-[38px] px-4 rounded-lg text-xs sm:text-sm font-semibold transition-all ${
-                activeTab === tab.id
-                  ? 'bg-white dark:bg-stone-900 text-teal-800 dark:text-teal-300 shadow-sm'
-                  : 'text-stone-600 dark:text-stone-400 hover:text-stone-900 dark:hover:text-stone-100'
-              }`}
-            >
-              {tab.label}
-            </button>
-          ))}
+        <div className="flex items-center gap-2 self-start">
+          <div className="inline-flex rounded-xl bg-stone-200/70 dark:bg-stone-800 p-1">
+            {(
+              [
+                { id: 'practice', label: 'Practice' },
+                { id: 'mock', label: session ? 'Mock (Live)' : 'Mock' },
+                { id: 'history', label: 'History' },
+              ] as const
+            ).map((tab) => (
+              <button
+                key={tab.id}
+                type="button"
+                onClick={() => switchTab(tab.id)}
+                className={`min-h-[38px] px-4 rounded-lg text-xs sm:text-sm font-semibold transition-all ${
+                  activeTab === tab.id
+                    ? 'bg-white dark:bg-stone-900 text-teal-800 dark:text-teal-300 shadow-sm'
+                    : 'text-stone-600 dark:text-stone-400 hover:text-stone-900 dark:hover:text-stone-100'
+                }`}
+              >
+                {tab.label}
+              </button>
+            ))}
+          </div>
+          <InfoTip
+            title="Practice, Mock & History"
+            align="right"
+            text="Practice lets you study PYQs untimed with instant explanations. Mock runs a timed exam simulator with −0.25 negative marking and sectional cutoffs. History stores past scorecards."
+          />
         </div>
       </div>
 
@@ -1085,26 +1093,33 @@ export function PyqsPage() {
                                 ? 'Missed this PYQ? Convert it into an FSRS flashcard.'
                                 : 'Turn this question into a spaced-repetition flashcard.'}
                             </span>
-                            <button
-                              type="button"
-                              disabled={alreadyConverted || convertingId === currentPyq.id}
-                              onClick={() => {
-                                void handleSendPyqToCard(currentPyq.id);
-                              }}
-                              className={`min-h-[42px] px-4 rounded-xl text-xs font-semibold transition-colors ${
-                                alreadyConverted
-                                  ? 'bg-emerald-50 text-emerald-700 border border-emerald-200 dark:bg-emerald-950/50 dark:text-emerald-300 dark:border-emerald-800'
-                                  : highlight
-                                    ? 'bg-amber-600 hover:bg-amber-700 text-white shadow-sm'
-                                    : 'bg-teal-700 hover:bg-teal-800 text-white'
-                              }`}
-                            >
-                              {alreadyConverted
-                                ? 'In Flashcards ✓'
-                                : convertingId === currentPyq.id
-                                  ? 'Converting…'
-                                  : 'Send to Flashcards'}
-                            </button>
+                            <div className="inline-flex items-center gap-1.5">
+                              <button
+                                type="button"
+                                disabled={alreadyConverted || convertingId === currentPyq.id}
+                                onClick={() => {
+                                  void handleSendPyqToCard(currentPyq.id);
+                                }}
+                                className={`min-h-[42px] px-4 rounded-xl text-xs font-semibold transition-colors ${
+                                  alreadyConverted
+                                    ? 'bg-emerald-50 text-emerald-700 border border-emerald-200 dark:bg-emerald-950/50 dark:text-emerald-300 dark:border-emerald-800'
+                                    : highlight
+                                      ? 'bg-amber-600 hover:bg-amber-700 text-white shadow-sm'
+                                      : 'bg-teal-700 hover:bg-teal-800 text-white'
+                                }`}
+                              >
+                                {alreadyConverted
+                                  ? 'In Flashcards ✓'
+                                  : convertingId === currentPyq.id
+                                    ? 'Converting…'
+                                    : 'Send to Flashcards'}
+                              </button>
+                              <InfoTip
+                                title="Send to Flashcards"
+                                align="right"
+                                text="Creates a published FSRS MCQ flashcard linked to this PYQ so spaced repetition brings it back automatically before exam day."
+                              />
+                            </div>
                           </div>
                         );
                       })()}
@@ -1402,8 +1417,13 @@ export function PyqsPage() {
                     {/* Desktop Question Palette Side Panel */}
                     <aside className="hidden md:block md:col-span-4 rounded-2xl bg-white dark:bg-stone-900 border border-stone-200 dark:border-stone-800 p-4 space-y-4 shadow-sm sticky top-20">
                       <div className="flex items-center justify-between">
-                        <h3 className="text-sm font-bold text-stone-900 dark:text-stone-100">
-                          Question Palette
+                        <h3 className="text-sm font-bold text-stone-900 dark:text-stone-100 inline-flex items-center gap-1.5">
+                          <span>Question Palette</span>
+                          <InfoTip
+                            title="Question Palette"
+                            align="right"
+                            text="Jump to any question directly. Green = answered, Purple = marked for second-pass review (still scored if an option is selected), Gray = unseen."
+                          />
                         </h3>
                         <span className="text-xs text-stone-500">
                           {answeredCount}/{session.questions.length}
@@ -1556,8 +1576,13 @@ export function PyqsPage() {
             /* MOCK SETUP CARD */
             <div className="max-w-2xl mx-auto rounded-2xl bg-white dark:bg-stone-900 border border-stone-200/90 dark:border-stone-800 p-5 sm:p-6 space-y-5 shadow-sm">
               <div>
-                <h2 className="text-lg font-bold text-stone-900 dark:text-stone-50">
-                  Configure Timed Mock
+                <h2 className="text-lg font-bold text-stone-900 dark:text-stone-50 inline-flex items-center gap-1.5">
+                  <span>Configure Timed Mock</span>
+                  <InfoTip
+                    title="Mock Test Modes"
+                    align="left"
+                    text="PYQ Paper enforces official timing (90m for Paper I/II, 120m for Paper III); Topic Drill mixes PYQs and MCQ flashcards for a chosen topic; CA Drill quizzes Current Affairs MCQs at 54s/Q."
+                  />
                 </h2>
                 <p className="text-xs sm:text-sm text-stone-500 dark:text-stone-400 mt-0.5">
                   Answers persist locally during the test so an accidental refresh won&apos;t lose
@@ -1657,8 +1682,13 @@ export function PyqsPage() {
                 )}
 
                 <label className="block space-y-1.5">
-                  <span className="text-xs font-semibold uppercase tracking-wide text-stone-600 dark:text-stone-400">
-                    Question Count
+                  <span className="text-xs font-semibold uppercase tracking-wide text-stone-600 dark:text-stone-400 inline-flex items-center gap-1.5">
+                    <span>Question Count</span>
+                    <InfoTip
+                      title="Mock Length & Timer"
+                      align="right"
+                      text="Full Paper loads the complete official paper count (100 Qs / 90m for P-I & P-II, 200 Qs / 120m for P-III). Shorter counts scale the timer proportionally per question."
+                    />
                   </span>
                   <select
                     value={mockCount}

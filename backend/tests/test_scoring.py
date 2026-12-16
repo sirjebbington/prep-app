@@ -62,12 +62,14 @@ def test_mock_start_and_submit_end_to_end(learner_client: TestClient) -> None:
     assert start_res.status_code == 200
     body = start_res.json()
     assert body["negative_marking"] == 0.25
-    assert len(body["questions"]) == 8
+    assert body["full_paper"] is True
+    assert body["duration_sec"] == 5400
+    assert len(body["questions"]) == 100
     # Answers must not be leaked in start response
     assert "correct_option_index" not in body["questions"][0]
 
     refs = [q["ref"] for q in body["questions"]]
-    answers = {ref: {"selected": 0, "marked": False} for ref in refs[:-1]}
+    answers = {ref: {"selected": 0, "marked": False} for ref in refs[:-5]}
     sub_res = learner_client.post(
         "/api/mocks/submit",
         json={
@@ -75,17 +77,17 @@ def test_mock_start_and_submit_end_to_end(learner_client: TestClient) -> None:
             "paper_code": "paper_1",
             "refs": refs,
             "answers": answers,
-            "duration_sec": 300,
+            "duration_sec": 1800,
         },
     )
     assert sub_res.status_code == 200
     sub = sub_res.json()
-    assert sub["total_questions"] == 8
-    assert sub["attempted"] == 7
-    assert sub["skipped"] == 1
+    assert sub["total_questions"] == 100
+    assert sub["attempted"] == 95
+    assert sub["skipped"] == 5
     assert sub["net_score"] == round(sub["correct"] - 0.25 * sub["wrong"], 2)
     assert len(sub["sectional"]) == 5
-    assert len(sub["review"]) == 8
+    assert len(sub["review"]) == 100
 
     # Persisted and retrievable
     detail = learner_client.get(f"/api/mocks/{sub['id']}")

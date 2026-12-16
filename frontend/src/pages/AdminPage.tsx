@@ -13,6 +13,7 @@ import type {
   SourceType,
   SyllabusTreeNodeOut,
 } from '../api/types';
+import { InfoTip } from '../components/InfoTip';
 import { Modal } from '../components/Modal';
 import { useActiveExam } from '../context/ExamContext';
 import { flattenSyllabusTopics, formatPaperCode } from '../lib/format';
@@ -426,33 +427,40 @@ export function AdminPage() {
       </div>
 
       {/* 5 Tabs */}
-      <div className="flex items-center gap-1.5 overflow-x-auto pb-1">
-        {(
-          [
-            { id: 'inbox', label: 'Inbox' },
-            { id: 'exams', label: 'Exams' },
-            { id: 'pyq_import', label: 'PYQ Import' },
-            { id: 'sources', label: 'Sources' },
-            { id: 'inventory', label: 'Inventory' },
-          ] as const
-        ).map((t) => (
-          <button
-            key={t.id}
-            type="button"
-            onClick={() => {
-              setTab(t.id);
-              setError(null);
-              setNotice(null);
-            }}
-            className={`min-h-[40px] px-4 rounded-xl text-xs sm:text-sm font-semibold whitespace-nowrap border transition-colors ${
-              tab === t.id
-                ? 'bg-teal-700 text-white border-teal-700 shadow-sm'
-                : 'bg-white dark:bg-stone-900 border-stone-200 dark:border-stone-800 text-stone-600 dark:text-stone-300 hover:border-teal-500'
-            }`}
-          >
-            {t.label}
-          </button>
-        ))}
+      <div className="flex items-center gap-2 flex-wrap pb-1">
+        <div className="flex items-center gap-1.5 overflow-x-auto">
+          {(
+            [
+              { id: 'inbox', label: 'Inbox' },
+              { id: 'exams', label: 'Exams' },
+              { id: 'pyq_import', label: 'PYQ Import' },
+              { id: 'sources', label: 'Sources' },
+              { id: 'inventory', label: 'Inventory' },
+            ] as const
+          ).map((t) => (
+            <button
+              key={t.id}
+              type="button"
+              onClick={() => {
+                setTab(t.id);
+                setError(null);
+                setNotice(null);
+              }}
+              className={`min-h-[40px] px-4 rounded-xl text-xs sm:text-sm font-semibold whitespace-nowrap border transition-colors ${
+                tab === t.id
+                  ? 'bg-teal-700 text-white border-teal-700 shadow-sm'
+                  : 'bg-white dark:bg-stone-900 border-stone-200 dark:border-stone-800 text-stone-600 dark:text-stone-300 hover:border-teal-500'
+              }`}
+            >
+              {t.label}
+            </button>
+          ))}
+        </div>
+        <InfoTip
+          title="Admin Console Tabs"
+          align="right"
+          text="Inbox: approve/edit/reject cards staged by scripts/ingest.py. Exams: switch active exam or import a new JSON seed. PYQ Import: upload CSV/JSON PYQs with dry-run preview. Sources: toggle/add RSS & news queries. Inventory: live DB counts."
+        />
       </div>
 
       {notice && (
@@ -481,7 +489,14 @@ export function AdminPage() {
         <div className="space-y-4">
           <div className="rounded-2xl bg-white dark:bg-stone-900 border border-stone-200 dark:border-stone-800 p-4 flex flex-wrap items-center justify-between gap-3 shadow-sm">
             <div className="flex items-center gap-2 flex-wrap">
-              <span className="text-xs font-semibold text-stone-500 uppercase">Status:</span>
+              <span className="text-xs font-semibold text-stone-500 uppercase inline-flex items-center gap-1">
+                <span>Status:</span>
+                <InfoTip
+                  title="Card Moderation Status"
+                  align="left"
+                  text="pending_review = newly staged by batch ingestion CLI awaiting approval; published = live in learner decks; archived = rejected or hidden."
+                />
+              </span>
               {(['pending_review', 'published', 'archived'] as const).map((st) => (
                 <button
                   key={st}

@@ -35,7 +35,7 @@ def get_card_queue(
     leech: bool = False,
     bookmarked: bool = False,
     new_cap: Optional[int] = Query(default=None, ge=0, le=500),
-    limit: int = Query(default=100, ge=1, le=500),
+    limit: int = Query(default=100, ge=1, le=1000),
     _role: str = Depends(require_user),
     db: Session = Depends(get_db),
 ) -> dict[str, Any]:

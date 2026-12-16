@@ -10,6 +10,7 @@ import type {
   PlanTask,
   TodayPlanOut,
 } from '../api/types';
+import { InfoTip } from '../components/InfoTip';
 import { Modal } from '../components/Modal';
 import { PhaseBadge } from '../components/PhaseBadge';
 import { ProgressRing } from '../components/ProgressRing';
@@ -437,8 +438,13 @@ export function TodayPage() {
             </label>
 
             <label className="block space-y-1.5">
-              <span className="text-xs font-semibold uppercase tracking-wide text-stone-600 dark:text-stone-400">
-                Target / Exam Date
+              <span className="text-xs font-semibold uppercase tracking-wide text-stone-600 dark:text-stone-400 inline-flex items-center gap-1.5">
+                <span>Target / Exam Date</span>
+                <InfoTip
+                  title="Target / Exam Date"
+                  align="right"
+                  text="Splits your timeline into Foundation (~55%), Practice (~23%), and Revision (~22%) phases, and caps FSRS flashcard intervals so cards are never scheduled past exam day."
+                />
               </span>
               <input
                 type="date"
@@ -453,8 +459,13 @@ export function TodayPage() {
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <label className="block space-y-1.5">
-              <span className="text-xs font-semibold uppercase tracking-wide text-stone-600 dark:text-stone-400">
-                Weekday Study Hours ({weekdayHours}h)
+              <span className="text-xs font-semibold uppercase tracking-wide text-stone-600 dark:text-stone-400 inline-flex items-center gap-1.5">
+                <span>Weekday Study Hours ({weekdayHours}h)</span>
+                <InfoTip
+                  title="Daily Study Budget"
+                  align="left"
+                  text="About 25% of each study day is automatically reserved for FSRS due reviews and daily Current Affairs; the remaining time is distributed across syllabus topics."
+                />
               </span>
               <input
                 type="number"
@@ -486,8 +497,13 @@ export function TodayPage() {
           </div>
 
           <label className="block space-y-1.5">
-            <span className="text-xs font-semibold uppercase tracking-wide text-stone-600 dark:text-stone-400">
-              Weekly Rest Day
+            <span className="text-xs font-semibold uppercase tracking-wide text-stone-600 dark:text-stone-400 inline-flex items-center gap-1.5">
+              <span>Weekly Rest Day</span>
+              <InfoTip
+                title="Weekly Rest Day"
+                align="left"
+                text="Schedules 0 study minutes on your chosen weekday so your plan stays sustainable without falling behind."
+              />
             </span>
             <select
               value={restDay}
@@ -503,15 +519,30 @@ export function TodayPage() {
           </label>
 
           {/* Collapsible Paper Focus Weights */}
-          <div className="rounded-xl border border-stone-200 dark:border-stone-800 overflow-hidden">
-            <button
-              type="button"
-              onClick={() => setShowWeights((s) => !s)}
-              className="w-full flex items-center justify-between px-4 py-3 text-sm font-semibold text-stone-700 dark:text-stone-200 bg-cream-50/70 dark:bg-stone-800/60 hover:bg-cream-100 dark:hover:bg-stone-800 transition-colors"
-            >
-              <span>Customize Paper Focus Weights</span>
-              <span className="text-xs text-stone-500">{showWeights ? 'Hide' : 'Show'}</span>
-            </button>
+          <div className="rounded-xl border border-stone-200 dark:border-stone-800">
+            <div className="w-full flex items-center justify-between px-4 py-3 text-sm font-semibold text-stone-700 dark:text-stone-200 bg-cream-50/70 dark:bg-stone-800/60 hover:bg-cream-100 dark:hover:bg-stone-800 transition-colors rounded-xl">
+              <div className="inline-flex items-center gap-1.5">
+                <button
+                  type="button"
+                  onClick={() => setShowWeights((s) => !s)}
+                  className="text-left focus:outline-none"
+                >
+                  Customize Paper Focus Weights
+                </button>
+                <InfoTip
+                  title="Paper Focus Weights"
+                  align="left"
+                  text="Adjust time allocation multipliers per paper (0.2×–2.0×). Every written paper (I, II, III) keeps at least a 20% floor to protect OPSC ASO sectional cutoffs."
+                />
+              </div>
+              <button
+                type="button"
+                onClick={() => setShowWeights((s) => !s)}
+                className="text-xs text-stone-500 px-2 py-1 rounded hover:bg-stone-200/60 dark:hover:bg-stone-700"
+              >
+                {showWeights ? 'Hide' : 'Show'}
+              </button>
+            </div>
 
             {showWeights && (
               <div className="p-4 space-y-3.5 bg-white dark:bg-stone-900 border-t border-stone-200 dark:border-stone-800">
@@ -570,7 +601,16 @@ export function TodayPage() {
             <span className="text-xs font-semibold uppercase tracking-wider text-stone-500 dark:text-stone-400">
               {formatDateShort(day?.plan_date ?? toLocalIsoDate(new Date()))}
             </span>
-            {day && <PhaseBadge phase={day.phase} />}
+            {day && (
+              <span className="inline-flex items-center gap-1">
+                <PhaseBadge phase={day.phase} />
+                <InfoTip
+                  title="Study Phase"
+                  align="left"
+                  text="Foundation builds core syllabus topics; Practice adds daily PYQ drills and Sunday full mocks; Revision focuses on alternate-day full mocks and rapid 30-min revision blocks."
+                />
+              </span>
+            )}
             {todayData?.days_left !== null && todayData?.days_left !== undefined && (
               <span className="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-amber-100/90 dark:bg-amber-950/70 text-amber-900 dark:text-amber-200 border border-amber-200 dark:border-amber-800">
                 {todayData.days_left > 0
@@ -599,13 +639,20 @@ export function TodayPage() {
             sublabel={`${doneTasks}/${totalTasks}`}
           />
           <div className="flex flex-col gap-2">
-            <button
-              type="button"
-              onClick={() => setRebalanceOpen(true)}
-              className="min-h-[40px] px-3.5 py-2 rounded-xl text-xs font-semibold bg-amber-50 hover:bg-amber-100 text-amber-900 border border-amber-200 dark:bg-amber-950/50 dark:hover:bg-amber-950 dark:text-amber-200 dark:border-amber-800 transition-colors"
-            >
-              Rebalance Plan
-            </button>
+            <div className="inline-flex items-center gap-1.5">
+              <button
+                type="button"
+                onClick={() => setRebalanceOpen(true)}
+                className="min-h-[40px] px-3.5 py-2 rounded-xl text-xs font-semibold bg-amber-50 hover:bg-amber-100 text-amber-900 border border-amber-200 dark:bg-amber-950/50 dark:hover:bg-amber-950 dark:text-amber-200 dark:border-amber-800 transition-colors"
+              >
+                Rebalance Plan
+              </button>
+              <InfoTip
+                title="One-Click Rebalance"
+                align="right"
+                text="Redistributes only your uncompleted topics across remaining days up to your exam date without modifying or deleting past completed logs."
+              />
+            </div>
             <button
               type="button"
               onClick={() => setShowCreateForm(true)}
@@ -650,8 +697,13 @@ export function TodayPage() {
           {/* Task Checklist Card */}
           <section className="rounded-2xl bg-white dark:bg-stone-900 border border-stone-200/90 dark:border-stone-800 shadow-sm p-5 space-y-4">
             <div className="flex items-center justify-between">
-              <h2 className="text-base font-bold text-stone-900 dark:text-stone-100">
-                Time-Boxed Checklist
+              <h2 className="text-base font-bold text-stone-900 dark:text-stone-100 inline-flex items-center gap-1.5">
+                <span>Time-Boxed Checklist</span>
+                <InfoTip
+                  title="Daily Time-Boxed Tasks"
+                  align="left"
+                  text="Check off blocks as you finish them. Use the jump-links on the right to launch due flashcards, topic PYQs, timed mocks, or the exact syllabus topic."
+                />
               </h2>
               {day && (
                 <span className="text-xs font-medium text-stone-500 dark:text-stone-400">
@@ -771,8 +823,13 @@ export function TodayPage() {
           {day && (
             <section className="rounded-2xl bg-white dark:bg-stone-900 border border-stone-200/90 dark:border-stone-800 shadow-sm p-5 space-y-4">
               <div className="flex items-center justify-between gap-2">
-                <h2 className="text-base font-bold text-stone-900 dark:text-stone-100">
-                  Study Timer &amp; Log
+                <h2 className="text-base font-bold text-stone-900 dark:text-stone-100 inline-flex items-center gap-1.5">
+                  <span>Study Timer &amp; Log</span>
+                  <InfoTip
+                    title="Study Stopwatch & Log"
+                    align="left"
+                    text="Run the live stopwatch and tap 'Log to Today', or add manual minutes below. Logged time counts toward your daily study streak."
+                  />
                 </h2>
                 <span className="text-xs font-semibold text-teal-700 dark:text-teal-400">
                   Logged today: {formatMinutes(day.actual_minutes_logged)}

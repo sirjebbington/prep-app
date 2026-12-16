@@ -77,6 +77,7 @@ def get_inventory(db: Session = Depends(get_db)) -> dict[str, Any]:
 @router.get("/inbox", response_model=list[CardOut])
 def get_inbox(
     status: str = Query(default="pending_review", pattern="^(pending_review|published|archived)$"),
+    limit: int = Query(default=500, ge=1, le=2000),
     db: Session = Depends(get_db),
 ) -> list[dict[str, Any]]:
     exam = get_active_exam(db)
@@ -91,7 +92,7 @@ def get_inbox(
             select(Card)
             .where(Card.exam_id == exam.id, Card.status == status)
             .order_by(Card.created_at.desc())
-            .limit(200)
+            .limit(limit)
         )
         .scalars()
         .all()
