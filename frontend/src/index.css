@@ -1,0 +1,110 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'Inter', 'Noto Sans Oriya', system-ui, sans-serif;
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    @apply bg-cream-100 text-stone-900 dark:bg-stone-950 dark:text-stone-100;
+  }
+}
+
+@layer utilities {
+  .pb-safe {
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+  .pt-safe {
+    padding-top: env(safe-area-inset-top);
+  }
+  .touch-target {
+    min-height: 44px;
+    min-width: 44px;
+  }
+}
+
+/* Clean Markdown Prose for Prep Guide */
+.markdown-prose {
+  @apply text-stone-800 dark:text-stone-200 leading-relaxed space-y-4;
+}
+
+.markdown-prose h1 {
+  @apply text-2xl font-bold text-stone-900 dark:text-stone-50 mt-6 mb-3 pb-2 border-b border-stone-200 dark:border-stone-800;
+}
+
+.markdown-prose h2 {
+  @apply text-xl font-bold text-teal-800 dark:text-teal-300 mt-6 mb-2.5;
+}
+
+.markdown-prose h3 {
+  @apply text-lg font-semibold text-stone-900 dark:text-stone-100 mt-5 mb-2;
+}
+
+.markdown-prose h4 {
+  @apply text-base font-semibold text-stone-800 dark:text-stone-200 mt-4 mb-1.5;
+}
+
+.markdown-prose p {
+  @apply text-sm sm:text-base leading-7;
+}
+
+.markdown-prose ul {
+  @apply list-disc pl-5 space-y-1.5 text-sm sm:text-base;
+}
+
+.markdown-prose ol {
+  @apply list-decimal pl-5 space-y-1.5 text-sm sm:text-base;
+}
+
+.markdown-prose li > ul,
+.markdown-prose li > ol {
+  @apply mt-1.5;
+}
+
+.markdown-prose blockquote {
+  @apply border-l-4 border-amber-500 bg-amber-50/70 dark:bg-amber-950/30 px-4 py-2.5 rounded-r-lg text-sm text-stone-700 dark:text-stone-300 italic;
+}
+
+.markdown-prose code {
+  @apply px-1.5 py-0.5 rounded bg-stone-200/80 dark:bg-stone-800 text-teal-800 dark:text-teal-300 font-mono text-xs sm:text-sm;
+}
+
+.markdown-prose pre {
+  @apply p-3.5 rounded-xl bg-stone-900 text-stone-100 overflow-x-auto text-xs sm:text-sm;
+}
+
+.markdown-prose pre code {
+  @apply bg-transparent text-inherit p-0;
+}
+
+.markdown-prose table {
+  @apply w-full border-collapse text-sm my-4 overflow-hidden rounded-lg border border-stone-200 dark:border-stone-800;
+}
+
+.markdown-prose thead {
+  @apply bg-stone-100 dark:bg-stone-800/80;
+}
+
+.markdown-prose th {
+  @apply text-left font-semibold px-3 py-2 border-b border-stone-200 dark:border-stone-700 text-stone-900 dark:text-stone-100;
+}
+
+.markdown-prose td {
+  @apply px-3 py-2 border-b border-stone-200/70 dark:border-stone-800 text-stone-700 dark:text-stone-300;
+}
+
+.markdown-prose hr {
+  @apply border-stone-200 dark:border-stone-800 my-6;
+}
+
+.markdown-prose a {
+  @apply text-teal-700 dark:text-teal-400 underline underline-offset-2 hover:text-teal-800 dark:hover:text-teal-300;
+}
+
+.markdown-prose strong {
+  @apply font-semibold text-stone-900 dark:text-stone-50;
+}

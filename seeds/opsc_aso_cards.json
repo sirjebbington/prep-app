@@ -1,0 +1,452 @@
+[
+  {
+    "topic_id": "p1-hist-inc",
+    "card_type": "basic",
+    "front": "When and by whom was the Indian National Congress (INC) founded, and who presided over its first session?",
+    "back": "Founded in December 1885 by Allan Octavian Hume (A.O. Hume). The first session was held in Bombay (Gokuldas Tejpal Sanskrit College) with 72 delegates, presided over by W.C. Bonnerjee.",
+    "explanation": "Lord Dufferin was the Viceroy of India at the time of INC's formation.",
+    "mnemonic_note": "1885 B-B-H: Bombay, Bonnerjee, Hume.",
+    "is_current_affairs": false,
+    "tags": ["modern-history", "inc"]
+  },
+  {
+    "topic_id": "p1-hist-inc",
+    "card_type": "cloze",
+    "front": "The Partition of Bengal was announced by Viceroy Lord {{c1::Curzon::Viceroy}} and came into effect on 16 October {{c2::1905::Year}}.",
+    "back": "Lord Curzon, 1905",
+    "explanation": "It sparked the Swadeshi and Boycott movements and was eventually annulled in 1911 during the Delhi Durbar under Lord Hardinge II.",
+    "is_current_affairs": false,
+    "tags": ["modern-history", "bengal-partition"]
+  },
+  {
+    "topic_id": "p1-hist-odisha-freedom",
+    "card_type": "mcq",
+    "front": "On which date did Odisha come into existence as a separate linguistic province in British India (observed as Utkal Divas)?",
+    "back": "1 April 1936",
+    "options": ["1 April 1936", "15 August 1947", "26 January 1936", "1 November 1936"],
+    "correct_option_index": 0,
+    "explanation": "Following the sustained campaign of the Utkal Sammilani led by Madhusudan Das and Maharaja Krushna Chandra Gajapati, Odisha became a separate province on 1 April 1936 with Sir John Austen Hubback as its first Governor.",
+    "is_current_affairs": false,
+    "tags": ["odisha-history", "utkal-divas"]
+  },
+  {
+    "topic_id": "p1-hist-odisha-freedom",
+    "card_type": "basic",
+    "front": "Who founded the Utkal Sammilani in 1903, and what was its core objective?",
+    "back": "Utkal Gourab Madhusudan Das founded the Utkal Sammilani in December 1903 at Cuttack to unite all Odia-speaking tracts into a single administrative province.",
+    "explanation": "Maharaja Sriram Chandra Bhanj Deo presided over its first session in 1903.",
+    "is_current_affairs": false,
+    "tags": ["odisha-history"]
+  },
+  {
+    "topic_id": "p1-hist-odisha-freedom",
+    "card_type": "cloze",
+    "front": "The Paika Rebellion (Paika Bidroha) broke out in Khordha in {{c1::1817::Year}} under the leadership of {{c2::Bakshi Jagabandhu::Leader}}.",
+    "back": "1817, Bakshi Jagabandhu",
+    "explanation": "Bakshi Jagabandhu Bidyadhar Mahapatra Bhramarabar Ray, the hereditary military commander of the King of Khordha, led the Paikas against oppressive British land revenue and salt policies.",
+    "is_current_affairs": false,
+    "tags": ["odisha-history", "paika-rebellion"]
+  },
+  {
+    "topic_id": "p1-hist-gandhi",
+    "card_type": "basic",
+    "front": "State the start date, end date, route, and historical significance of Mahatma Gandhi's Dandi March.",
+    "back": "12 March 1930 to 6 April 1930 — 240 miles from Sabarmati Ashram to Dandi (Gujarat). Breaking the salt law launched the Civil Disobedience Movement.",
+    "explanation": "In Odisha, the Salt Satyagraha was led at Inchudi (Balasore) by Gopabandhu Choudhury and Acharya Harihar Das.",
+    "is_current_affairs": false,
+    "tags": ["modern-history", "gandhian-era"]
+  },
+  {
+    "topic_id": "p1-polity-fr",
+    "card_type": "mcq",
+    "front": "Which Article of the Indian Constitution abolishes 'Untouchability' and forbids its practice in any form?",
+    "back": "Article 17",
+    "options": ["Article 15", "Article 16", "Article 17", "Article 18"],
+    "correct_option_index": 2,
+    "explanation": "Article 17 is an absolute right under Right to Equality (Articles 14–18); Article 18 abolishes titles.",
+    "is_current_affairs": false,
+    "tags": ["polity", "fundamental-rights"]
+  },
+  {
+    "topic_id": "p1-polity-fr",
+    "card_type": "cloze",
+    "front": "Fundamental Duties (Part IV-A, Article 51A) were added by the {{c1::42nd::Amendment}} Constitutional Amendment Act (1976) on the recommendation of the {{c2::Swaran Singh::Committee}} Committee.",
+    "back": "42nd, Swaran Singh",
+    "explanation": "Originally 10 duties were added in 1976; the 11th duty (education for children aged 6–14) was added by the 86th Amendment Act, 2002.",
+    "is_current_affairs": false,
+    "tags": ["polity", "amendments"]
+  },
+  {
+    "topic_id": "p1-polity-fr",
+    "card_type": "basic",
+    "front": "Which Article did Dr. B.R. Ambedkar call the 'heart and soul of the Constitution', and what are the five writs?",
+    "back": "Article 32 (Right to Constitutional Remedies). Five writs: Habeas Corpus, Mandamus, Prohibition, Certiorari, and Quo Warranto.",
+    "explanation": "High Courts issue writs under Article 226 (broader jurisdiction, covering both fundamental and other legal rights).",
+    "mnemonic_note": "HM-PCQ: Have My Pen, Copy Quickly.",
+    "is_current_affairs": false,
+    "tags": ["polity", "writs"]
+  },
+  {
+    "topic_id": "p1-polity-exec",
+    "card_type": "mcq",
+    "front": "What is the minimum qualifying age to become a member of the Rajya Sabha (Council of States)?",
+    "back": "30 years",
+    "options": ["21 years", "25 years", "30 years", "35 years"],
+    "correct_option_index": 2,
+    "explanation": "Minimum ages: Panchayats 21, Lok Sabha/Vidhan Sabha 25, Rajya Sabha/Vidhan Parishad 30, President/Vice-President/Governor 35.",
+    "is_current_affairs": false,
+    "tags": ["polity", "parliament"]
+  },
+  {
+    "topic_id": "p1-gov-civil",
+    "card_type": "basic",
+    "front": "Which Constitutional Article establishes Public Service Commissions for the Union and the States (such as UPSC and OPSC)?",
+    "back": "Article 315 (Part XIV, Articles 315–323) provides for a Public Service Commission for the Union and for each State.",
+    "explanation": "Under Article 316, State PSC members hold office for 6 years or until age 62 (65 for UPSC). Removal is only by the President under Article 317.",
+    "is_current_affairs": false,
+    "tags": ["governance", "opsc"]
+  },
+  {
+    "topic_id": "p1-polity-bodies",
+    "card_type": "mcq",
+    "front": "Under which Article of the Indian Constitution is the Finance Commission constituted by the President every five years?",
+    "back": "Article 280",
+    "options": ["Article 263", "Article 275", "Article 280", "Article 324"],
+    "correct_option_index": 2,
+    "explanation": "Article 280 provides for the Finance Commission to recommend vertical and horizontal devolution of taxes between the Centre and States. Article 324 is the Election Commission.",
+    "is_current_affairs": false,
+    "tags": ["polity", "constitutional-bodies"]
+  },
+  {
+    "topic_id": "p1-geo-odisha",
+    "card_type": "basic",
+    "front": "What makes Chilika Lake geographically and ecologically unique in India?",
+    "back": "Chilika Lake (spread across Puri, Khordha, and Ganjam districts of Odisha) is Asia's largest brackish-water lagoon and was designated India's first Ramsar Wetland of International Importance in 1981.",
+    "explanation": "It is home to the endangered Irrawaddy dolphin and Nalabana Bird Sanctuary.",
+    "is_current_affairs": false,
+    "tags": ["odisha-geography", "ramsar"]
+  },
+  {
+    "topic_id": "p1-geo-odisha",
+    "card_type": "mcq",
+    "front": "Which is the highest mountain peak in Odisha?",
+    "back": "Deomali",
+    "options": ["Deomali", "Mahendragiri", "Malayagiri", "Meghasani"],
+    "correct_option_index": 0,
+    "explanation": "Deomali peak in the Chandragiri-Pottangi sub-range of the Eastern Ghats (Koraput district) stands at approximately 1,672 metres, making it Odisha's highest peak.",
+    "is_current_affairs": false,
+    "tags": ["odisha-geography"]
+  },
+  {
+    "topic_id": "p1-geo-odisha",
+    "card_type": "cloze",
+    "front": "Hirakud Dam, one of the longest earthen dams in the world, is built across the {{c1::Mahanadi::River}} River near {{c2::Sambalpur::City}} in Odisha.",
+    "back": "Mahanadi, Sambalpur",
+    "explanation": "Inaugurated in 1957 by Prime Minister Jawaharlal Nehru, it is a multipurpose flood-control, irrigation, and hydropower project.",
+    "is_current_affairs": false,
+    "tags": ["odisha-geography"]
+  },
+  {
+    "topic_id": "p1-odisha-culture",
+    "card_type": "basic",
+    "front": "Who built the Konark Sun Temple, to which dynasty did he belong, and when did it become a UNESCO World Heritage Site?",
+    "back": "Built in the 13th century (c. 1250 CE) by King Narasimhadeva I of the Eastern Ganga dynasty in Kalinga architecture; inscribed as a UNESCO World Heritage Site in 1984.",
+    "explanation": "Designed as a colossal stone chariot of Surya with 12 pairs of elaborately carved wheels drawn by 7 horses.",
+    "is_current_affairs": false,
+    "tags": ["odisha-culture", "unesco"]
+  },
+  {
+    "topic_id": "p1-odisha-ancient",
+    "card_type": "mcq",
+    "front": "In which year was the historic Kalinga War fought by Emperor Ashoka?",
+    "back": "261 BCE",
+    "options": ["326 BCE", "261 BCE", "185 BCE", "78 CE"],
+    "correct_option_index": 1,
+    "explanation": "Ashoka's Major Rock Edict XIII records the Kalinga War of 261 BCE. Later in the 1st century BCE, Emperor Kharavela of the Mahameghavahana dynasty inscribed the Hathigumpha inscription at Udayagiri hills near Bhubaneswar.",
+    "is_current_affairs": false,
+    "tags": ["odisha-history", "ancient"]
+  },
+  {
+    "topic_id": "p1-odisha-schemes",
+    "card_type": "mcq",
+    "front": "Under the Odisha Government's Subhadra Yojana launched on 17 September 2024, how much total direct financial assistance is provided to each eligible woman aged 21–60 over five years?",
+    "back": "₹50,000 (₹10,000 per year in two instalments of ₹5,000)",
+    "options": [
+      "₹50,000 (₹10,000 per year in two instalments of ₹5,000)",
+      "₹25,000 (₹5,000 per year in a single instalment)",
+      "₹60,000 (₹12,000 per year in quarterly instalments)",
+      "₹1,00,000 (₹20,000 per year over five years)"
+    ],
+    "correct_option_index": 0,
+    "explanation": "Subhadra Yojana transfers ₹5,000 twice a year (on Raksha Bandhan and International Women's Day) directly into Aadhaar-enabled DBT bank accounts over 2024–25 to 2028–29.",
+    "is_current_affairs": true,
+    "event_month": "2024-09",
+    "tags": ["odisha-schemes", "current-affairs"]
+  },
+  {
+    "topic_id": "p1-econ-fiscal",
+    "card_type": "cloze",
+    "front": "India's Goods and Services Tax (GST) came into effect on {{c1::1 July 2017::Date}} through the {{c2::101st::Amendment}} Constitutional Amendment Act.",
+    "back": "1 July 2017, 101st",
+    "explanation": "Article 279A establishes the GST Council, chaired by the Union Finance Minister with State Finance Ministers as members.",
+    "is_current_affairs": false,
+    "tags": ["economy", "gst"]
+  },
+  {
+    "topic_id": "p1-econ-planning",
+    "card_type": "mcq",
+    "front": "When did NITI Aayog replace the Planning Commission of India?",
+    "back": "1 January 2015",
+    "options": ["1 April 2014", "15 August 2014", "1 January 2015", "1 April 2015"],
+    "correct_option_index": 2,
+    "explanation": "NITI Aayog (National Institution for Transforming India) is a non-constitutional, non-statutory executive policy think tank chaired ex-officio by the Prime Minister.",
+    "is_current_affairs": false,
+    "tags": ["economy", "institutions"]
+  },
+  {
+    "topic_id": "p1-econ-banking",
+    "card_type": "cloze",
+    "front": "The Repo Rate is the rate at which the {{c1::RBI::Central Bank}} lends short-term funds to commercial banks against government securities; raising it helps curb {{c2::inflation::Macro effect}}.",
+    "back": "RBI, inflation",
+    "explanation": "A higher repo rate makes borrowing costlier, tightening liquidity and dampening inflationary demand.",
+    "is_current_affairs": false,
+    "tags": ["economy", "rbi"]
+  },
+  {
+    "topic_id": "p1-env-bio",
+    "card_type": "basic",
+    "front": "Distinguish Odisha's two flagship protected ecosystems: Simlipal and Bhitarkanika.",
+    "back": "Simlipal (Mayurbhanj district): Tiger Reserve & National Park, part of UNESCO World Network of Biosphere Reserves (2009). Bhitarkanika (Kendrapara district): Second-largest mangrove ecosystem in India, saltwater crocodiles, Ramsar site (2002).",
+    "explanation": "Gahirmatha Marine Sanctuary adjacent to Bhitarkanika is the world's largest nesting rookery for Olive Ridley sea turtles.",
+    "is_current_affairs": false,
+    "tags": ["environment", "odisha"]
+  },
+  {
+    "topic_id": "p1-def-ranks",
+    "card_type": "basic",
+    "front": "Who was India's first Chief of Defence Staff (CDS), and when did he assume office?",
+    "back": "General Bipin Rawat assumed office as India's first Chief of Defence Staff (CDS) on 1 January 2020, heading the Department of Military Affairs.",
+    "explanation": "The CDS acts as the permanent Chairman of the Chiefs of Staff Committee (COSC) and Principal Military Advisor to the Defence Minister.",
+    "is_current_affairs": false,
+    "tags": ["defence"]
+  },
+  {
+    "topic_id": "p1-inst-intl",
+    "card_type": "cloze",
+    "front": "The headquarters of the World Trade Organization (WTO), established in 1995 replacing GATT, is located in {{c1::Geneva::City}}, Switzerland.",
+    "back": "Geneva",
+    "explanation": "Geneva also hosts WHO, ILO, WIPO, UNHCR, and UNCTAD.",
+    "is_current_affairs": false,
+    "tags": ["institutions"]
+  },
+  {
+    "topic_id": "p1-sci-bio",
+    "card_type": "basic",
+    "front": "Which disease is caused by deficiency of Vitamin C (ascorbic acid), and what are key deficiency diseases for Vitamins A, B1, and D?",
+    "back": "Vitamin C deficiency causes Scurvy (bleeding gums). Vitamin A -> Night Blindness; Vitamin B1 (Thiamine) -> Beriberi; Vitamin D -> Rickets (children) / Osteomalacia (adults).",
+    "mnemonic_note": "A-B-C-D = Blind-Beri-Scurvy-Deformed bones.",
+    "is_current_affairs": false,
+    "tags": ["science", "biology"]
+  },
+  {
+    "topic_id": "p1-ca-odisha",
+    "card_type": "mcq",
+    "front": "Who was sworn in as the Chief Minister of Odisha on 12 June 2024?",
+    "back": "Mohan Charan Majhi",
+    "options": ["Mohan Charan Majhi", "Kanak Vardhan Singh Deo", "Dharmendra Pradhan", "Suresh Pujari"],
+    "correct_option_index": 0,
+    "explanation": "Mohan Charan Majhi (MLA from Keonjhar) became Odisha's 15th Chief Minister on 12 June 2024, with Kanak Vardhan Singh Deo and Pravati Parida sworn in as Deputy Chief Ministers.",
+    "is_current_affairs": true,
+    "event_month": "2024-06",
+    "tags": ["odisha-ca", "current-affairs"]
+  },
+  {
+    "topic_id": "p1-ca-sports",
+    "card_type": "mcq",
+    "front": "Which country won the 2023 FIH Men's Hockey World Cup hosted in Bhubaneswar and Rourkela (Odisha)?",
+    "back": "Germany",
+    "options": ["Belgium", "Germany", "Netherlands", "Australia"],
+    "correct_option_index": 1,
+    "explanation": "Germany defeated defending champions Belgium in a penalty shootout at Kalinga Stadium, Bhubaneswar in January 2023. Matches were also held at the newly built Birsa Munda International Hockey Stadium in Rourkela.",
+    "is_current_affairs": true,
+    "event_month": "2023-01",
+    "tags": ["sports", "odisha-ca", "current-affairs"]
+  },
+  {
+    "topic_id": "p2-math-sici",
+    "card_type": "cloze",
+    "front": "Simple Interest formula: SI = {{c1::(P × R × T) / 100::Formula}}; and for 2 years, the difference between Compound Interest and Simple Interest is CI − SI = {{c2::P × (R / 100)²::2-year diff}}.",
+    "back": "(P × R × T) / 100; P × (R / 100)²",
+    "explanation": "Memorizing CI − SI = P(R/100)² for 2 years saves 40+ seconds in Paper II.",
+    "is_current_affairs": false,
+    "tags": ["maths", "formula"]
+  },
+  {
+    "topic_id": "p2-math-pct",
+    "card_type": "basic",
+    "front": "What is the shortcut formula for net percentage change after two successive percentage changes of a% and b%?",
+    "back": "Net % change = a + b + (a × b) / 100 (use negative signs for decreases/discounts).",
+    "explanation": "Example: +20% followed by −20% yields 20 − 20 − 400/100 = −4% (always a net loss of x²/100 % when equal increase and decrease occur).",
+    "is_current_affairs": false,
+    "tags": ["maths", "shortcut"]
+  },
+  {
+    "topic_id": "p2-math-tw",
+    "card_type": "mcq",
+    "front": "A can complete a piece of work in 10 days and B can complete it in 15 days. Working together, in how many days will they finish the work?",
+    "back": "6 days",
+    "options": ["5 days", "6 days", "7.5 days", "8 days"],
+    "correct_option_index": 1,
+    "explanation": "Shortcut (ab)/(a+b) = (10 × 15)/(10 + 15) = 150/25 = 6 days. Alternatively, LCM(10,15)=30 units; combined rate = 3 + 2 = 5 units/day -> 30/5 = 6 days.",
+    "is_current_affairs": false,
+    "tags": ["maths", "time-and-work"]
+  },
+  {
+    "topic_id": "p2-math-pl",
+    "card_type": "basic",
+    "front": "State the fundamental Profit % and Loss % formulas and which base price they are always calculated on.",
+    "back": "Profit % = (Profit / CP) × 100; Loss % = (Loss / CP) × 100. Both are always calculated on Cost Price (CP), whereas Discount % is calculated on Marked Price (MP).",
+    "explanation": "Selling Price SP = CP × (100 + Profit%)/100 = MP × (100 − Discount%)/100.",
+    "is_current_affairs": false,
+    "tags": ["maths", "formula"]
+  },
+  {
+    "topic_id": "p2-math-td",
+    "card_type": "cloze",
+    "front": "When a traveller covers two equal distances at speeds x km/h and y km/h respectively, the average speed for the entire journey is {{c1::2xy / (x + y)::Harmonic mean}} km/h.",
+    "back": "2xy / (x + y)",
+    "explanation": "Never take the arithmetic average (x+y)/2 for equal distances; average speed is Total Distance / Total Time, which simplifies to the harmonic mean 2xy/(x+y).",
+    "is_current_affairs": false,
+    "tags": ["maths", "formula"]
+  },
+  {
+    "topic_id": "p2-math-mens",
+    "card_type": "basic",
+    "front": "State the 3D volume formulas for a Right Circular Cylinder, Cone, and Sphere.",
+    "back": "Cylinder: πr²h | Cone: (1/3)πr²h | Sphere: (4/3)πr³ (Hemisphere: (2/3)πr³).",
+    "explanation": "For the same radius r and height h, the volume ratio of Cylinder : Cone is always 3 : 1.",
+    "is_current_affairs": false,
+    "tags": ["maths", "mensuration"]
+  },
+  {
+    "topic_id": "p2-reas-coding",
+    "card_type": "mcq",
+    "front": "In a certain code language, CAT is written as 24. Using the same rule, how will DOG be written?",
+    "back": "26",
+    "options": ["24", "26", "28", "30"],
+    "correct_option_index": 1,
+    "explanation": "Alphabet position sum: C(3) + A(1) + T(20) = 24. Therefore, D(4) + O(15) + G(7) = 26.",
+    "mnemonic_note": "EJOTY = 5, 10, 15, 20, 25 speeds up alphabet rank lookups.",
+    "is_current_affairs": false,
+    "tags": ["reasoning", "coding"]
+  },
+  {
+    "topic_id": "p2-reas-cubes",
+    "card_type": "basic",
+    "front": "What is the key rule of a standard die in Cube & Dice reasoning problems?",
+    "back": "The sum of dots on any two opposite faces of a standard die is always 7 (1↔6, 2↔5, 3↔4). Hence two adjacent visible faces can never sum to 7 on a standard die.",
+    "explanation": "If any two adjacent faces sum to 7, it is a general (non-standard) die and must be solved using common-face rotation rules.",
+    "is_current_affairs": false,
+    "tags": ["reasoning", "dice"]
+  },
+  {
+    "topic_id": "p2-reas-series",
+    "card_type": "mcq",
+    "front": "Find the next term in the number series: 2, 6, 12, 20, 30, ?",
+    "back": "42",
+    "options": ["38", "40", "42", "44"],
+    "correct_option_index": 2,
+    "explanation": "Two ways to spot it: differences are +4, +6, +8, +10, +12 (30 + 12 = 42), or pattern n(n+1): 1×2, 2×3, 3×4, 4×5, 5×6, 6×7 = 42.",
+    "is_current_affairs": false,
+    "tags": ["reasoning", "series"]
+  },
+  {
+    "topic_id": "p3-eng-sva",
+    "card_type": "basic",
+    "front": "Which verb number (singular or plural) follows distributive words like 'each', 'every', 'either', 'neither', and 'everyone'?",
+    "back": "Always a SINGULAR verb (e.g., 'Each of the candidates HAS submitted the form'; 'Neither of the answers IS correct').",
+    "explanation": "Even when followed by 'of + plural noun', the true subject is the singular distributive pronoun.",
+    "is_current_affairs": false,
+    "tags": ["english", "grammar"]
+  },
+  {
+    "topic_id": "p3-eng-sva",
+    "card_type": "cloze",
+    "front": "Proximity Rule: 'Neither the teacher nor the students {{c1::were::was/were}} present in the hall.'",
+    "back": "were",
+    "explanation": "With 'neither...nor' or 'either...or', the verb agrees with the subject nearest to it ('students' is plural -> 'were').",
+    "is_current_affairs": false,
+    "tags": ["english", "grammar"]
+  },
+  {
+    "topic_id": "p3-eng-vocab",
+    "card_type": "mcq",
+    "front": "Choose the word closest in meaning (synonym) to 'BENEVOLENT':",
+    "back": "Kind",
+    "options": ["Hostile", "Kind", "Frugal", "Arrogant"],
+    "correct_option_index": 1,
+    "explanation": "Root 'bene-' means good/well (as in benefit, benediction) and 'vol-' means wish/will -> wishing well, kind, generous. Opposite: Malevolent.",
+    "is_current_affairs": false,
+    "tags": ["english", "vocabulary"]
+  },
+  {
+    "topic_id": "p3-eng-vpa",
+    "card_type": "mcq",
+    "front": "Fill in the blank: 'She has been ill ___ Monday.'",
+    "back": "since",
+    "options": ["for", "from", "since", "by"],
+    "correct_option_index": 2,
+    "explanation": "Use 'since' with a specific point of time (Monday, 2020, morning) in perfect/perfect-continuous tenses; use 'for' with a duration (three days, two hours).",
+    "is_current_affairs": false,
+    "tags": ["english", "prepositions"]
+  },
+  {
+    "topic_id": "p3-odia-kala",
+    "card_type": "basic",
+    "front": "ଓଡ଼ିଆ ବ୍ୟାକରଣରେ କାଳ (Tense) କେତେ ପ୍ରକାର ଓ କ'ଣ କ'ଣ?",
+    "back": "କାଳ ମୁଖ୍ୟତଃ ତିନି ପ୍ରକାର — ଅତୀତ କାଳ (Past), ବର୍ତ୍ତମାନ କାଳ (Present), ଏବଂ ଭବିଷ୍ୟତ କାଳ (Future)।",
+    "explanation": "ପ୍ରତ୍ୟେକ କାଳର ସାଧାରଣ, ଅସମ୍ପନ୍ନ, ସମ୍ପନ୍ନ ଓ ସମ୍ଭାବ୍ୟ ଆଦି ଉପବିଭାଗ ରହିଛି (BSE ଓଡ଼ିଶା ବ୍ୟାକରଣ ଅନୁଯାୟୀ)।",
+    "is_current_affairs": false,
+    "tags": ["odia", "grammar"]
+  },
+  {
+    "topic_id": "p3-odia-syn",
+    "card_type": "basic",
+    "front": "'ଜଳ' (Water) ଶବ୍ଦର ଚାରୋଟି ମୁଖ୍ୟ ଓଡ଼ିଆ ପ୍ରତିଶବ୍ଦ (Synonyms) ଲେଖ।",
+    "back": "ନୀର, ବାରି, ସଲିଳ, ଅମ୍ବୁ (ତଥା ତୋୟ, ଉଦକ, ପାନୀୟ)।",
+    "explanation": "ପ୍ରତିଶବ୍ଦ ପ୍ରଶ୍ନରେ ଜଳ, ସୂର୍ଯ୍ୟ, ଚନ୍ଦ୍ର, ପୃଥିବୀ ଓ ଅଗ୍ନିର ପ୍ରତିଶବ୍ଦ ବାରମ୍ବାର ପଚରାଯାଏ।",
+    "is_current_affairs": false,
+    "tags": ["odia", "synonyms"]
+  },
+  {
+    "topic_id": "p3-odia-ant",
+    "card_type": "mcq",
+    "front": "'ଆଲୋକ' ଶବ୍ଦର ବିପରୀତ ଶବ୍ଦ (Antonym) କ'ଣ?",
+    "back": "ଅନ୍ଧକାର",
+    "options": ["ଉଜ୍ଜ୍ୱଳ", "ଅନ୍ଧକାର", "କିରଣ", "ପ୍ରକାଶ"],
+    "correct_option_index": 1,
+    "explanation": "ଆଲୋକ (light) ର ବିପରୀତ ଅନ୍ଧକାର (darkness)। ଉଜ୍ଜ୍ୱଳ, କିରଣ ଓ ପ୍ରକାଶ ଆଲୋକ ସହିତ ସମ୍ପର୍କିତ।",
+    "is_current_affairs": false,
+    "tags": ["odia", "antonyms"]
+  },
+  {
+    "topic_id": "p4-comp-excel",
+    "card_type": "basic",
+    "front": "In MS Excel, what does '$A$1' signify, and which function key toggles between relative, mixed, and absolute cell references?",
+    "back": "'$A$1' is an Absolute Cell Reference (both column A and row 1 stay fixed when copied). Pressing F4 while editing a reference cycles: A1 → $A$1 → A$1 → $A1.",
+    "explanation": "Essential for Paper IV Excel tasks when dividing a column by a single fixed total cell or writing VLOOKUP table ranges.",
+    "is_current_affairs": false,
+    "tags": ["computer", "excel"]
+  },
+  {
+    "topic_id": "p4-comp-ppt",
+    "card_type": "mcq",
+    "front": "Which keyboard shortcut inserts a NEW SLIDE in MS PowerPoint?",
+    "back": "Ctrl + M",
+    "options": ["Ctrl + N", "Ctrl + M", "Ctrl + Shift + S", "Ctrl + D"],
+    "correct_option_index": 1,
+    "explanation": "Ctrl + M inserts a new slide in the current presentation, whereas Ctrl + N opens a brand-new presentation file and Ctrl + D duplicates the selected slide/object.",
+    "is_current_affairs": false,
+    "tags": ["computer", "powerpoint"]
+  }
+]

@@ -1,0 +1,44 @@
+{
+  "cards": [
+    {
+      "card_type": "mcq",
+      "front": "Which Indian space mission successfully soft-landed near the lunar south pole in August 2023?",
+      "options": ["Chandrayaan-2", "Chandrayaan-3", "Aditya-L1", "Gaganyaan-1"],
+      "correct_option_index": 1,
+      "explanation": "ISRO's Chandrayaan-3 Vikram lander touched down at Shiv Shakti Point on 23 August 2023 (now observed as National Space Day).",
+      "topic_id": "p1-sci-space",
+      "is_current_affairs": true,
+      "event_month": "2023-08",
+      "source_url": "https://www.isro.gov.in/Chandrayaan3.html",
+      "tags": ["isro", "space", "current-affairs"]
+    },
+    {
+      "card_type": "cloze",
+      "front": "The 16th Finance Commission of India was constituted under Article 280 with Dr. {{c1::Arvind Panagariya::Chairperson}} as its Chairman.",
+      "back": "Arvind Panagariya",
+      "explanation": "Its recommendations cover the five-year award period commencing 1 April 2026.",
+      "topic_id": "p1-polity-bodies",
+      "is_current_affairs": true,
+      "event_month": "2024-01",
+      "source_url": "https://pib.gov.in/",
+      "tags": ["finance-commission", "polity"]
+    },
+    {
+      "card_type": "basic",
+      "front": "Which coastal sanctuary in Odisha is renowned as the world's largest mass-nesting rookery for Olive Ridley sea turtles?",
+      "back": "Gahirmatha Marine Wildlife Sanctuary (Kendrapara district, Odisha), adjacent to Bhitarkanika National Park.",
+      "explanation": "Mass nesting ('arribada') occurs annually along the Gahirmatha, Rushikulya, and Devi river mouths.",
+      "topic_title": "Biodiversity, National Parks & Sanctuaries",
+      "is_current_affairs": false,
+      "source_url": "https://odishawildlife.org/",
+      "tags": ["odisha", "environment"]
+    },
+    {
+      "card_type": "mcq",
+      "front": "Intentional invalid sample card (only 3 options) to verify ingestion schema rejection.",
+      "options": ["Option A", "Option B", "Option C"],
+      "correct_option_index": 0,
+      "topic_id": "p1-ca-national"
+    }
+  ]
+}

@@ -1,0 +1,637 @@
+{
+  "exam": {
+    "id": "opsc-aso",
+    "name": "OPSC Assistant Section Officer (ASO)",
+    "code": "OPSC-ASO",
+    "is_active": true,
+    "negative_marking": 0.25,
+    "total_written_marks": 400,
+    "config": {
+      "short_name": "OPSC ASO",
+      "exam_date": null,
+      "papers": [
+        {
+          "code": "paper_1",
+          "title": "General Awareness",
+          "questions": 100,
+          "marks": 100,
+          "duration_min": 90,
+          "sec_per_question": 54,
+          "is_written": true,
+          "sections": [
+            {
+              "name": "General Awareness",
+              "questions": 100,
+              "marks": 100
+            }
+          ]
+        },
+        {
+          "code": "paper_2",
+          "title": "Reasoning & Mental Ability + Mathematics",
+          "questions": 100,
+          "marks": 100,
+          "duration_min": 90,
+          "sec_per_question": 54,
+          "is_written": true,
+          "sections": [
+            {
+              "name": "Section A: Reasoning & Mental Ability",
+              "questions": 50,
+              "marks": 50
+            },
+            {
+              "name": "Section B: Mathematics (Class X level)",
+              "questions": 50,
+              "marks": 50
+            }
+          ]
+        },
+        {
+          "code": "paper_3",
+          "title": "Language (English & Odia)",
+          "questions": 200,
+          "marks": 200,
+          "duration_min": 120,
+          "sec_per_question": 36,
+          "is_written": true,
+          "sections": [
+            {
+              "name": "English",
+              "questions": 100,
+              "marks": 100
+            },
+            {
+              "name": "Odia",
+              "questions": 100,
+              "marks": 100
+            }
+          ]
+        },
+        {
+          "code": "paper_4",
+          "title": "Skill Test in Computer Application (Practical)",
+          "questions": 5,
+          "marks": 50,
+          "duration_min": 60,
+          "is_written": false,
+          "qualifying_only": true,
+          "qualifying_pct": 40,
+          "qualifying_marks": 20,
+          "tasks": [
+            "MS Windows",
+            "MS Word",
+            "MS Excel",
+            "MS PowerPoint",
+            "MS Access"
+          ]
+        }
+      ],
+      "sectional_qualifying_pct": {
+        "UR": 35,
+        "SEBC": 35,
+        "SC": 30,
+        "ST": 30,
+        "PwD": 28
+      },
+      "merit": {
+        "basis": "Aggregate of Papers I–III (400 marks)",
+        "tie_breakers": [
+          "Higher marks in Paper I (General Awareness)",
+          "Older in age"
+        ]
+      },
+      "srs": {
+        "ca_ratio": 0.4,
+        "new_cards_per_day": 20,
+        "desired_retention": 0.9
+      },
+      "planner_defaults": {
+        "revision_buffer_pct": 22,
+        "daily_review_pct": 25,
+        "min_written_paper_share": 0.2,
+        "focus_weights": {
+          "paper_1": 1.0,
+          "paper_2": 1.0,
+          "paper_3": 1.0,
+          "paper_4": 0.6
+        }
+      },
+      "booklist": [
+        {
+          "paper_code": "paper_1",
+          "items": [
+            {
+              "title": "Lucent's General Knowledge",
+              "note": "Core static GK quick revision across History, Geography, Science, and Miscellaneous facts."
+            },
+            {
+              "title": "Indian Polity by M. Laxmikanth",
+              "note": "Selective reading: Preamble, Fundamental Rights, DPSP, Parliament, State Legislature, Judiciary, PRI, Constitutional Bodies."
+            },
+            {
+              "title": "A Brief History of Modern India (Spectrum)",
+              "note": "British expansion, socio-religious reforms, 1857 revolt, INC phases, and Gandhian era."
+            },
+            {
+              "title": "NCERT Textbooks (Classes VI–XII)",
+              "note": "Geography, Science, and Indian Economy fundamentals."
+            },
+            {
+              "title": "Odisha Economic Survey & Odisha Review / Utkal Prasanga (I&PR Dept)",
+              "note": "Authoritative Odisha schemes, economy data, cultural heritage, and current affairs."
+            },
+            {
+              "title": "PIB India, The Hindu & Sambad / Dharitri",
+              "note": "Daily national and Odisha current affairs for the last 12 months before exam."
+            }
+          ]
+        },
+        {
+          "paper_code": "paper_2",
+          "items": [
+            {
+              "title": "Quantitative Aptitude by R.S. Aggarwal",
+              "note": "Class X arithmetic, mensuration, and algebra speed practice."
+            },
+            {
+              "title": "A Modern Approach to Verbal & Non-Verbal Reasoning by R.S. Aggarwal",
+              "note": "Series, coding-decoding, syllogisms, cubes & dice, mirror/water images."
+            },
+            {
+              "title": "NCERT Mathematics (Classes IX–X)",
+              "note": "Concept clarity for algebra, statistics, probability, and 2D/3D mensuration."
+            }
+          ]
+        },
+        {
+          "paper_code": "paper_3",
+          "items": [
+            {
+              "title": "High School English Grammar & Composition (Wren & Martin)",
+              "note": "Rule foundation for tenses, subject-verb agreement, prepositions, and articles."
+            },
+            {
+              "title": "Objective General English by S.P. Bakshi",
+              "note": "Exam-oriented error spotting, sentence rearrangement, and vocabulary drills."
+            },
+            {
+              "title": "Word Power Made Easy by Norman Lewis",
+              "note": "Root-based vocabulary building for synonyms and antonyms."
+            },
+            {
+              "title": "BSE Odisha Class IX–X Odia Grammar (ମାଧ୍ୟମିକ ବ୍ୟାକରଣ)",
+              "note": "Standard official reference for Odia grammar, ପ୍ରତିଶବ୍ଦ, ବିପରୀତ ଶବ୍ଦ, and ଭ୍ରମ ସଂଶୋଧନ."
+            }
+          ]
+        },
+        {
+          "paper_code": "paper_4",
+          "items": [
+            {
+              "title": "Computer Fundamentals by P.K. Sinha",
+              "note": "Concepts of operating systems, hardware/software, networking, and office tools."
+            },
+            {
+              "title": "Hands-on MS Office Suite (Windows, Word, Excel, PowerPoint, Access)",
+              "note": "Timed 60-minute practical drills replicating the 5-task OPSC Skill Test format."
+            }
+          ]
+        }
+      ],
+      "skill_test_checklist": [
+        {
+          "area": "MS Windows",
+          "items": [
+            "Create nested folders, copy/move/rename files, and compress/extract ZIP archives",
+            "Use File Explorer search, file properties, Control Panel / Settings, and Task Manager",
+            "Take screenshots, manage desktop shortcuts, and configure print/display settings"
+          ]
+        },
+        {
+          "area": "MS Word",
+          "items": [
+            "Format official letters/notices with exact margins, line spacing, headers, footers, and page numbers",
+            "Create and style tables (merge/split cells, borders, shading, auto-fit, sorting)",
+            "Apply bullets/numbering, Find & Replace, Drop Cap, Watermark, and Columns",
+            "Execute Mail Merge (letter + recipient table) cleanly"
+          ]
+        },
+        {
+          "area": "MS Excel",
+          "items": [
+            "Write formulas using SUM, AVERAGE, COUNT, MIN, MAX, IF, COUNTIF, SUMIF, and VLOOKUP",
+            "Use relative vs absolute cell references ($A$1 toggled via F4)",
+            "Sort, auto-filter, apply conditional formatting, and freeze panes",
+            "Create formatted Bar, Column, Line, and Pie charts with titles and data labels"
+          ]
+        },
+        {
+          "area": "MS PowerPoint",
+          "items": [
+            "Build a 5-slide structured presentation with consistent theme, layouts, and Slide Master",
+            "Insert tables, SmartArt, charts, images, and slide numbers/footers",
+            "Apply clean slide transitions and entrance animations with timing"
+          ]
+        },
+        {
+          "area": "MS Access",
+          "items": [
+            "Create a database table in Design View with primary key and proper data types",
+            "Enter records, build Select Queries with criteria/sorting, and generate Forms and Reports"
+          ]
+        },
+        {
+          "area": "Internet & Email Usage",
+          "items": [
+            "Compose formal email with To, CC, BCC, subject, signature, and file attachments",
+            "Use browser bookmarks, downloads, PDF export, and safe search operators"
+          ]
+        }
+      ]
+    }
+  },
+  "includes": {
+    "cards": "opsc_aso_cards.json",
+    "pyqs": "opsc_aso_pyqs.json",
+    "prep_guide_markdown_file": "opsc_aso_prep_guide.md"
+  },
+  "syllabus": [
+    {
+      "id": "p1",
+      "level": "paper",
+      "paper_code": "paper_1",
+      "title": "Paper I: General Awareness",
+      "weightage": 10,
+      "est_hours": 0,
+      "priority": "very_high",
+      "is_skill_test": false,
+      "children": [
+        {
+          "id": "p1-ca",
+          "level": "subject",
+          "title": "Current National & International Events",
+          "weightage": 10,
+          "est_hours": 0,
+          "priority": "very_high",
+          "children": [
+            { "id": "p1-ca-national", "level": "topic", "title": "National Events", "weightage": 9, "est_hours": 10, "priority": "very_high" },
+            { "id": "p1-ca-intl", "level": "topic", "title": "International Events", "weightage": 7, "est_hours": 6, "priority": "high" },
+            { "id": "p1-ca-odisha", "level": "topic", "title": "Odisha Current Affairs", "weightage": 10, "est_hours": 10, "priority": "very_high" },
+            { "id": "p1-ca-sports", "level": "topic", "title": "Sports & Awards", "weightage": 6, "est_hours": 5, "priority": "moderate" },
+            { "id": "p1-ca-schemes", "level": "topic", "title": "Government Schemes & Reports", "weightage": 9, "est_hours": 8, "priority": "very_high" }
+          ]
+        },
+        {
+          "id": "p1-hist",
+          "level": "subject",
+          "title": "History of British Rule & Freedom Struggle",
+          "weightage": 8,
+          "est_hours": 0,
+          "priority": "high",
+          "children": [
+            { "id": "p1-hist-europeans", "level": "topic", "title": "Advent of Europeans & British Expansion", "weightage": 6, "est_hours": 5, "priority": "moderate" },
+            { "id": "p1-hist-reforms", "level": "topic", "title": "Socio-Religious Reforms", "weightage": 7, "est_hours": 5, "priority": "high" },
+            { "id": "p1-hist-1857", "level": "topic", "title": "Revolt of 1857", "weightage": 7, "est_hours": 4, "priority": "high" },
+            { "id": "p1-hist-inc", "level": "topic", "title": "INC Moderates & Extremists", "weightage": 8, "est_hours": 6, "priority": "high" },
+            { "id": "p1-hist-gandhi", "level": "topic", "title": "Gandhian Era & Independence", "weightage": 9, "est_hours": 8, "priority": "very_high" },
+            { "id": "p1-hist-odisha-freedom", "level": "topic", "title": "Odisha in the Freedom Struggle", "weightage": 9, "est_hours": 7, "priority": "very_high" }
+          ]
+        },
+        {
+          "id": "p1-polity",
+          "level": "subject",
+          "title": "Indian Constitution",
+          "weightage": 9,
+          "est_hours": 0,
+          "priority": "high",
+          "children": [
+            { "id": "p1-polity-preamble", "level": "topic", "title": "Making & Preamble", "weightage": 6, "est_hours": 4, "priority": "moderate" },
+            { "id": "p1-polity-fr", "level": "topic", "title": "Fundamental Rights, DPSP & Fundamental Duties", "weightage": 9, "est_hours": 7, "priority": "very_high" },
+            { "id": "p1-polity-exec", "level": "topic", "title": "Union & State Executive and Legislature", "weightage": 8, "est_hours": 8, "priority": "high" },
+            { "id": "p1-polity-judiciary", "level": "topic", "title": "Judiciary", "weightage": 7, "est_hours": 5, "priority": "high" },
+            { "id": "p1-polity-pri", "level": "topic", "title": "Panchayati Raj & Local Bodies", "weightage": 7, "est_hours": 5, "priority": "high" },
+            { "id": "p1-polity-bodies", "level": "topic", "title": "Constitutional & Statutory Bodies", "weightage": 8, "est_hours": 6, "priority": "high" },
+            { "id": "p1-polity-amend", "level": "topic", "title": "Amendments & Emergency Provisions", "weightage": 7, "est_hours": 5, "priority": "high" }
+          ]
+        },
+        {
+          "id": "p1-geo",
+          "level": "subject",
+          "title": "Physical Geography",
+          "weightage": 8,
+          "est_hours": 0,
+          "priority": "high",
+          "children": [
+            { "id": "p1-geo-world", "level": "topic", "title": "World Physical Geography", "weightage": 5, "est_hours": 5, "priority": "moderate" },
+            { "id": "p1-geo-india", "level": "topic", "title": "Indian Physical Geography", "weightage": 8, "est_hours": 8, "priority": "high" },
+            { "id": "p1-geo-odisha", "level": "topic", "title": "Odisha Physical Geography", "weightage": 9, "est_hours": 7, "priority": "very_high" }
+          ]
+        },
+        {
+          "id": "p1-odisha",
+          "level": "subject",
+          "title": "Odisha History, Culture, Economy & Schemes",
+          "weightage": 10,
+          "est_hours": 0,
+          "priority": "very_high",
+          "children": [
+            { "id": "p1-odisha-ancient", "level": "topic", "title": "Ancient & Medieval Odisha", "weightage": 8, "est_hours": 7, "priority": "very_high" },
+            { "id": "p1-odisha-culture", "level": "topic", "title": "Art, Architecture, Temples & Festivals", "weightage": 9, "est_hours": 7, "priority": "very_high" },
+            { "id": "p1-odisha-lit", "level": "topic", "title": "Literature & Personalities", "weightage": 7, "est_hours": 5, "priority": "high" },
+            { "id": "p1-odisha-tribes", "level": "topic", "title": "Tribes & Folk Culture", "weightage": 7, "est_hours": 5, "priority": "high" },
+            { "id": "p1-odisha-econ", "level": "topic", "title": "Odisha Economy", "weightage": 8, "est_hours": 6, "priority": "very_high" },
+            { "id": "p1-odisha-schemes", "level": "topic", "title": "Odisha Government Schemes", "weightage": 9, "est_hours": 7, "priority": "very_high" }
+          ]
+        },
+        {
+          "id": "p1-gov",
+          "level": "subject",
+          "title": "Governance & Civil Services",
+          "weightage": 6,
+          "est_hours": 0,
+          "priority": "moderate",
+          "children": [
+            { "id": "p1-gov-pubad", "level": "topic", "title": "Public Administration Basics", "weightage": 5, "est_hours": 4, "priority": "moderate" },
+            { "id": "p1-gov-civil", "level": "topic", "title": "Civil Services & Recruitment (Arts 308–323)", "weightage": 7, "est_hours": 5, "priority": "high" },
+            { "id": "p1-gov-egov", "level": "topic", "title": "e-Governance, RTI & Right to Public Services", "weightage": 6, "est_hours": 4, "priority": "moderate" }
+          ]
+        },
+        {
+          "id": "p1-econ",
+          "level": "subject",
+          "title": "Indian Economy",
+          "weightage": 8,
+          "est_hours": 0,
+          "priority": "high",
+          "children": [
+            { "id": "p1-econ-basics", "level": "topic", "title": "Basic Concepts & National Income", "weightage": 6, "est_hours": 5, "priority": "moderate" },
+            { "id": "p1-econ-banking", "level": "topic", "title": "Banking & Monetary Policy", "weightage": 8, "est_hours": 6, "priority": "high" },
+            { "id": "p1-econ-fiscal", "level": "topic", "title": "Budget, Fiscal Policy & GST", "weightage": 8, "est_hours": 6, "priority": "high" },
+            { "id": "p1-econ-planning", "level": "topic", "title": "Planning, NITI Aayog, Poverty & Employment Schemes", "weightage": 7, "est_hours": 5, "priority": "high" }
+          ]
+        },
+        {
+          "id": "p1-def",
+          "level": "subject",
+          "title": "Defence & Armed Forces",
+          "weightage": 6,
+          "est_hours": 0,
+          "priority": "moderate",
+          "children": [
+            { "id": "p1-def-ranks", "level": "topic", "title": "Structure & Ranks", "weightage": 5, "est_hours": 3, "priority": "moderate" },
+            { "id": "p1-def-tech", "level": "topic", "title": "Exercises, Missiles & Defence Technology", "weightage": 7, "est_hours": 5, "priority": "high" },
+            { "id": "p1-def-paramil", "level": "topic", "title": "Paramilitary & Internal Security", "weightage": 5, "est_hours": 3, "priority": "moderate" }
+          ]
+        },
+        {
+          "id": "p1-sci",
+          "level": "subject",
+          "title": "Science & Inventions",
+          "weightage": 7,
+          "est_hours": 0,
+          "priority": "moderate",
+          "children": [
+            { "id": "p1-sci-physics", "level": "topic", "title": "Physics in Daily Life", "weightage": 6, "est_hours": 5, "priority": "moderate" },
+            { "id": "p1-sci-chem", "level": "topic", "title": "Chemistry in Daily Life", "weightage": 6, "est_hours": 5, "priority": "moderate" },
+            { "id": "p1-sci-bio", "level": "topic", "title": "Biology & Human Health", "weightage": 7, "est_hours": 6, "priority": "high" },
+            { "id": "p1-sci-space", "level": "topic", "title": "Space & ISRO", "weightage": 7, "est_hours": 5, "priority": "high" },
+            { "id": "p1-sci-inv", "level": "topic", "title": "Inventions & Discoveries", "weightage": 5, "est_hours": 4, "priority": "moderate" }
+          ]
+        },
+        {
+          "id": "p1-env",
+          "level": "subject",
+          "title": "Environment, Ecology, Biodiversity & Climate Change",
+          "weightage": 7,
+          "est_hours": 0,
+          "priority": "high",
+          "children": [
+            { "id": "p1-env-eco", "level": "topic", "title": "Ecology & Ecosystems", "weightage": 6, "est_hours": 4, "priority": "moderate" },
+            { "id": "p1-env-bio", "level": "topic", "title": "Biodiversity, National Parks & Sanctuaries", "weightage": 8, "est_hours": 6, "priority": "high" },
+            { "id": "p1-env-climate", "level": "topic", "title": "Climate Change, Conventions & Pollution", "weightage": 7, "est_hours": 5, "priority": "high" },
+            { "id": "p1-env-disaster", "level": "topic", "title": "Disaster Management", "weightage": 6, "est_hours": 4, "priority": "moderate" }
+          ]
+        },
+        {
+          "id": "p1-inst",
+          "level": "subject",
+          "title": "National & International Institutions",
+          "weightage": 7,
+          "est_hours": 0,
+          "priority": "moderate",
+          "children": [
+            { "id": "p1-inst-un", "level": "topic", "title": "UN & Specialised Agencies", "weightage": 6, "est_hours": 4, "priority": "moderate" },
+            { "id": "p1-inst-intl", "level": "topic", "title": "International Organisations (WTO, IMF, World Bank, BRICS, SCO, ASEAN, G20)", "weightage": 7, "est_hours": 5, "priority": "high" },
+            { "id": "p1-inst-nat", "level": "topic", "title": "National Institutions (RBI, SEBI, ECI, CAG, NHRC)", "weightage": 7, "est_hours": 5, "priority": "high" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "level": "paper",
+      "paper_code": "paper_2",
+      "title": "Paper II: Reasoning & Mental Ability + Mathematics",
+      "weightage": 9,
+      "est_hours": 0,
+      "priority": "high",
+      "is_skill_test": false,
+      "children": [
+        {
+          "id": "p2-reas",
+          "level": "subject",
+          "title": "Section A: Reasoning & Mental Ability",
+          "weightage": 8,
+          "est_hours": 0,
+          "priority": "high",
+          "children": [
+            { "id": "p2-reas-coding", "level": "topic", "title": "Coding-Decoding", "weightage": 8, "est_hours": 4, "priority": "high" },
+            { "id": "p2-reas-series", "level": "topic", "title": "Number & Alphabet Series", "weightage": 8, "est_hours": 5, "priority": "high" },
+            { "id": "p2-reas-ranking", "level": "topic", "title": "Ranking", "weightage": 7, "est_hours": 4, "priority": "high" },
+            { "id": "p2-reas-arith", "level": "topic", "title": "Arithmetic Reasoning", "weightage": 7, "est_hours": 4, "priority": "high" },
+            { "id": "p2-reas-age", "level": "topic", "title": "Age Problems", "weightage": 6, "est_hours": 4, "priority": "moderate" },
+            { "id": "p2-reas-nonverbal", "level": "topic", "title": "Non-Verbal Series", "weightage": 6, "est_hours": 4, "priority": "moderate" },
+            { "id": "p2-reas-cubes", "level": "topic", "title": "Cubes & Dice", "weightage": 7, "est_hours": 4, "priority": "high" },
+            { "id": "p2-reas-mirror", "level": "topic", "title": "Mirror & Water Images", "weightage": 6, "est_hours": 4, "priority": "moderate" },
+            { "id": "p2-reas-syllogism", "level": "topic", "title": "Syllogisms & Blood Relations", "weightage": 8, "est_hours": 5, "priority": "high" }
+          ]
+        },
+        {
+          "id": "p2-math",
+          "level": "subject",
+          "title": "Section B: Mathematics (Class X Level)",
+          "weightage": 9,
+          "est_hours": 0,
+          "priority": "high",
+          "children": [
+            { "id": "p2-math-pct", "level": "topic", "title": "Percentage", "weightage": 9, "est_hours": 5, "priority": "very_high" },
+            { "id": "p2-math-pl", "level": "topic", "title": "Profit & Loss", "weightage": 9, "est_hours": 5, "priority": "very_high" },
+            { "id": "p2-math-sici", "level": "topic", "title": "SI & CI", "weightage": 8, "est_hours": 5, "priority": "high" },
+            { "id": "p2-math-avg", "level": "topic", "title": "Average", "weightage": 7, "est_hours": 4, "priority": "high" },
+            { "id": "p2-math-ratio", "level": "topic", "title": "Ratio & Proportion", "weightage": 8, "est_hours": 5, "priority": "high" },
+            { "id": "p2-math-tw", "level": "topic", "title": "Time & Work", "weightage": 8, "est_hours": 5, "priority": "high" },
+            { "id": "p2-math-td", "level": "topic", "title": "Time & Distance", "weightage": 8, "est_hours": 5, "priority": "high" },
+            { "id": "p2-math-alg", "level": "topic", "title": "Algebra", "weightage": 7, "est_hours": 6, "priority": "high" },
+            { "id": "p2-math-stat", "level": "topic", "title": "Statistics & Probability", "weightage": 7, "est_hours": 5, "priority": "high" },
+            { "id": "p2-math-mens", "level": "topic", "title": "2D & 3D Mensuration", "weightage": 8, "est_hours": 7, "priority": "high" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "level": "paper",
+      "paper_code": "paper_3",
+      "title": "Paper III: Language (English & Odia)",
+      "weightage": 10,
+      "est_hours": 0,
+      "priority": "very_high",
+      "is_skill_test": false,
+      "children": [
+        {
+          "id": "p3-eng",
+          "level": "subject",
+          "title": "English Language",
+          "weightage": 9,
+          "est_hours": 0,
+          "priority": "high",
+          "children": [
+            { "id": "p3-eng-sva", "level": "topic", "title": "Subject-Verb Agreement", "weightage": 9, "est_hours": 4, "priority": "very_high" },
+            { "id": "p3-eng-tenses", "level": "topic", "title": "Tenses", "weightage": 8, "est_hours": 5, "priority": "high" },
+            { "id": "p3-eng-vpa", "level": "topic", "title": "Verbs, Prepositions & Adverbs", "weightage": 8, "est_hours": 5, "priority": "high" },
+            { "id": "p3-eng-art", "level": "topic", "title": "Articles & Fill-in-the-Blanks", "weightage": 7, "est_hours": 4, "priority": "high" },
+            { "id": "p3-eng-err", "level": "topic", "title": "Error Correction", "weightage": 9, "est_hours": 5, "priority": "very_high" },
+            { "id": "p3-eng-rearr", "level": "topic", "title": "Sentence Rearrangement", "weightage": 7, "est_hours": 4, "priority": "high" },
+            { "id": "p3-eng-vocab", "level": "topic", "title": "Synonyms & Antonyms", "weightage": 8, "est_hours": 5, "priority": "high" },
+            { "id": "p3-eng-rc", "level": "topic", "title": "Reading Comprehension", "weightage": 8, "est_hours": 5, "priority": "high" }
+          ]
+        },
+        {
+          "id": "p3-odia",
+          "level": "subject",
+          "title": "Odia Language",
+          "title_local": "ଓଡ଼ିଆ ବ୍ୟାକରଣ",
+          "weightage": 9,
+          "est_hours": 0,
+          "priority": "high",
+          "children": [
+            { "id": "p3-odia-kriya", "level": "topic", "title": "Verb", "title_local": "କ୍ରିୟା", "weightage": 7, "est_hours": 4, "priority": "high" },
+            { "id": "p3-odia-kala", "level": "topic", "title": "Tense", "title_local": "କାଳ", "weightage": 8, "est_hours": 4, "priority": "high" },
+            { "id": "p3-odia-kriyabis", "level": "topic", "title": "Adverb", "title_local": "କ୍ରିୟା ବିଶେଷଣ", "weightage": 7, "est_hours": 4, "priority": "moderate" },
+            { "id": "p3-odia-sva", "level": "topic", "title": "Subject-Verb Concord", "title_local": "କର୍ତ୍ତା-କ୍ରିୟା ସମ୍ବନ୍ଧ", "weightage": 8, "est_hours": 4, "priority": "high" },
+            { "id": "p3-odia-err", "level": "topic", "title": "Error Correction", "title_local": "ଭ୍ରମ ସଂଶୋଧନ", "weightage": 9, "est_hours": 5, "priority": "very_high" },
+            { "id": "p3-odia-syn", "level": "topic", "title": "Synonyms", "title_local": "ପ୍ରତିଶବ୍ଦ", "weightage": 8, "est_hours": 5, "priority": "high" },
+            { "id": "p3-odia-ant", "level": "topic", "title": "Antonyms", "title_local": "ବିପରୀତ ଶବ୍ଦ", "weightage": 8, "est_hours": 5, "priority": "high" },
+            { "id": "p3-odia-rearr", "level": "topic", "title": "Sentence Rearrangement", "title_local": "ବାକ୍ୟ ପୁନର୍ବିନ୍ୟାସ", "weightage": 7, "est_hours": 4, "priority": "high" },
+            { "id": "p3-odia-rc", "level": "topic", "title": "Comprehension", "title_local": "ଅନୁଚ୍ଛେଦ", "weightage": 8, "est_hours": 5, "priority": "high" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "level": "paper",
+      "paper_code": "paper_4",
+      "title": "Paper IV: Skill Test in Computer Application (Practical)",
+      "weightage": 5,
+      "est_hours": 0,
+      "priority": "moderate",
+      "is_skill_test": true,
+      "children": [
+        {
+          "id": "p4-comp",
+          "level": "subject",
+          "title": "Computer Application Practical",
+          "weightage": 5,
+          "est_hours": 0,
+          "priority": "moderate",
+          "is_skill_test": true,
+          "children": [
+            { "id": "p4-comp-fund", "level": "topic", "title": "Computer Fundamentals", "weightage": 5, "est_hours": 3, "priority": "moderate", "is_skill_test": true },
+            { "id": "p4-comp-win", "level": "topic", "title": "MS Windows", "weightage": 6, "est_hours": 3, "priority": "moderate", "is_skill_test": true },
+            { "id": "p4-comp-word", "level": "topic", "title": "MS Word", "weightage": 8, "est_hours": 5, "priority": "high", "is_skill_test": true },
+            { "id": "p4-comp-excel", "level": "topic", "title": "MS Excel", "weightage": 9, "est_hours": 5, "priority": "high", "is_skill_test": true },
+            { "id": "p4-comp-ppt", "level": "topic", "title": "MS PowerPoint", "weightage": 7, "est_hours": 4, "priority": "moderate", "is_skill_test": true },
+            { "id": "p4-comp-access", "level": "topic", "title": "MS Access", "weightage": 7, "est_hours": 4, "priority": "high", "is_skill_test": true },
+            { "id": "p4-comp-net", "level": "topic", "title": "Internet Usage & Services", "weightage": 5, "est_hours": 3, "priority": "moderate", "is_skill_test": true }
+          ]
+        }
+      ]
+    }
+  ],
+  "source_profiles": [
+    {
+      "name": "PIB India English Releases",
+      "source_type": "rss",
+      "url_or_query": "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
+      "default_topic_id": "p1-ca-national",
+      "is_current_affairs": true,
+      "enabled": true
+    },
+    {
+      "name": "The Hindu National News",
+      "source_type": "rss",
+      "url_or_query": "https://www.thehindu.com/news/national/feeder/default.rss",
+      "default_topic_id": "p1-ca-national",
+      "is_current_affairs": true,
+      "enabled": true
+    },
+    {
+      "name": "PRS India Legislative Research",
+      "source_type": "webpage",
+      "url_or_query": "https://prsindia.org/",
+      "default_topic_id": "p1-polity-exec",
+      "is_current_affairs": true,
+      "enabled": true
+    },
+    {
+      "name": "Odisha I&PR / Govt Schemes",
+      "source_type": "search_query",
+      "url_or_query": "Odisha government scheme",
+      "default_topic_id": "p1-odisha-schemes",
+      "is_current_affairs": true,
+      "enabled": true
+    },
+    {
+      "name": "Odisha Cabinet Decisions",
+      "source_type": "search_query",
+      "url_or_query": "Odisha cabinet decision",
+      "default_topic_id": "p1-ca-odisha",
+      "is_current_affairs": true,
+      "enabled": true
+    },
+    {
+      "name": "OPSC Notifications & Updates",
+      "source_type": "search_query",
+      "url_or_query": "OPSC notification",
+      "default_topic_id": "p1-ca-odisha",
+      "is_current_affairs": true,
+      "enabled": true
+    },
+    {
+      "name": "India Defence Exercises",
+      "source_type": "search_query",
+      "url_or_query": "India defence exercise",
+      "default_topic_id": "p1-def-tech",
+      "is_current_affairs": true,
+      "enabled": true
+    },
+    {
+      "name": "RBI Monetary Policy Updates",
+      "source_type": "search_query",
+      "url_or_query": "RBI monetary policy",
+      "default_topic_id": "p1-econ-banking",
+      "is_current_affairs": true,
+      "enabled": true
+    },
+    {
+      "name": "ISRO Space Launches",
+      "source_type": "search_query",
+      "url_or_query": "ISRO launch",
+      "default_topic_id": "p1-sci-space",
+      "is_current_affairs": true,
+      "enabled": true
+    }
+  ]
+}

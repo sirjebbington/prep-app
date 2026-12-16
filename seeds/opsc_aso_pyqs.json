@@ -1,0 +1,222 @@
+[
+  {
+    "year": 2024,
+    "paper_code": "paper_1",
+    "subject": "Odisha History, Culture, Economy & Schemes",
+    "topic_id": "p1-hist-odisha-freedom",
+    "question_text": "Who became the first Chief Minister (Premier) of Odisha after India's independence in 1947?",
+    "options": ["Harekrushna Mahtab", "Nabakrushna Choudhury", "Biju Patnaik", "Biswanath Das"],
+    "correct_option_index": 0,
+    "explanation": "Dr. Harekrushna Mahtab ('Utkal Keshari') served as the Premier/Chief Minister of Odisha from April 1946 to May 1950 (and again 1956–1961), overseeing the merger of the princely states into Odisha.",
+    "source_note": "SAMPLE item in OPSC ASO format — not from an official paper; replace via import_pyq.py"
+  },
+  {
+    "year": 2024,
+    "paper_code": "paper_1",
+    "subject": "Indian Constitution",
+    "topic_id": "p1-polity-bodies",
+    "question_text": "Which Article of the Constitution of India provides for the establishment of the Finance Commission?",
+    "options": ["Article 263", "Article 280", "Article 315", "Article 324"],
+    "correct_option_index": 1,
+    "explanation": "Article 280 mandates the President of India to constitute a Finance Commission every five years (or earlier) to recommend distribution of net tax proceeds between the Union and States.",
+    "source_note": "SAMPLE item in OPSC ASO format — not from an official paper; replace via import_pyq.py"
+  },
+  {
+    "year": 2024,
+    "paper_code": "paper_1",
+    "subject": "Environment, Ecology, Biodiversity & Climate Change",
+    "topic_id": "p1-env-bio",
+    "question_text": "Simlipal National Park and Tiger Reserve is located in which district of Odisha?",
+    "options": ["Kendrapara", "Mayurbhanj", "Koraput", "Angul"],
+    "correct_option_index": 1,
+    "explanation": "Simlipal lies in Mayurbhanj district in northern Odisha and has been part of the UNESCO World Network of Biosphere Reserves since 2009.",
+    "source_note": "SAMPLE item in OPSC ASO format — not from an official paper; replace via import_pyq.py"
+  },
+  {
+    "year": 2023,
+    "paper_code": "paper_1",
+    "subject": "History of British Rule & Freedom Struggle",
+    "topic_id": "p1-hist-gandhi",
+    "question_text": "In which year was the Quit India Movement ('Bharat Chhodo Andolan') launched by the Indian National Congress?",
+    "options": ["1930", "1940", "1942", "1945"],
+    "correct_option_index": 2,
+    "explanation": "The Quit India Resolution was passed at the Bombay session (Gowalia Tank Maidan) on 8 August 1942, where Mahatma Gandhi gave the call of 'Do or Die'.",
+    "source_note": "SAMPLE item in OPSC ASO format — not from an official paper; replace via import_pyq.py"
+  },
+  {
+    "year": 2023,
+    "paper_code": "paper_1",
+    "subject": "Science & Inventions",
+    "topic_id": "p1-sci-chem",
+    "question_text": "Which gas is the most abundant constituent of Earth's dry atmosphere?",
+    "options": ["Oxygen", "Carbon Dioxide", "Argon", "Nitrogen"],
+    "correct_option_index": 3,
+    "explanation": "Dry air contains approximately 78.08% Nitrogen, 20.95% Oxygen, 0.93% Argon, and ~0.04% Carbon Dioxide.",
+    "source_note": "SAMPLE item in OPSC ASO format — not from an official paper; replace via import_pyq.py"
+  },
+  {
+    "year": 2023,
+    "paper_code": "paper_1",
+    "subject": "National & International Institutions",
+    "topic_id": "p1-inst-un",
+    "question_text": "Where is the headquarters of the International Court of Justice (ICJ) located?",
+    "options": ["Geneva", "New York", "The Hague", "Vienna"],
+    "correct_option_index": 2,
+    "explanation": "The ICJ is the only one of the six principal organs of the United Nations not located in New York; it sits at the Peace Palace in The Hague, Netherlands.",
+    "source_note": "SAMPLE item in OPSC ASO format — not from an official paper; replace via import_pyq.py"
+  },
+  {
+    "year": 2024,
+    "paper_code": "paper_1",
+    "subject": "Odisha History, Culture, Economy & Schemes",
+    "topic_id": "p1-odisha-culture",
+    "question_text": "The world-famous Rath Yatra of Lord Jagannath at Puri is celebrated in which traditional lunar month?",
+    "options": ["Chaitra", "Ashadha", "Kartika", "Magha"],
+    "correct_option_index": 1,
+    "explanation": "Rath Yatra begins on Ashadha Shukla Paksha Dwitiya (second day of the bright fortnight of Ashadha, usually June/July).",
+    "source_note": "SAMPLE item in OPSC ASO format — not from an official paper; replace via import_pyq.py"
+  },
+  {
+    "year": 2023,
+    "paper_code": "paper_1",
+    "subject": "Indian Economy",
+    "topic_id": "p1-econ-banking",
+    "question_text": "Who serves as the ex-officio Chairperson of the Monetary Policy Committee (MPC) of India?",
+    "options": ["Union Finance Minister", "Governor of the Reserve Bank of India", "Chief Economic Adviser", "Secretary, Department of Economic Affairs"],
+    "correct_option_index": 1,
+    "explanation": "Constituted under Section 45ZB of the RBI Act, 1934, the 6-member MPC is chaired ex-officio by the Governor of the Reserve Bank of India, who also holds a casting vote in case of a tie.",
+    "source_note": "SAMPLE item in OPSC ASO format — not from an official paper; replace via import_pyq.py"
+  },
+  {
+    "year": 2024,
+    "paper_code": "paper_2",
+    "subject": "Section A: Reasoning & Mental Ability",
+    "topic_id": "p2-reas-series",
+    "question_text": "Find the next number in the series: 3, 9, 27, 81, ?",
+    "options": ["162", "216", "243", "324"],
+    "correct_option_index": 2,
+    "explanation": "Each term is multiplied by 3 (geometric progression 3¹, 3², 3³, 3⁴, 3⁵): 81 × 3 = 243.",
+    "source_note": "SAMPLE item in OPSC ASO format — not from an official paper; replace via import_pyq.py"
+  },
+  {
+    "year": 2024,
+    "paper_code": "paper_2",
+    "subject": "Section A: Reasoning & Mental Ability",
+    "topic_id": "p2-reas-coding",
+    "question_text": "In a certain code language, TEACHER is written as VGCEJGT. How will CHILDREN be written in that code?",
+    "options": ["EJKNFTGP", "EJKNFGTP", "EJKMFTGP", "DIJMFSHO"],
+    "correct_option_index": 0,
+    "explanation": "Every letter shifts forward by +2 positions: C→E, H→J, I→K, L→N, D→F, R→T, E→G, N→P, giving EJKNFTGP.",
+    "source_note": "SAMPLE item in OPSC ASO format — not from an official paper; replace via import_pyq.py"
+  },
+  {
+    "year": 2023,
+    "paper_code": "paper_2",
+    "subject": "Section A: Reasoning & Mental Ability",
+    "topic_id": "p2-reas-syllogism",
+    "question_text": "Pointing to a photograph, a man says, 'He is the son of my mother's only brother.' How is the person in the photograph related to the man?",
+    "options": ["Brother", "Nephew", "Cousin", "Uncle"],
+    "correct_option_index": 2,
+    "explanation": "Mother's only brother is the maternal uncle; the maternal uncle's son is the man's cousin.",
+    "source_note": "SAMPLE item in OPSC ASO format — not from an official paper; replace via import_pyq.py"
+  },
+  {
+    "year": 2023,
+    "paper_code": "paper_2",
+    "subject": "Section A: Reasoning & Mental Ability",
+    "topic_id": "p2-reas-ranking",
+    "question_text": "In a row of students, Anita is 7th from the left end and 12th from the right end. How many students are there in the row?",
+    "options": ["17", "18", "19", "20"],
+    "correct_option_index": 1,
+    "explanation": "Total = (Rank from Left + Rank from Right) − 1 = (7 + 12) − 1 = 18.",
+    "source_note": "SAMPLE item in OPSC ASO format — not from an official paper; replace via import_pyq.py"
+  },
+  {
+    "year": 2024,
+    "paper_code": "paper_2",
+    "subject": "Section B: Mathematics (Class X Level)",
+    "topic_id": "p2-math-sici",
+    "question_text": "At what annual rate of Simple Interest will a sum of money double itself in 8 years?",
+    "options": ["10%", "12%", "12.5%", "15%"],
+    "correct_option_index": 2,
+    "explanation": "To double, SI = P. Using SI = PRT/100 → P = P × R × 8 / 100 → R = 100 / 8 = 12.5% per annum.",
+    "source_note": "SAMPLE item in OPSC ASO format — not from an official paper; replace via import_pyq.py"
+  },
+  {
+    "year": 2024,
+    "paper_code": "paper_2",
+    "subject": "Section B: Mathematics (Class X Level)",
+    "topic_id": "p2-math-pl",
+    "question_text": "A shopkeeper buys an article for ₹400 and sells it for ₹500. What is his profit percentage?",
+    "options": ["20%", "22.5%", "25%", "30%"],
+    "correct_option_index": 2,
+    "explanation": "Profit = 500 − 400 = ₹100. Profit % = (Profit / CP) × 100 = (100 / 400) × 100 = 25%.",
+    "source_note": "SAMPLE item in OPSC ASO format — not from an official paper; replace via import_pyq.py"
+  },
+  {
+    "year": 2023,
+    "paper_code": "paper_2",
+    "subject": "Section B: Mathematics (Class X Level)",
+    "topic_id": "p2-math-avg",
+    "question_text": "What is the average of the first 10 natural numbers (1 to 10)?",
+    "options": ["5", "5.5", "6", "6.5"],
+    "correct_option_index": 1,
+    "explanation": "Average of first n natural numbers = (n + 1) / 2 = (10 + 1) / 2 = 5.5.",
+    "source_note": "SAMPLE item in OPSC ASO format — not from an official paper; replace via import_pyq.py"
+  },
+  {
+    "year": 2024,
+    "paper_code": "paper_3",
+    "subject": "English",
+    "topic_id": "p3-eng-sva",
+    "question_text": "Choose the grammatically correct verb: 'One of my friends ___ a doctor in Cuttack.'",
+    "options": ["is", "are", "were", "have been"],
+    "correct_option_index": 0,
+    "explanation": "In the structure 'One of + plural noun', the head subject is 'One' (singular), so it takes the singular verb 'is'.",
+    "source_note": "SAMPLE item in OPSC ASO format — not from an official paper; replace via import_pyq.py"
+  },
+  {
+    "year": 2024,
+    "paper_code": "paper_3",
+    "subject": "English",
+    "topic_id": "p3-eng-vocab",
+    "question_text": "Choose the word opposite in meaning (antonym) to 'ANCIENT':",
+    "options": ["Archaic", "Historic", "Modern", "Primitive"],
+    "correct_option_index": 2,
+    "explanation": "Ancient means belonging to the very distant past; its direct antonym is Modern.",
+    "source_note": "SAMPLE item in OPSC ASO format — not from an official paper; replace via import_pyq.py"
+  },
+  {
+    "year": 2023,
+    "paper_code": "paper_3",
+    "subject": "English",
+    "topic_id": "p3-eng-vpa",
+    "question_text": "Fill in the blank with the appropriate preposition: 'Rohan is very good ___ mathematics.'",
+    "options": ["in", "at", "on", "with"],
+    "correct_option_index": 1,
+    "explanation": "Standard idiomatic usage is 'good at' / 'weak in' a subject or skill.",
+    "source_note": "SAMPLE item in OPSC ASO format — not from an official paper; replace via import_pyq.py"
+  },
+  {
+    "year": 2024,
+    "paper_code": "paper_3",
+    "subject": "Odia",
+    "topic_id": "p3-odia-syn",
+    "question_text": "'ସୂର୍ଯ୍ୟ' ଶବ୍ଦର ସଠିକ୍ ପ୍ରତିଶବ୍ଦ (Synonym) ବାଛ।",
+    "options": ["ରବି", "ଚନ୍ଦ୍ର", "ତାରା", "ମେଘ"],
+    "correct_option_index": 0,
+    "explanation": "ସୂର୍ଯ୍ୟର ପ୍ରତିଶବ୍ଦ: ରବି, ଭାନୁ, ଭାସ୍କର, ଦିବାକର, ଆଦିତ୍ୟ।",
+    "source_note": "SAMPLE item in OPSC ASO format — not from an official paper; replace via import_pyq.py"
+  },
+  {
+    "year": 2023,
+    "paper_code": "paper_3",
+    "subject": "Odia",
+    "topic_id": "p3-odia-ant",
+    "question_text": "'ଦିନ' ଶବ୍ଦର ବିପରୀତ ଶବ୍ଦ (Antonym) କ'ଣ?",
+    "options": ["ସକାଳ", "ସନ୍ଧ୍ୟା", "ରାତି", "ମଧ୍ୟାହ୍ନ"],
+    "correct_option_index": 2,
+    "explanation": "ଦିନ (day) ର ସଠିକ୍ ବିପରୀତ ଶବ୍ଦ ହେଉଛି ରାତି (night)।",
+    "source_note": "SAMPLE item in OPSC ASO format — not from an official paper; replace via import_pyq.py"
+  }
+]

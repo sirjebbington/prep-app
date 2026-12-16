@@ -1,0 +1,4 @@
+year,paper_code,subject,topic_id,topic_title,question_text,option_a,option_b,option_c,option_d,correct_option,explanation,source_note
+2022,paper_1,Indian Constitution,p1-polity-fr,,Which Article of the Indian Constitution guarantees Protection of Life and Personal Liberty?,Article 19,Article 20,Article 21,Article 22,C,Article 21 states that no person shall be deprived of his life or personal liberty except according to procedure established by law.,Sample CSV import
+2022,paper_2,Section B: Mathematics (Class X Level),p2-math-pct,,If 20% of a number is 45 then what is the number?,180,200,225,250,C,"Let number be x: 0.20x = 45 -> x = 45 / 0.20 = 225.",Sample CSV import
+2022,paper_3,English,p3-eng-art,,Choose the correct article: 'He is ___ honest officer.',a,an,the,no article,B,"'Honest' starts with a silent 'h' and a vowel sound, so it takes 'an'.",Sample CSV import

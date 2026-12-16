@@ -1,0 +1,13 @@
+.venv/
+frontend/node_modules/
+frontend/dist/
+.env
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+staging/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
