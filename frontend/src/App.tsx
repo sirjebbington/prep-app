@@ -6,6 +6,7 @@ import { CardsPage } from './pages/CardsPage';
 import { GuidePage } from './pages/GuidePage';
 import { LoginPage } from './pages/LoginPage';
 import { PyqsPage } from './pages/PyqsPage';
+import { ResourcesPage } from './pages/ResourcesPage';
 import { StatsPage } from './pages/StatsPage';
 import { TodayPage } from './pages/TodayPage';
 
@@ -28,6 +29,7 @@ export function App() {
         <Route path="/cards" element={<CardsPage />} />
         <Route path="/pyqs" element={<PyqsPage />} />
         <Route path="/pyqs/mock" element={<PyqsPage />} />
+        <Route path="/resources" element={<ResourcesPage />} />
         <Route path="/guide" element={<GuidePage />} />
         <Route path="/stats" element={<StatsPage />} />
         <Route

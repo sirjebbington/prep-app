@@ -12,7 +12,7 @@ from sqlalchemy import func, select
 from backend.config import get_settings
 from backend.db import SessionLocal, init_db
 from backend.models import Exam
-from backend.routers import admin, auth, cards, exams, mocks, plans, pyqs, stats
+from backend.routers import admin, auth, cards, exams, mocks, plans, pyqs, resources, stats
 from backend.security import csrf_middleware
 from backend.seed import load_seed
 
@@ -45,6 +45,7 @@ app.include_router(auth.router, prefix="/api")
 app.include_router(exams.router, prefix="/api")
 app.include_router(cards.router, prefix="/api")
 app.include_router(pyqs.router, prefix="/api")
+app.include_router(resources.router, prefix="/api")
 app.include_router(mocks.router, prefix="/api")
 app.include_router(plans.router, prefix="/api")
 app.include_router(stats.router, prefix="/api")

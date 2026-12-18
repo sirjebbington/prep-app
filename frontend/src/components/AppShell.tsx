@@ -54,6 +54,16 @@ const PRIMARY_NAV: NavItem[] = [
     ),
   },
   {
+    to: '/resources',
+    label: 'Resources',
+    icon: (active) => (
+      <svg className="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={active ? '2.2' : '1.8'}>
+        <circle cx="12" cy="12" r="9" />
+        <path d="m16.24 7.76-2.12 6.36-6.36 2.12 2.12-6.36 6.36-2.12Z" strokeLinecap="round" strokeLinejoin="round" />
+      </svg>
+    ),
+  },
+  {
     to: '/guide',
     label: 'Guide',
     icon: (active) => (
@@ -255,7 +265,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         aria-label="Mobile bottom navigation"
         className="md:hidden fixed bottom-0 inset-x-0 z-30 bg-white/95 dark:bg-stone-900/95 backdrop-blur-md border-t border-stone-200 dark:border-stone-800 pb-safe"
       >
-        <div className="grid grid-cols-5">
+        <div className="grid grid-cols-6">
           {PRIMARY_NAV.map((item) => {
             const isMockUnderPyq =
               item.to === '/pyqs' && location.pathname.startsWith('/pyqs');
@@ -266,7 +276,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                 end={item.end}
                 className={({ isActive }) => {
                   const active = isActive || isMockUnderPyq;
-                  return `flex flex-col items-center justify-center gap-0.5 min-h-[56px] py-1.5 text-[11px] font-medium transition-colors ${
+                  return `flex flex-col items-center justify-center gap-0.5 min-h-[56px] py-1.5 px-0.5 text-[10px] sm:text-[11px] font-medium transition-colors ${
                     active
                       ? 'text-teal-700 dark:text-teal-400 font-semibold'
                       : 'text-stone-500 dark:text-stone-400'
@@ -278,7 +288,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                   return (
                     <>
                       {item.icon(active)}
-                      <span>{item.label}</span>
+                      <span className="truncate max-w-full">{item.label}</span>
                     </>
                   );
                 }}

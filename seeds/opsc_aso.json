@@ -264,6 +264,7 @@
   "includes": {
     "cards": "opsc_aso_cards.json",
     "pyqs": "opsc_aso_pyqs.json",
+    "resources": "opsc_aso_resources.json",
     "prep_guide_markdown_file": "opsc_aso_prep_guide.md"
   },
   "syllabus": [

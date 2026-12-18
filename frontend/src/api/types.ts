@@ -94,6 +94,7 @@ export interface SyllabusTreeNodeOut {
   paper_code: string | null;
   card_count: number;
   pyq_count: number;
+  resource_count?: number;
   mastery_pct: number;
   children: SyllabusTreeNodeOut[];
 }
@@ -552,4 +553,121 @@ export interface SourceProfilePatchIn {
   default_topic_id?: string | null;
   is_current_affairs?: boolean;
   enabled?: boolean;
+}
+
+// --- Study Resources ---
+export type ResourceType =
+  | 'youtube_video'
+  | 'youtube_playlist'
+  | 'youtube_channel'
+  | 'official_portal'
+  | 'practice_portal'
+  | 'book'
+  | 'community_thread'
+  | 'article_pdf'
+  | 'personal_note';
+
+export type ResourceLanguage = 'English' | 'Odia' | 'Hindi' | 'Bilingual';
+export type ResourceCost = 'free' | 'freemium' | 'paid';
+export type ResourceDifficulty = 'beginner' | 'exam_level' | 'revision' | 'all';
+
+export interface ResourceVerifiedMeta {
+  checked_at?: string;
+  method?: string;
+  http_status?: number | null;
+  resolved_title?: string;
+  resolved_author?: string;
+}
+
+export interface ResourceOut {
+  id: number;
+  exam_id: string;
+  node_id: string;
+  node_level: string;
+  node_title: string;
+  node_title_local: string | null;
+  subject_id: string | null;
+  subject_title: string;
+  paper_code: string | null;
+  title: string;
+  resource_type: ResourceType | string;
+  url: string | null;
+  author_or_source: string;
+  description: string;
+  community_note: string | null;
+  language: ResourceLanguage | string;
+  cost: ResourceCost | string;
+  difficulty: ResourceDifficulty | string;
+  tags: string[];
+  is_curated: boolean;
+  is_verified: boolean;
+  verified_meta: ResourceVerifiedMeta | null;
+  is_bookmarked: boolean;
+  is_completed: boolean;
+  user_notes: string;
+  user_rating: number | null;
+  is_direct_match: boolean;
+  order_index: number;
+  created_at: string;
+}
+
+export interface ResourceCountsOut {
+  total: number;
+  curated_verified: number;
+  user_added: number;
+  bookmarked: number;
+  completed: number;
+  by_paper: Record<string, number>;
+  by_type: Record<string, number>;
+}
+
+export interface ResourceListOut {
+  items: ResourceOut[];
+  counts: ResourceCountsOut;
+}
+
+export interface ResourceCreateIn {
+  node_id: string;
+  title: string;
+  resource_type: ResourceType;
+  url?: string | null;
+  author_or_source?: string;
+  description?: string;
+  language?: ResourceLanguage;
+  cost?: ResourceCost;
+  difficulty?: ResourceDifficulty;
+  tags?: string[];
+  user_notes?: string;
+  user_rating?: number | null;
+  is_bookmarked?: boolean;
+  verify_url_now?: boolean;
+}
+
+export interface ResourcePatchIn {
+  node_id?: string;
+  title?: string;
+  resource_type?: ResourceType;
+  url?: string | null;
+  author_or_source?: string;
+  description?: string;
+  community_note?: string | null;
+  language?: ResourceLanguage;
+  cost?: ResourceCost;
+  difficulty?: ResourceDifficulty;
+  tags?: string[];
+  is_bookmarked?: boolean;
+  is_completed?: boolean;
+  user_notes?: string;
+  user_rating?: number | null;
+}
+
+export interface UrlCheckOut {
+  url: string;
+  reachable: boolean;
+  http_status: number | null;
+  detected_type: ResourceType | string;
+  suggested_title: string | null;
+  suggested_author: string | null;
+  verified_meta: ResourceVerifiedMeta | null;
+  note: string;
 }

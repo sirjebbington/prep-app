@@ -44,6 +44,7 @@ class SyllabusTreeNodeOut(BaseModel):
     paper_code: Optional[str] = None
     card_count: int = 0
     pyq_count: int = 0
+    resource_count: int = 0
     mastery_pct: float = 0.0
     children: list["SyllabusTreeNodeOut"] = Field(default_factory=list)
 
@@ -265,6 +266,120 @@ class SourceProfilePatchIn(BaseModel):
     default_topic_id: Optional[str] = None
     is_current_affairs: Optional[bool] = None
     enabled: Optional[bool] = None
+
+
+# --- Study Resources ---
+ResourceTypeLiteral = Literal[
+    "youtube_video",
+    "youtube_playlist",
+    "youtube_channel",
+    "official_portal",
+    "practice_portal",
+    "book",
+    "community_thread",
+    "article_pdf",
+    "personal_note",
+]
+ResourceLanguageLiteral = Literal["English", "Odia", "Hindi", "Bilingual"]
+ResourceCostLiteral = Literal["free", "freemium", "paid"]
+ResourceDifficultyLiteral = Literal["beginner", "exam_level", "revision", "all"]
+
+
+class ResourceOut(BaseModel):
+    id: int
+    exam_id: str
+    node_id: str
+    node_level: str
+    node_title: str
+    node_title_local: Optional[str] = None
+    subject_id: Optional[str] = None
+    subject_title: str = ""
+    paper_code: Optional[str] = None
+    title: str
+    resource_type: str
+    url: Optional[str] = None
+    author_or_source: str = ""
+    description: str = ""
+    community_note: Optional[str] = None
+    language: str = "English"
+    cost: str = "free"
+    difficulty: str = "all"
+    tags: list[str] = Field(default_factory=list)
+    is_curated: bool = False
+    is_verified: bool = False
+    verified_meta: Optional[dict[str, Any]] = None
+    is_bookmarked: bool = False
+    is_completed: bool = False
+    user_notes: str = ""
+    user_rating: Optional[int] = None
+    is_direct_match: bool = True
+    order_index: int = 100
+    created_at: datetime
+
+
+class ResourceCountsOut(BaseModel):
+    total: int
+    curated_verified: int
+    user_added: int
+    bookmarked: int
+    completed: int
+    by_paper: dict[str, int] = Field(default_factory=dict)
+    by_type: dict[str, int] = Field(default_factory=dict)
+
+
+class ResourceListOut(BaseModel):
+    items: list[ResourceOut]
+    counts: ResourceCountsOut
+
+
+class ResourceCreateIn(BaseModel):
+    node_id: str
+    title: str = Field(min_length=2, max_length=300)
+    resource_type: ResourceTypeLiteral = "youtube_video"
+    url: Optional[str] = Field(default=None, max_length=1024)
+    author_or_source: str = Field(default="", max_length=200)
+    description: str = Field(default="", max_length=2000)
+    language: ResourceLanguageLiteral = "English"
+    cost: ResourceCostLiteral = "free"
+    difficulty: ResourceDifficultyLiteral = "all"
+    tags: list[str] = Field(default_factory=list)
+    user_notes: str = Field(default="", max_length=2000)
+    user_rating: Optional[int] = Field(default=None, ge=1, le=5)
+    is_bookmarked: bool = False
+    verify_url_now: bool = False
+
+
+class ResourcePatchIn(BaseModel):
+    node_id: Optional[str] = None
+    title: Optional[str] = Field(default=None, min_length=2, max_length=300)
+    resource_type: Optional[ResourceTypeLiteral] = None
+    url: Optional[str] = Field(default=None, max_length=1024)
+    author_or_source: Optional[str] = Field(default=None, max_length=200)
+    description: Optional[str] = Field(default=None, max_length=2000)
+    community_note: Optional[str] = Field(default=None, max_length=2000)
+    language: Optional[ResourceLanguageLiteral] = None
+    cost: Optional[ResourceCostLiteral] = None
+    difficulty: Optional[ResourceDifficultyLiteral] = None
+    tags: Optional[list[str]] = None
+    is_bookmarked: Optional[bool] = None
+    is_completed: Optional[bool] = None
+    user_notes: Optional[str] = Field(default=None, max_length=2000)
+    user_rating: Optional[int] = Field(default=None, ge=1, le=5)
+
+
+class UrlCheckIn(BaseModel):
+    url: str = Field(min_length=4, max_length=1024)
+
+
+class UrlCheckOut(BaseModel):
+    url: str
+    reachable: bool
+    http_status: Optional[int] = None
+    detected_type: str
+    suggested_title: Optional[str] = None
+    suggested_author: Optional[str] = None
+    verified_meta: Optional[dict[str, Any]] = None
+    note: str = ""
 
 
 SyllabusTreeNodeOut.model_rebuild()

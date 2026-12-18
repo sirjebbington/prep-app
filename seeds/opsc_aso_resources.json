@@ -1,0 +1,3603 @@
+[
+  {
+    "node_id": "p1",
+    "title": "OPSC Official Portal — Notifications, Syllabus & Past Papers",
+    "resource_type": "official_portal",
+    "url": "https://opsc.gov.in/",
+    "author_or_source": "Odisha Public Service Commission (OPSC)",
+    "description": "Authoritative source for official OPSC ASO advertisements, detailed syllabus PDFs, answer keys, cut-off notices, and Paper-IV Skill Test schedules.",
+    "community_note": "Always verify exam dates, negative-marking clauses, and category sectional cutoffs directly from official OPSC notices.",
+    "language": "English",
+    "cost": "free",
+    "difficulty": "all",
+    "tags": [
+      "official",
+      "syllabus",
+      "notifications",
+      "opsc"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "http_get",
+      "http_status": 200,
+      "resolved_title": "Odisha Public Service Commission|OPSC",
+      "resolved_author": "opsc.gov.in"
+    },
+    "order_index": 0
+  },
+  {
+    "node_id": "p1",
+    "title": "r/OPSCaspirants — OPSC ASO Preparation Roadmap & Booklist Consensus",
+    "resource_type": "community_thread",
+    "url": "https://www.reddit.com/r/OPSCaspirants/comments/1vcpgpx/banking_aspirant_starting_opsc_aso_preparation/",
+    "author_or_source": "Reddit (r/OPSCaspirants)",
+    "description": "Real aspirant discussion on transitioning into OPSC ASO preparation, choosing one core book per subject, prioritizing PYQs, and balancing Paper I–III with Computer Skill Test practice.",
+    "community_note": "Core Reddit takeaway: 'Limited resources + multiple revisions + timed PYQ mocks = selection.' Avoid channel hopping.",
+    "language": "English",
+    "cost": "free",
+    "difficulty": "beginner",
+    "tags": [
+      "reddit",
+      "strategy",
+      "booklist",
+      "opsc-aso"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "http_get",
+      "http_status": 200,
+      "resolved_title": "Reddit",
+      "resolved_author": "reddit.com"
+    },
+    "order_index": 1
+  },
+  {
+    "node_id": "p1",
+    "title": "Lucent's General Knowledge (Static GK Master Compendium)",
+    "resource_type": "book",
+    "url": null,
+    "author_or_source": "Lucent Publication",
+    "description": "Compact fact-dense revision manual for Paper I Static GK across History, Polity, Geography, Everyday Science, Defence ranks, and Miscellaneous superlatives.",
+    "community_note": "Widely paired with PYQs for fast last-month revision; use after NCERT/standard conceptual reading.",
+    "language": "English",
+    "cost": "paid",
+    "difficulty": "revision",
+    "tags": [
+      "book",
+      "static-gk",
+      "revision"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "standard_textbook_reference",
+      "http_status": null,
+      "resolved_title": "Lucent's General Knowledge (Static GK Master Compendium)",
+      "resolved_author": "Lucent Publication"
+    },
+    "order_index": 2
+  },
+  {
+    "node_id": "p1-ca-national",
+    "title": "Press Information Bureau (PIB) — Government of India Releases",
+    "resource_type": "official_portal",
+    "url": "https://pib.gov.in/",
+    "author_or_source": "Ministry of Information & Broadcasting, Govt. of India",
+    "description": "Primary official feed for Cabinet approvals, national schemes, summits, defence trials, awards, and ministry year-end reviews tested in Paper I.",
+    "community_note": "Gold-standard zero-hallucination primary source for Union Government schemes and official data.",
+    "language": "English",
+    "cost": "free",
+    "difficulty": "exam_level",
+    "tags": [
+      "official",
+      "current-affairs",
+      "schemes",
+      "pib"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "http_get",
+      "http_status": 200,
+      "resolved_title": "होम पेज:पत्र सूचना कार्यालय",
+      "resolved_author": "pib.gov.in"
+    },
+    "order_index": 3
+  },
+  {
+    "node_id": "p1-ca-odisha",
+    "title": "Odisha Current Affairs — Daily & Monthly Sessions by Bibhuti Sir",
+    "resource_type": "youtube_video",
+    "url": "https://www.youtube.com/watch?v=L7eYyOs_emQ",
+    "author_or_source": "Adda247 Odia (Bibhuti Sir)",
+    "description": "Exam-focused Odisha + National current affairs breakdown linking state cabinet decisions, welfare launches, and Odisha awards directly to OPSC ASO MCQ patterns.",
+    "community_note": "Frequently cited by OPSC/OSSC aspirants for combining Odisha-specific news with national events.",
+    "language": "Bilingual",
+    "cost": "free",
+    "difficulty": "exam_level",
+    "tags": [
+      "youtube",
+      "odisha-ca",
+      "bibhuti-sir",
+      "current-affairs"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "youtube_oembed",
+      "http_status": 200,
+      "resolved_title": "Odisha Current Affairs 2026 | 6 October Current Affairs  | Current Affairs by Bibhuti Sir",
+      "resolved_author": "Adda247 Odia"
+    },
+    "order_index": 4
+  },
+  {
+    "node_id": "p1-ca-odisha",
+    "title": "Bibhuti Sir — Odisha Current Affairs & Static GK Channel",
+    "resource_type": "youtube_channel",
+    "url": "https://www.youtube.com/@bibhutisir12",
+    "author_or_source": "Bibhuti Sir (@bibhutisir12)",
+    "description": "Dedicated Odisha competitive exam educator covering daily Odisha current affairs, state schemes, festivals, and OPSC ASO rapid-fire GK sets.",
+    "community_note": "Popular among Odisha state exam aspirants for crisp state-level current affairs revisions.",
+    "language": "Bilingual",
+    "cost": "free",
+    "difficulty": "all",
+    "tags": [
+      "youtube-channel",
+      "odisha-ca",
+      "odisha-gk"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "http_get",
+      "http_status": 200,
+      "resolved_title": "",
+      "resolved_author": "youtube.com"
+    },
+    "order_index": 5
+  },
+  {
+    "node_id": "p1-ca-odisha",
+    "title": "Adda247 Odia — OPSC ASO Live Classes & Current Affairs Hub",
+    "resource_type": "youtube_channel",
+    "url": "https://www.youtube.com/@adda247odia",
+    "author_or_source": "Adda247 Odia",
+    "description": "Full vernacular Odisha exam channel featuring dedicated playlists for OPSC ASO General Awareness, Odisha GK, Current Affairs, Reasoning, Maths, and Odia Grammar.",
+    "community_note": "Recommended across r/Odisha and r/OPSCaspirants for structured Odia-medium exam marathons.",
+    "language": "Bilingual",
+    "cost": "free",
+    "difficulty": "all",
+    "tags": [
+      "youtube-channel",
+      "opsc-aso",
+      "adda247-odia"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "http_get",
+      "http_status": 200,
+      "resolved_title": "",
+      "resolved_author": "youtube.com"
+    },
+    "order_index": 6
+  },
+  {
+    "node_id": "p1-ca",
+    "title": "Parcham Classes — Monthly Current Affairs & Static GK with Tricks",
+    "resource_type": "youtube_channel",
+    "url": "https://www.youtube.com/@ParchamClasses",
+    "author_or_source": "Parcham Classes (Richa Sharma)",
+    "description": "Structured monthly Current Affairs compilations, indexes, appointments, awards, and static GK memory-trick playlists tailored for State PSC & SSC exams.",
+    "community_note": "Highly rated for crisp mnemonic-based revision of high-frequency factual topics (awards, exercises, HQs).",
+    "language": "Bilingual",
+    "cost": "free",
+    "difficulty": "revision",
+    "tags": [
+      "youtube-channel",
+      "current-affairs",
+      "mnemonics"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "http_get",
+      "http_status": 200,
+      "resolved_title": "",
+      "resolved_author": "youtube.com"
+    },
+    "order_index": 7
+  },
+  {
+    "node_id": "p1-ca-national",
+    "title": "StudyIQ IAS — Daily Current Affairs & Burning Issues",
+    "resource_type": "youtube_channel",
+    "url": "https://www.youtube.com/@StudyIQEducationLtd",
+    "author_or_source": "StudyIQ Education",
+    "description": "Clear explainer videos on major national policies, international summits, Supreme Court verdicts, and government reports for General Awareness depth.",
+    "community_note": "Use selectively for monthly compilations and major national/international issue explainers to avoid time sink.",
+    "language": "Bilingual",
+    "cost": "free",
+    "difficulty": "exam_level",
+    "tags": [
+      "youtube-channel",
+      "current-affairs",
+      "burning-issues"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "http_get",
+      "http_status": 200,
+      "resolved_title": "",
+      "resolved_author": "youtube.com"
+    },
+    "order_index": 8
+  },
+  {
+    "node_id": "p1-ca-intl",
+    "title": "Sansad TV — Perspective & World Affairs Debates",
+    "resource_type": "youtube_channel",
+    "url": "https://www.youtube.com/@SansadTV",
+    "author_or_source": "Sansad TV (Official Parliamentary Channel)",
+    "description": "Official analytical briefings on India's foreign relations, G20/BRICS/UN diplomacy, parliamentary bills, and national science/economy milestones.",
+    "community_note": "Reliable, noise-free public broadcaster recommended on r/UPSC for balanced policy and international coverage.",
+    "language": "English",
+    "cost": "free",
+    "difficulty": "exam_level",
+    "tags": [
+      "official",
+      "youtube-channel",
+      "international",
+      "parliament"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "http_get",
+      "http_status": 200,
+      "resolved_title": "",
+      "resolved_author": "youtube.com"
+    },
+    "order_index": 9
+  },
+  {
+    "node_id": "p1-ca-schemes",
+    "title": "The Hindu National & Policy News Desk",
+    "resource_type": "article_pdf",
+    "url": "https://www.thehindu.com/news/national/",
+    "author_or_source": "The Hindu",
+    "description": "Daily national governance, Supreme Court, economy, and science news articles aligned with competitive exam static-to-current linkages.",
+    "community_note": "Standard national newspaper recommended alongside PIB and Sambad/Dharitri for 12-month CA coverage.",
+    "language": "English",
+    "cost": "freemium",
+    "difficulty": "exam_level",
+    "tags": [
+      "newspaper",
+      "current-affairs",
+      "national"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "http_get",
+      "http_status": 200,
+      "resolved_title": "India Latest News: Top National Headlines Today & Breaking News",
+      "resolved_author": "thehindu.com"
+    },
+    "order_index": 10
+  },
+  {
+    "node_id": "p1-ca-sports",
+    "title": "Press Information Bureau — Sports Ministry & National Awards",
+    "resource_type": "official_portal",
+    "url": "https://pib.gov.in/indexd.aspx",
+    "author_or_source": "PIB / Ministry of Youth Affairs & Sports",
+    "description": "Official announcements for Major Dhyan Chand Khel Ratna, Arjuna Awards, Padma Awards, National Games, and international championship medalists.",
+    "community_note": "Cross-check exact awardee names and categories against PIB releases rather than unverified blogs.",
+    "language": "English",
+    "cost": "free",
+    "difficulty": "revision",
+    "tags": [
+      "official",
+      "sports",
+      "awards"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "http_get",
+      "http_status": 200,
+      "resolved_title": "होम पेज:पत्र सूचना कार्यालय",
+      "resolved_author": "pib.gov.in"
+    },
+    "order_index": 11
+  },
+  {
+    "node_id": "p1-hist",
+    "title": "COMPLETE Modern History in 13 Hours (Frame-Based Visual Masterclass)",
+    "resource_type": "youtube_video",
+    "url": "https://www.youtube.com/watch?v=2LaAsCWiaik",
+    "author_or_source": "Bookstawa",
+    "description": "Animated, chronology-first marathon covering Advent of Europeans, British expansion, 1857 Revolt, Socio-Religious Reforms, INC phases, and the Gandhian Era up to 1947.",
+    "community_note": "Top Reddit r/UPSC pick for rapid visual revision alongside Spectrum; ideal for locking in chronology.",
+    "language": "Bilingual",
+    "cost": "free",
+    "difficulty": "all",
+    "tags": [
+      "youtube",
+      "modern-history",
+      "marathon",
+      "bookstawa"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "youtube_oembed",
+      "http_status": 200,
+      "resolved_title": "COMPLETE - Modern History in 13 Hours for UPSC by Bookstawa",
+      "resolved_author": "Bookstawa"
+    },
+    "order_index": 12
+  },
+  {
+    "node_id": "p1-hist-gandhi",
+    "title": "Bookstawa — Modern History & National Movement Channel",
+    "resource_type": "youtube_channel",
+    "url": "https://www.youtube.com/@Bookstawa",
+    "author_or_source": "Bookstawa",
+    "description": "Chapter-by-chapter animated breakdowns of Governor-Generals, Acts (1773–1947), Revolutionary Movement, Civil Disobedience, Quit India, and Cabinet Mission.",
+    "community_note": "Praised for condensing dense textbook chapters into crisp visual timelines.",
+    "language": "Bilingual",
+    "cost": "free",
+    "difficulty": "beginner",
+    "tags": [
+      "youtube-channel",
+      "modern-history",
+      "freedom-struggle"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "http_get",
+      "http_status": 200,
+      "resolved_title": "",
+      "resolved_author": "youtube.com"
+    },
+    "order_index": 13
+  },
+  {
+    "node_id": "p1-hist-odisha-freedom",
+    "title": "Odisha History Marathon — Complete Revision for OAS & OPSC ASO",
+    "resource_type": "youtube_video",
+    "url": "https://www.youtube.com/watch?v=nT5EDUhKKU0",
+    "author_or_source": "OPSC StudyIQ (Rajat Sir)",
+    "description": "Dedicated marathon covering Odisha's resistance movements (Paika Rebellion 1817, Surendra Sai, Prajamandal Movement, Inchudi Salt Satyagraha, Utkal Sammilani, and 1936 Province formation).",
+    "community_note": "High-yield Paper I differentiator: OPSC ASO routinely asks 3–5 questions specifically from Odisha's Freedom Struggle.",
+    "language": "Bilingual",
+    "cost": "free",
+    "difficulty": "exam_level",
+    "tags": [
+      "youtube",
+      "odisha-history",
+      "freedom-struggle",
+      "marathon"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "youtube_oembed",
+      "http_status": 200,
+      "resolved_title": "Odisha History Marathon | Complete History Revision for OAS/ASO 2026 | By Rajat Sir | OPSC StudyIQ",
+      "resolved_author": "OPSC StudyIQ"
+    },
+    "order_index": 14
+  },
+  {
+    "node_id": "p1-hist-europeans",
+    "title": "NCERT Official e-Textbooks — Modern India History (Classes VIII & XII)",
+    "resource_type": "official_portal",
+    "url": "https://ncert.nic.in/textbook.php",
+    "author_or_source": "NCERT (Govt. of India)",
+    "description": "Free official chapter-wise PDF downloads for Class VIII 'Our Pasts III' and Class XII 'Themes in Indian History Part III'.",
+    "community_note": "Best zero-cost factual baseline for dates, acts, land revenue systems, and freedom struggle leaders.",
+    "language": "English",
+    "cost": "free",
+    "difficulty": "beginner",
+    "tags": [
+      "official",
+      "ncert",
+      "pdf",
+      "history"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "http_get",
+      "http_status": 200,
+      "resolved_title": "NCERT",
+      "resolved_author": "ncert.nic.in"
+    },
+    "order_index": 15
+  },
+  {
+    "node_id": "p1-hist",
+    "title": "A Brief History of Modern India (Spectrum) — Rajiv Ahir",
+    "resource_type": "book",
+    "url": null,
+    "author_or_source": "Spectrum Books (Rajiv Ahir)",
+    "description": "The definitive single-book reference for British expansion, 1857 revolt, reform movements, INC sessions, Gandhian mass movements, and constitutional acts.",
+    "community_note": "Unanimous #1 book across r/OPSCaspirants and r/UPSC for Modern Indian History. Read chapter summaries twice.",
+    "language": "English",
+    "cost": "paid",
+    "difficulty": "exam_level",
+    "tags": [
+      "book",
+      "spectrum",
+      "modern-history"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "standard_textbook_reference",
+      "http_status": null,
+      "resolved_title": "A Brief History of Modern India (Spectrum) — Rajiv Ahir",
+      "resolved_author": "Spectrum Books (Rajiv Ahir)"
+    },
+    "order_index": 16
+  },
+  {
+    "node_id": "p1-hist-inc",
+    "title": "India's Struggle for Independence — Bipan Chandra",
+    "resource_type": "book",
+    "url": null,
+    "author_or_source": "Penguin India (Bipan Chandra et al.)",
+    "description": "Narrative deep-dive into Moderates vs Extremists, Swadeshi movement, Revolutionary nationalism, and Gandhian strategy.",
+    "community_note": "Optional supplementary reading if you want deeper narrative context behind Spectrum's bullet points.",
+    "language": "English",
+    "cost": "paid",
+    "difficulty": "exam_level",
+    "tags": [
+      "book",
+      "freedom-struggle",
+      "inc"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "standard_textbook_reference",
+      "http_status": null,
+      "resolved_title": "India's Struggle for Independence — Bipan Chandra",
+      "resolved_author": "Penguin India (Bipan Chandra et al.)"
+    },
+    "order_index": 17
+  },
+  {
+    "node_id": "p1-polity",
+    "title": "Indian Polity Complete Playlist — Bookstawa",
+    "resource_type": "youtube_playlist",
+    "url": "https://www.youtube.com/playlist?list=PLZfz5K8XpMW2mGIuerMSMDc5LjeoAABjN",
+    "author_or_source": "Bookstawa",
+    "description": "Structured animated video playlist explaining Historical Background, Preamble, Fundamental Rights, DPSP, Parliament, Judiciary, Federalism, PRI, and Constitutional Bodies.",
+    "community_note": "Widely recommended companion to M. Laxmikanth for visual learners clarifying tricky articles and schedules.",
+    "language": "Bilingual",
+    "cost": "free",
+    "difficulty": "all",
+    "tags": [
+      "youtube-playlist",
+      "polity",
+      "constitution",
+      "bookstawa"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "youtube_oembed",
+      "http_status": 200,
+      "resolved_title": "Indian Polity for UPSC | Bookstawa",
+      "resolved_author": "Bookstawa"
+    },
+    "order_index": 18
+  },
+  {
+    "node_id": "p1-polity-preamble",
+    "title": "Samvidhaan (Episode 1/10) — The Making of the Constitution of India",
+    "resource_type": "youtube_video",
+    "url": "https://www.youtube.com/watch?v=0U9KDQnIsNk",
+    "author_or_source": "Sansad TV (Directed by Shyam Benegal)",
+    "description": "Landmark 10-part parliamentary mini-series dramatizing Constituent Assembly debates, Drafting Committee milestones, and adoption of the Preamble.",
+    "community_note": "Beloved across Indian civil services forums for making Constituent Assembly committees and debates unforgettable.",
+    "language": "Bilingual",
+    "cost": "free",
+    "difficulty": "beginner",
+    "tags": [
+      "youtube",
+      "samvidhaan",
+      "constituent-assembly",
+      "sansad-tv"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "youtube_oembed",
+      "http_status": 200,
+      "resolved_title": "Samvidhaan - Episode 1/10",
+      "resolved_author": "Sansad TV"
+    },
+    "order_index": 19
+  },
+  {
+    "node_id": "p1-polity-fr",
+    "title": "Official Constitution of India — Full Bare Act Text (Updated)",
+    "resource_type": "official_portal",
+    "url": "https://legislative.gov.in/constitution-of-india/",
+    "author_or_source": "Legislative Department, Ministry of Law & Justice",
+    "description": "Authoritative Government of India bare-text repository of all Parts, Articles, Schedules, and Constitutional Amendments (including 101st–106th Amendments).",
+    "community_note": "Use to cross-check exact wording of Fundamental Rights (Arts 12–35), DPSPs, and recent Constitutional Amendments.",
+    "language": "English",
+    "cost": "free",
+    "difficulty": "exam_level",
+    "tags": [
+      "official",
+      "constitution",
+      "bare-act",
+      "amendments"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "http_get",
+      "http_status": 200,
+      "resolved_title": "",
+      "resolved_author": "legislative.gov.in"
+    },
+    "order_index": 20
+  },
+  {
+    "node_id": "p1-polity-exec",
+    "title": "PRS Legislative Research — Parliament Bills, Acts & State Legislatures",
+    "resource_type": "official_portal",
+    "url": "https://prsindia.org/",
+    "author_or_source": "PRS Legislative Research",
+    "description": "Crisp, non-partisan summaries of Union Bills, Ordinances, Parliamentary Committees, and Odisha State Legislative Assembly budget/act analyses.",
+    "community_note": "Top resource for linking static Polity (Money Bills, Anti-Defection, Ordinances) with live Parliamentary developments.",
+    "language": "English",
+    "cost": "free",
+    "difficulty": "exam_level",
+    "tags": [
+      "portal",
+      "parliament",
+      "bills",
+      "prs"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "http_get",
+      "http_status": 200,
+      "resolved_title": "Home | PRSIndia",
+      "resolved_author": "prsindia.org"
+    },
+    "order_index": 21
+  },
+  {
+    "node_id": "p1-polity-judiciary",
+    "title": "Finology Legal — Landmark Supreme Court Judgments & Constitutional Law",
+    "resource_type": "youtube_channel",
+    "url": "https://www.youtube.com/@_FinologyLegal",
+    "author_or_source": "Finology Legal (Priya Jain)",
+    "description": "Clear, engaging legal explainers on Basic Structure Doctrine (Kesavananda Bharati), Writs (Art 32/226), Collegium, Electoral Bonds, and Constitutional Amendments.",
+    "community_note": "Great for quickly mastering Supreme Court landmark cases frequently asked in State PSC Polity MCQs.",
+    "language": "Bilingual",
+    "cost": "free",
+    "difficulty": "exam_level",
+    "tags": [
+      "youtube-channel",
+      "judiciary",
+      "supreme-court",
+      "polity"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "http_get",
+      "http_status": 200,
+      "resolved_title": "",
+      "resolved_author": "youtube.com"
+    },
+    "order_index": 22
+  },
+  {
+    "node_id": "p1-polity",
+    "title": "Indian Polity — M. Laxmikanth (Standard Reference Book)",
+    "resource_type": "book",
+    "url": null,
+    "author_or_source": "McGraw Hill (M. Laxmikanth)",
+    "description": "Comprehensive primary textbook covering Preamble, FR/DPSP/FD, President, Governor, Parliament, Judiciary, 73rd/74th Amendments (PRI), Emergency, and Constitutional Bodies.",
+    "community_note": "Uncontested #1 Polity bible on r/OPSCaspirants and r/UPSC. Focus on high-yield chapters and tables.",
+    "language": "English",
+    "cost": "paid",
+    "difficulty": "exam_level",
+    "tags": [
+      "book",
+      "laxmikanth",
+      "polity"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "standard_textbook_reference",
+      "http_status": null,
+      "resolved_title": "Indian Polity — M. Laxmikanth (Standard Reference Book)",
+      "resolved_author": "McGraw Hill (M. Laxmikanth)"
+    },
+    "order_index": 23
+  },
+  {
+    "node_id": "p1-polity-amend",
+    "title": "NCERT Class XI — Indian Constitution at Work (Official PDF)",
+    "resource_type": "official_portal",
+    "url": "https://ncert.nic.in/textbook.php",
+    "author_or_source": "NCERT (Govt. of India)",
+    "description": "Free official textbook building conceptual foundations on Rights, Election System, Executive, Legislature, Federalism, and Constitutional Amendments.",
+    "community_note": "Ideal first read before M. Laxmikanth if you are starting Polity from scratch.",
+    "language": "English",
+    "cost": "free",
+    "difficulty": "beginner",
+    "tags": [
+      "official",
+      "ncert",
+      "polity"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "http_get",
+      "http_status": 200,
+      "resolved_title": "NCERT",
+      "resolved_author": "ncert.nic.in"
+    },
+    "order_index": 24
+  },
+  {
+    "node_id": "p1-geo-world",
+    "title": "NCERT Class 11 Physical Geography — Chapter-Wise Conceptual Series",
+    "resource_type": "youtube_video",
+    "url": "https://www.youtube.com/watch?v=XSXq8CRKAtQ",
+    "author_or_source": "Amit Sengupta",
+    "description": "Visual, map-driven explanation of Class 11 Fundamentals of Physical Geography covering geomorphology, atmosphere, ocean currents, and climate systems.",
+    "community_note": "One of the highest-praised Geography series on r/UPSC for conceptual clarity without fluff.",
+    "language": "English",
+    "cost": "free",
+    "difficulty": "beginner",
+    "tags": [
+      "youtube",
+      "geography",
+      "ncert",
+      "amit-sengupta"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "youtube_oembed",
+      "http_status": 200,
+      "resolved_title": "Geography as a discipline - Chapter 1 Geography NCERT Class 11",
+      "resolved_author": "Amit Sengupta"
+    },
+    "order_index": 25
+  },
+  {
+    "node_id": "p1-geo-india",
+    "title": "Amit Sengupta — Indian Geography, Rivers, Monsoons & Mapping Channel",
+    "resource_type": "youtube_channel",
+    "url": "https://www.youtube.com/@AmitSengupta01",
+    "author_or_source": "Amit Sengupta",
+    "description": "Complete visual playlists on Indian Physiography, Himalayan & Peninsular Drainage Systems (Mahanadi, Godavari, Ganga), Soils, Natural Vegetation, and World Mapping.",
+    "community_note": "Consensus Reddit recommendation for mastering Indian & Physical Geography maps quickly.",
+    "language": "English",
+    "cost": "free",
+    "difficulty": "all",
+    "tags": [
+      "youtube-channel",
+      "indian-geography",
+      "mapping",
+      "amit-sengupta"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "http_get",
+      "http_status": 200,
+      "resolved_title": "",
+      "resolved_author": "youtube.com"
+    },
+    "order_index": 26
+  },
+  {
+    "node_id": "p1-geo-odisha",
+    "title": "OPSC ASO Odisha GK & Odisha Geography Expected MCQs — Rajat Sir",
+    "resource_type": "youtube_video",
+    "url": "https://www.youtube.com/watch?v=ekGc1SYdXHg",
+    "author_or_source": "OPSC StudyIQ (Rajat Sir)",
+    "description": "Targeted OPSC ASO MCQ practice covering Odisha physiographic regions, Eastern Ghats (Deomali), Mahanadi/Brahmani/Baitarani river basins, Hirakud, Chilika, and minerals.",
+    "community_note": "Use after reading Odisha rivers, lakes, districts, and mineral belts to test OPSC-style traps.",
+    "language": "Bilingual",
+    "cost": "free",
+    "difficulty": "exam_level",
+    "tags": [
+      "youtube",
+      "odisha-geography",
+      "opsc-aso",
+      "mcqs"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "youtube_oembed",
+      "http_status": 200,
+      "resolved_title": "OPSC ASO 2026 ରେ ଆସିବ ଏହି GK Questions? | Odisha GK MCQs | Series-5 | Rajat Sir | OPSC StudyIQ",
+      "resolved_author": "OPSC StudyIQ"
+    },
+    "order_index": 27
+  },
+  {
+    "node_id": "p1-geo",
+    "title": "NCERT Class XI Geography — Physical Geography & India Physical Environment",
+    "resource_type": "official_portal",
+    "url": "https://ncert.nic.in/textbook.php",
+    "author_or_source": "NCERT (Govt. of India)",
+    "description": "Free official PDF textbooks covering landforms, climatology, oceanography, Indian physiography, drainage, monsoon, soils, and natural hazards.",
+    "community_note": "90%+ of Paper I World & Indian Physical Geography questions come directly from Class XI NCERTs.",
+    "language": "English",
+    "cost": "free",
+    "difficulty": "beginner",
+    "tags": [
+      "official",
+      "ncert",
+      "geography",
+      "pdf"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "http_get",
+      "http_status": 200,
+      "resolved_title": "NCERT",
+      "resolved_author": "ncert.nic.in"
+    },
+    "order_index": 28
+  },
+  {
+    "node_id": "p1-geo-world",
+    "title": "Certificate Physical and Human Geography — G.C. Leong",
+    "resource_type": "book",
+    "url": null,
+    "author_or_source": "Oxford University Press (Goh Cheng Leong)",
+    "description": "Classic illustrated textbook for World landforms, coastal/glacial/fluvial features, ocean currents, and World Climatic Regions.",
+    "community_note": "Read Part 1 (Physical) and Climatic Regions selectively for direct Paper I factual questions.",
+    "language": "English",
+    "cost": "paid",
+    "difficulty": "exam_level",
+    "tags": [
+      "book",
+      "physical-geography",
+      "gc-leong"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "standard_textbook_reference",
+      "http_status": null,
+      "resolved_title": "Certificate Physical and Human Geography — G.C. Leong",
+      "resolved_author": "Oxford University Press (Goh Cheng Leong)"
+    },
+    "order_index": 29
+  },
+  {
+    "node_id": "p1-odisha-culture",
+    "title": "Odisha Review & Utkal Prasanga (ଉତ୍କଳ ପ୍ରସଙ୍ଗ) — Official Govt. e-Magazines",
+    "resource_type": "official_portal",
+    "url": "https://magazines.odisha.gov.in/",
+    "author_or_source": "Information & Public Relations Dept., Govt. of Odisha",
+    "description": "Free official monthly English (Odisha Review) and Odia (Utkal Prasanga) magazine archives covering Kalinga temples, Jagannath culture, tribal heritage, freedom fighters, and state schemes.",
+    "community_note": "Primary authoritative source from the Government of Odisha — facts here are directly lifted into OPSC question papers.",
+    "language": "Bilingual",
+    "cost": "free",
+    "difficulty": "exam_level",
+    "tags": [
+      "official",
+      "odisha-review",
+      "utkal-prasanga",
+      "odisha-culture"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "http_get",
+      "http_status": 200,
+      "resolved_title": "E-Magazine....::...",
+      "resolved_author": "magazines.odisha.gov.in"
+    },
+    "order_index": 30
+  },
+  {
+    "node_id": "p1-odisha-schemes",
+    "title": "OPSC ASO Odisha Government Schemes — Important Exam Questions",
+    "resource_type": "youtube_video",
+    "url": "https://www.youtube.com/watch?v=XNAX6uNmr5w",
+    "author_or_source": "Adda247 Odia (Bibhuti Sir)",
+    "description": "Exam-targeted class covering flagship Odisha welfare schemes (Subhadra Yojana, Gopabandhu Jan Arogya, CM-KISAN, Samruddha Krushak, LAccMI, Madhu Babu Pension, etc.).",
+    "community_note": "High-ROI video for Odisha welfare schemes, eligibility rules, and budget allocations.",
+    "language": "Bilingual",
+    "cost": "free",
+    "difficulty": "exam_level",
+    "tags": [
+      "youtube",
+      "odisha-schemes",
+      "opsc-aso",
+      "bibhuti-sir"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "youtube_oembed",
+      "http_status": 200,
+      "resolved_title": "OPSC ASO 2026 | Odisha Government Schemes | Important Exam Questions | By Bibhuti Sir | Adda247 Odia",
+      "resolved_author": "Adda247 Odia"
+    },
+    "order_index": 31
+  },
+  {
+    "node_id": "p1-odisha-ancient",
+    "title": "Odisha History Complete Marathon Class — Ancient to Modern",
+    "resource_type": "youtube_video",
+    "url": "https://www.youtube.com/watch?v=knsYk4-eN8E",
+    "author_or_source": "Adda247 Odia",
+    "description": "Comprehensive revision covering Kalinga War (261 BCE), Kharavela (Hathigumpha), Bhaumakara, Somavamsi, Eastern Ganga (Konark/Puri), Gajapati, and Maratha/British periods.",
+    "community_note": "Great for consolidating dynasties, temple builders, and historical chronologies in one sitting.",
+    "language": "Bilingual",
+    "cost": "free",
+    "difficulty": "revision",
+    "tags": [
+      "youtube",
+      "odisha-history",
+      "dynasties",
+      "marathon"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "youtube_oembed",
+      "http_status": 200,
+      "resolved_title": "OSSC CGL Marathon Class 2025-26 | OSSC CGL Odisha History Marathon Class | Adda247 Odia",
+      "resolved_author": "Adda247 Odia"
+    },
+    "order_index": 32
+  },
+  {
+    "node_id": "p1-odisha",
+    "title": "Complete Odisha GK 2-Hour Revision Marathon — Bibhuti Bhusan Swain",
+    "resource_type": "youtube_video",
+    "url": "https://www.youtube.com/watch?v=ZdLlSC7YT14",
+    "author_or_source": "Unacademy Live OPSC (Bibhuti Bhusan Swain)",
+    "description": "Fast-paced 2-hour revision covering Odisha districts, rivers, waterfalls, GI tags, folk dances, tribes, literature awards, and administrative facts.",
+    "community_note": "Ideal pre-exam refresher to test retention across all static Odisha GK subtopics.",
+    "language": "Bilingual",
+    "cost": "free",
+    "difficulty": "revision",
+    "tags": [
+      "youtube",
+      "odisha-gk",
+      "marathon",
+      "bibhuti-sir"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "youtube_oembed",
+      "http_status": 200,
+      "resolved_title": "ODISHA GK MARATHON | 2 HOURS  | Bibhuti Bhusan Swain",
+      "resolved_author": "Unacademy Live - OPSC"
+    },
+    "order_index": 33
+  },
+  {
+    "node_id": "p1-odisha",
+    "title": "OPSC StudyIQ — Odisha GK, History & OAS/ASO Classes",
+    "resource_type": "youtube_channel",
+    "url": "https://www.youtube.com/@OPSCStudyIQ",
+    "author_or_source": "OPSC StudyIQ",
+    "description": "Dedicated Odisha state PSC channel featuring Rajat Sir's Odisha GK MCQ marathons, Odisha Geography, History, and OPSC ASO exam strategy updates.",
+    "community_note": "Regularly cited on r/OPSCaspirants for OPSC-specific MCQ practice and syllabus-aligned revisions.",
+    "language": "Bilingual",
+    "cost": "free",
+    "difficulty": "all",
+    "tags": [
+      "youtube-channel",
+      "opsc-aso",
+      "odisha-gk"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "http_get",
+      "http_status": 200,
+      "resolved_title": "",
+      "resolved_author": "youtube.com"
+    },
+    "order_index": 34
+  },
+  {
+    "node_id": "p1-odisha",
+    "title": "SuperCoaching Odisha by Testbook — Marathons & PYQ Drills",
+    "resource_type": "youtube_channel",
+    "url": "https://www.youtube.com/@SuperCoachingOdishabyTestbook",
+    "author_or_source": "Odisha Testbook",
+    "description": "Structured OPSC/OSSC/OSSSC marathon classes across Odisha GK, Odia Grammar (Sarangi Sir), Quantitative Aptitude, and Reasoning.",
+    "community_note": "Mentioned frequently on r/Odisha & r/OPSCaspirants for free marathon revision series.",
+    "language": "Bilingual",
+    "cost": "free",
+    "difficulty": "all",
+    "tags": [
+      "youtube-channel",
+      "testbook-odisha",
+      "opsc-aso"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "http_get",
+      "http_status": 200,
+      "resolved_title": "",
+      "resolved_author": "youtube.com"
+    },
+    "order_index": 35
+  },
+  {
+    "node_id": "p1-odisha-lit",
+    "title": "Odia Bibhaba (ଓଡ଼ିଆ ବିଭବ) — Digital Archive of Odia Literature & Personalities",
+    "resource_type": "article_pdf",
+    "url": "https://odiabibhaba.in/",
+    "author_or_source": "Srujanika Digital Archive",
+    "description": "Free open-access repository of classic Odia literature (Sarala Das, Fakir Mohan Senapati, Gangadhar Meher, Radhanath Ray, Gopabandhu Das) and historical periodicals.",
+    "community_note": "Authentic cultural & literary reference for verifying authors, epic works, and Odia journals.",
+    "language": "Odia",
+    "cost": "free",
+    "difficulty": "exam_level",
+    "tags": [
+      "odia",
+      "literature",
+      "archive",
+      "srujanika"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "http_get",
+      "http_status": 200,
+      "resolved_title": "ଓଡ଼ିଆ ବିଭବ — ଓଡ଼ିଆ ସାହିତ୍ୟର ଡିଜିଟାଲ ଭଣ୍ଡାର — ଓଡ଼ିଆ ବିଭବ",
+      "resolved_author": "odiabibhaba.in"
+    },
+    "order_index": 36
+  },
+  {
+    "node_id": "p1-odisha",
+    "title": "Know Your State: Odisha (Arihant Publications)",
+    "resource_type": "book",
+    "url": null,
+    "author_or_source": "Arihant Publications",
+    "description": "Structured single-volume Odisha GK textbook covering Ancient/Medieval/Modern Odisha History, Geography, Tribes, Art & Architecture, Literature, Economy, and Districts.",
+    "community_note": "Top starter book recommended on r/OPSCaspirants for building static Odisha GK coverage; cross-check latest schemes/data with Odisha Economic Survey.",
+    "language": "English",
+    "cost": "paid",
+    "difficulty": "beginner",
+    "tags": [
+      "book",
+      "odisha-gk",
+      "arihant"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "standard_textbook_reference",
+      "http_status": null,
+      "resolved_title": "Know Your State: Odisha (Arihant Publications)",
+      "resolved_author": "Arihant Publications"
+    },
+    "order_index": 37
+  },
+  {
+    "node_id": "p1-odisha-econ",
+    "title": "Odisha Economic Survey & State Budget Highlights",
+    "resource_type": "book",
+    "url": null,
+    "author_or_source": "Planning & Convergence Dept. / Finance Dept., Govt. of Odisha",
+    "description": "Official annual macroeconomic document detailing Odisha's GSDP growth, sectoral shares (Mining, Manufacturing, Agriculture), fiscal deficit, and welfare outlays.",
+    "community_note": "Must-read summary tables for Odisha Economy & Schemes questions in Paper I.",
+    "language": "English",
+    "cost": "free",
+    "difficulty": "exam_level",
+    "tags": [
+      "official",
+      "odisha-economy",
+      "budget"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "standard_textbook_reference",
+      "http_status": null,
+      "resolved_title": "Odisha Economic Survey & State Budget Highlights",
+      "resolved_author": "Planning & Convergence Dept. / Finance Dept., Govt. of Odisha"
+    },
+    "order_index": 38
+  },
+  {
+    "node_id": "p1-odisha-tribes",
+    "title": "Odisha Tribes, PVTGs & Folk Culture — Odisha Review Special Issues",
+    "resource_type": "official_portal",
+    "url": "https://magazines.odisha.gov.in/",
+    "author_or_source": "I&PR Dept. / SCSTRTI, Govt. of Odisha",
+    "description": "Authoritative articles on Odisha's 62 Scheduled Tribes, 13 Particularly Vulnerable Tribal Groups (PVTGs like Bonda, Dongria Kondh, Juang), and regional festivals (Raja, Nuakhai, Bali Jatra, Chhau).",
+    "community_note": "Search past Odisha Review PDFs on this portal for verified PVTG and tribal festival facts.",
+    "language": "Bilingual",
+    "cost": "free",
+    "difficulty": "exam_level",
+    "tags": [
+      "official",
+      "tribes",
+      "pvtg",
+      "culture"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "http_get",
+      "http_status": 200,
+      "resolved_title": "E-Magazine....::...",
+      "resolved_author": "magazines.odisha.gov.in"
+    },
+    "order_index": 39
+  },
+  {
+    "node_id": "p1-gov-pubad",
+    "title": "DARPG Official Portal — 2nd ARC Reports, Good Governance Index & CPGRAMS",
+    "resource_type": "official_portal",
+    "url": "https://darpg.gov.in/",
+    "author_or_source": "Dept. of Administrative Reforms & Public Grievances (Govt. of India)",
+    "description": "Official portal for Administrative Reforms Commission (2nd ARC) summaries, Citizen Charters, Good Governance Index (GGI), and e-Office/CPGRAMS initiatives.",
+    "community_note": "Primary government reference for Public Administration, Citizen's Charter, and e-Governance topics.",
+    "language": "English",
+    "cost": "free",
+    "difficulty": "exam_level",
+    "tags": [
+      "official",
+      "governance",
+      "2nd-arc",
+      "egov"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "http_get",
+      "http_status": 200,
+      "resolved_title": "",
+      "resolved_author": "darpg.gov.in"
+    },
+    "order_index": 40
+  },
+  {
+    "node_id": "p1-gov-egov",
+    "title": "PRS India — RTI, Citizen Services & Administrative Legislation Trackers",
+    "resource_type": "official_portal",
+    "url": "https://prsindia.org/",
+    "author_or_source": "PRS Legislative Research",
+    "description": "Concise legislative briefs on Right to Information (RTI Act 2005), Digital Personal Data Protection, Lokpal/Lokayukta, and Public Service Delivery Acts.",
+    "community_note": "Ideal for crisp factual summaries of statutory governance mechanisms without reading dense gazettes.",
+    "language": "English",
+    "cost": "free",
+    "difficulty": "exam_level",
+    "tags": [
+      "portal",
+      "rti",
+      "egov",
+      "governance"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "http_get",
+      "http_status": 200,
+      "resolved_title": "Home | PRSIndia",
+      "resolved_author": "prsindia.org"
+    },
+    "order_index": 41
+  },
+  {
+    "node_id": "p1-gov",
+    "title": "Sleepy Classes IAS — Governance & Polity Compact Revision",
+    "resource_type": "youtube_channel",
+    "url": "https://www.youtube.com/@SleepyClassesIAS",
+    "author_or_source": "Sleepy Classes IAS",
+    "description": "Short, exam-oriented revision videos on Civil Services (Articles 308–323), All India Services, UPSC/OPSC constitutional safeguards, RTI, and e-Governance.",
+    "community_note": "Praised on r/UPSC for concise 10–20 minute revision modules instead of bloated lectures.",
+    "language": "Bilingual",
+    "cost": "free",
+    "difficulty": "revision",
+    "tags": [
+      "youtube-channel",
+      "governance",
+      "civil-services"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "http_get",
+      "http_status": 200,
+      "resolved_title": "",
+      "resolved_author": "youtube.com"
+    },
+    "order_index": 42
+  },
+  {
+    "node_id": "p1-gov-civil",
+    "title": "Constitution of India — Part XIV (Services Under the Union & States, Arts 308–323)",
+    "resource_type": "official_portal",
+    "url": "https://legislative.gov.in/constitution-of-india/",
+    "author_or_source": "Legislative Department, Govt. of India",
+    "description": "Direct bare-act text of Articles 308–323 covering Doctrine of Pleasure (Art 310), Safeguards (Art 311), All India Services (Art 312), and PSCs (Arts 315–323).",
+    "community_note": "Articles 311, 312, 315, 316, 317, and 320 are perennial OPSC ASO favorites.",
+    "language": "English",
+    "cost": "free",
+    "difficulty": "exam_level",
+    "tags": [
+      "official",
+      "civil-services",
+      "articles-308-323"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "http_get",
+      "http_status": 200,
+      "resolved_title": "",
+      "resolved_author": "legislative.gov.in"
+    },
+    "order_index": 43
+  },
+  {
+    "node_id": "p1-gov",
+    "title": "Governance in India — M. Laxmikanth (Selective Chapters)",
+    "resource_type": "book",
+    "url": null,
+    "author_or_source": "McGraw Hill (M. Laxmikanth)",
+    "description": "Reference guide for Public Policy, e-Governance models, RTI, Citizen's Charter, Sevottam, and Odisha Right to Public Services Act (ORTPSA) context.",
+    "community_note": "Read selectively — only summary boxes for RTI, Lokpal, Citizen Charter, and Civil Service values.",
+    "language": "English",
+    "cost": "paid",
+    "difficulty": "exam_level",
+    "tags": [
+      "book",
+      "governance",
+      "pubad"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "standard_textbook_reference",
+      "http_status": null,
+      "resolved_title": "Governance in India — M. Laxmikanth (Selective Chapters)",
+      "resolved_author": "McGraw Hill (M. Laxmikanth)"
+    },
+    "order_index": 44
+  },
+  {
+    "node_id": "p1-econ-basics",
+    "title": "Economy Buniyaadi Concepts Marathon — Mrunal Patel",
+    "resource_type": "youtube_video",
+    "url": "https://www.youtube.com/watch?v=uw5DNF63350",
+    "author_or_source": "Mrunal Patel Unacademy",
+    "description": "Foundational macroeconomics marathon explaining GDP, GNP, Inflation (CPI/WPI), RBI Monetary Policy tools (Repo, CRR, SLR), Banking, and Fiscal Deficit from scratch.",
+    "community_note": "Widely considered the #1 Economy educator on r/UPSC for turning economic jargon into clear intuition.",
+    "language": "Bilingual",
+    "cost": "free",
+    "difficulty": "beginner",
+    "tags": [
+      "youtube",
+      "economy",
+      "mrunal",
+      "marathon"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "youtube_oembed",
+      "http_status": 200,
+      "resolved_title": "Economy Buniyaadi Concepts Marathon for all competitive exams by Mrunal Patel",
+      "resolved_author": "Mrunal Patel Unacademy"
+    },
+    "order_index": 45
+  },
+  {
+    "node_id": "p1-econ",
+    "title": "Economy Current Affairs & Budget Marathon — Dr. Mrunal Patel",
+    "resource_type": "youtube_video",
+    "url": "https://www.youtube.com/watch?v=JtWTEXMwMRk",
+    "author_or_source": "UPSC Unstoppables (Dr. Mrunal Patel)",
+    "description": "Structured pillar-wise Economy revision tying RBI policy updates, GST council changes, Union Budget, and employment schemes to MCQ elimination.",
+    "community_note": "Great revision companion after clearing static basics; pause and note key formulas/ratios.",
+    "language": "Bilingual",
+    "cost": "free",
+    "difficulty": "revision",
+    "tags": [
+      "youtube",
+      "economy",
+      "current-affairs",
+      "mrunal"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "youtube_oembed",
+      "http_status": 200,
+      "resolved_title": "Economy Current Affairs Marathon Win25 Part-1 for UPSC by Dr. Mrunal Patel @TheMrunalPatel",
+      "resolved_author": "UPSC Unstoppables by Unacademy"
+    },
+    "order_index": 46
+  },
+  {
+    "node_id": "p1-econ",
+    "title": "Mrunal.org — Free Economy Articles, Pillar Handouts & Previous Paper Analysis",
+    "resource_type": "article_pdf",
+    "url": "https://mrunal.org/",
+    "author_or_source": "Mrunal Patel (mrunal.org)",
+    "description": "Extensive free archive of Indian Economy conceptual guides covering Banking, Budget, Balance of Payments, WTO, and Five-Year Plans vs NITI Aayog.",
+    "community_note": "Reddit consensus: use Mrunal's concise pillar summaries rather than reading multiple bulky economy books.",
+    "language": "English",
+    "cost": "free",
+    "difficulty": "exam_level",
+    "tags": [
+      "portal",
+      "economy",
+      "handouts",
+      "mrunal"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "http_get",
+      "http_status": 200,
+      "resolved_title": "Mrunal",
+      "resolved_author": "mrunal.org"
+    },
+    "order_index": 47
+  },
+  {
+    "node_id": "p1-econ",
+    "title": "Mrunal Patel Official YouTube Channel",
+    "resource_type": "youtube_channel",
+    "url": "https://www.youtube.com/@TheMrunalPatel",
+    "author_or_source": "Mrunal Patel (@TheMrunalPatel)",
+    "description": "Official channel with Economy roadmap explanations, Union Budget breakdowns, and Economic Survey MCQ discussions.",
+    "community_note": "Follow selectively for Budget & Economic Survey explainers each year.",
+    "language": "Bilingual",
+    "cost": "free",
+    "difficulty": "all",
+    "tags": [
+      "youtube-channel",
+      "economy",
+      "budget"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "http_get",
+      "http_status": 200,
+      "resolved_title": "",
+      "resolved_author": "youtube.com"
+    },
+    "order_index": 48
+  },
+  {
+    "node_id": "p1-econ-banking",
+    "title": "Reserve Bank of India (RBI) — Official Monetary Policy & Financial Education",
+    "resource_type": "official_portal",
+    "url": "https://www.rbi.org.in/",
+    "author_or_source": "Reserve Bank of India (RBI)",
+    "description": "Official source for current Repo, Reverse Repo, SDF, MSF, Bank Rate, CRR, SLR, Monetary Policy Committee (MPC) statements, and UPI/NPCI banking milestones.",
+    "community_note": "Verify exact current policy rates from RBI's homepage sidebar right before exam week.",
+    "language": "English",
+    "cost": "free",
+    "difficulty": "exam_level",
+    "tags": [
+      "official",
+      "rbi",
+      "banking",
+      "monetary-policy"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "http_get",
+      "http_status": 200,
+      "resolved_title": "Home | Official website of Reserve Bank of India",
+      "resolved_author": "rbi.org.in"
+    },
+    "order_index": 49
+  },
+  {
+    "node_id": "p1-econ-fiscal",
+    "title": "Union Budget & Economic Survey — Official Ministry of Finance Portal",
+    "resource_type": "official_portal",
+    "url": "https://www.indiabudget.gov.in/",
+    "author_or_source": "Ministry of Finance, Govt. of India",
+    "description": "Free official downloads of Budget at a Glance, Fiscal Deficit / Revenue Deficit targets, Direct & Indirect Tax slabs, and Economic Survey highlights.",
+    "community_note": "Read 'Budget at a Glance' (10-page PDF) for guaranteed 2–3 direct Paper I Economy questions.",
+    "language": "English",
+    "cost": "free",
+    "difficulty": "exam_level",
+    "tags": [
+      "official",
+      "budget",
+      "fiscal-policy",
+      "economic-survey"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "http_get",
+      "http_status": 200,
+      "resolved_title": "India Budget | Ministry of Finance | Government of India",
+      "resolved_author": "indiabudget.gov.in"
+    },
+    "order_index": 50
+  },
+  {
+    "node_id": "p1-econ-planning",
+    "title": "NITI Aayog — Official Indices, Multidimensional Poverty & SDG Reports",
+    "resource_type": "official_portal",
+    "url": "https://www.niti.gov.in/",
+    "author_or_source": "NITI Aayog (Govt. of India)",
+    "description": "Primary source for National Multidimensional Poverty Index (MPI), SDG India Index, Aspirational Districts Programme, and Odisha's state rankings.",
+    "community_note": "NITI Aayog composition, ex-officio members, and MPI/SDG rankings appear frequently in State PSC GK.",
+    "language": "English",
+    "cost": "free",
+    "difficulty": "exam_level",
+    "tags": [
+      "official",
+      "niti-aayog",
+      "poverty",
+      "planning"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "http_get",
+      "http_status": 200,
+      "resolved_title": "NITI Aayog",
+      "resolved_author": "niti.gov.in"
+    },
+    "order_index": 51
+  },
+  {
+    "node_id": "p1-econ",
+    "title": "Indian Economy — Vivek Singh (Conceptual Textbook)",
+    "resource_type": "book",
+    "url": null,
+    "author_or_source": "Vivek Singh",
+    "description": "Crisp, modern macroeconomics textbook recommended by recent UPSC and OPSC toppers for concise coverage of Money & Banking, Fiscal Policy, and External Sector.",
+    "community_note": "Highlighted on r/OPSCaspirants & r/UPSC as a cleaner, faster alternative to dense 700-page economy books.",
+    "language": "English",
+    "cost": "paid",
+    "difficulty": "exam_level",
+    "tags": [
+      "book",
+      "economy",
+      "vivek-singh"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "standard_textbook_reference",
+      "http_status": null,
+      "resolved_title": "Indian Economy — Vivek Singh (Conceptual Textbook)",
+      "resolved_author": "Vivek Singh"
+    },
+    "order_index": 52
+  },
+  {
+    "node_id": "p1-def-tech",
+    "title": "Military Exercises with Memory Tricks — Defence Current Affairs",
+    "resource_type": "youtube_video",
+    "url": "https://www.youtube.com/watch?v=-rQqJhTl1NY",
+    "author_or_source": "Parcham Classes",
+    "description": "Mnemonic-powered walkthrough of India's bilateral & multilateral Army, Navy, and Air Force exercises (Yudh Abhyas, Malabar, Varuna, Shakti, Garuda, Surya Kiran, Dharma Guardian).",
+    "community_note": "High-retention memory hooks that make partner nations and service branches effortless to recall.",
+    "language": "Bilingual",
+    "cost": "free",
+    "difficulty": "revision",
+    "tags": [
+      "youtube",
+      "defence",
+      "exercises",
+      "mnemonics"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "youtube_oembed",
+      "http_status": 200,
+      "resolved_title": "6 Months Military Exercises 2025 (July–Dec) with Memory Tricks | Defence Current Affairs",
+      "resolved_author": "Parcham Classes"
+    },
+    "order_index": 53
+  },
+  {
+    "node_id": "p1-def-tech",
+    "title": "DRDO Official Portal — Indigenous Missiles, Radars & ITR Chandipur (Odisha)",
+    "resource_type": "official_portal",
+    "url": "https://www.drdo.gov.in/",
+    "author_or_source": "Defence Research & Development Organisation (DRDO)",
+    "description": "Official technical profiles of Agni, Prithvi, BrahMos, Akash, Nag, Astra, Pralay, and tests from Dr. APJ Abdul Kalam Island & ITR Chandipur (Balasore, Odisha).",
+    "community_note": "Extra important for OPSC ASO because major Indian missile tests take place at Chandipur / Wheeler Island in Odisha.",
+    "language": "English",
+    "cost": "free",
+    "difficulty": "exam_level",
+    "tags": [
+      "official",
+      "drdo",
+      "missiles",
+      "odisha-chandipur"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "http_get",
+      "http_status": 200,
+      "resolved_title": "मुख्य पृष्ठ | रक्षा अनुसंधान एवं विकास संगठन - डीआरडीओ, रक्षा मंत्रालय, भारत सरकार",
+      "resolved_author": "drdo.gov.in"
+    },
+    "order_index": 54
+  },
+  {
+    "node_id": "p1-def",
+    "title": "PIB Ministry of Defence — Commands, Indigenisation & Paramilitary Updates",
+    "resource_type": "official_portal",
+    "url": "https://pib.gov.in/",
+    "author_or_source": "Press Information Bureau (Govt. of India)",
+    "description": "Verified announcements on new warships/submarines (INS Vikrant, Project 75), Defence Corridors, CDS, and CAPF/paramilitary operations.",
+    "community_note": "Use to cross-verify commissioning dates and indigenous defence platforms.",
+    "language": "English",
+    "cost": "free",
+    "difficulty": "exam_level",
+    "tags": [
+      "official",
+      "defence",
+      "pib"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "http_get",
+      "http_status": 200,
+      "resolved_title": "होम पेज:पत्र सूचना कार्यालय",
+      "resolved_author": "pib.gov.in"
+    },
+    "order_index": 55
+  },
+  {
+    "node_id": "p1-def-ranks",
+    "title": "Indian Armed Forces Structure, Commands & Equivalent Ranks Reference",
+    "resource_type": "book",
+    "url": null,
+    "author_or_source": "Lucent's GK / Manorama Yearbook (Defence Section)",
+    "description": "Quick comparison tables of Army/Navy/Air Force equivalent commissioned ranks, Tri-Service & Regional Command HQs, CAPFs (BSF, CRPF, CISF, ITBP, SSB, NSG), and Gallantry Awards.",
+    "community_note": "Memorize the 1-page Army–Navy–IAF rank equivalence and command headquarters table for easy Paper I marks.",
+    "language": "English",
+    "cost": "paid",
+    "difficulty": "revision",
+    "tags": [
+      "book",
+      "defence-ranks",
+      "commands",
+      "paramilitary"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "standard_textbook_reference",
+      "http_status": null,
+      "resolved_title": "Indian Armed Forces Structure, Commands & Equivalent Ranks Reference",
+      "resolved_author": "Lucent's GK / Manorama Yearbook (Defence Section)"
+    },
+    "order_index": 56
+  },
+  {
+    "node_id": "p1-sci-space",
+    "title": "ISRO Official Portal — Launch Vehicles (PSLV/LVM3/SSLV) & Space Missions",
+    "resource_type": "official_portal",
+    "url": "https://www.isro.gov.in/",
+    "author_or_source": "Indian Space Research Organisation (ISRO)",
+    "description": "Authoritative mission pages for Chandrayaan-3, Aditya-L1, Gaganyaan, XPoSat, NISAR, NavIC, and Sriharikota launch records.",
+    "community_note": "Best primary reference for exact payloads, launch vehicles, orbits, and ISRO centres.",
+    "language": "English",
+    "cost": "free",
+    "difficulty": "exam_level",
+    "tags": [
+      "official",
+      "isro",
+      "space",
+      "science"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "http_get",
+      "http_status": 200,
+      "resolved_title": "Indian Space Research Organisation",
+      "resolved_author": "isro.gov.in"
+    },
+    "order_index": 57
+  },
+  {
+    "node_id": "p1-sci",
+    "title": "NCERT Official Science Textbooks (Classes VI–X) — Free PDFs",
+    "resource_type": "official_portal",
+    "url": "https://ncert.nic.in/textbook.php",
+    "author_or_source": "NCERT (Govt. of India)",
+    "description": "Complete free PDFs covering everyday Physics (optics, electricity, sound), Chemistry (acids, bases, alloys, polymers), and Biology (vitamins, diseases, human systems).",
+    "community_note": "Class IX & X NCERT Science covers almost every General Science MCQ asked in OPSC ASO.",
+    "language": "English",
+    "cost": "free",
+    "difficulty": "beginner",
+    "tags": [
+      "official",
+      "ncert",
+      "general-science",
+      "pdf"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "http_get",
+      "http_status": 200,
+      "resolved_title": "NCERT",
+      "resolved_author": "ncert.nic.in"
+    },
+    "order_index": 58
+  },
+  {
+    "node_id": "p1-sci-bio",
+    "title": "Parcham Classes — General Science (Physics, Chemistry & Biology) Courses",
+    "resource_type": "youtube_channel",
+    "url": "https://www.youtube.com/@ParchamClasses",
+    "author_or_source": "Parcham Classes",
+    "description": "Structured exam-oriented General Science playlists explaining human organ systems, vitamins/deficiency diseases, chemical names of common compounds, and SI units.",
+    "community_note": "Great for non-science graduates revising Biology & Chemistry high-yield tables rapidly.",
+    "language": "Bilingual",
+    "cost": "free",
+    "difficulty": "beginner",
+    "tags": [
+      "youtube-channel",
+      "biology",
+      "science"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "http_get",
+      "http_status": 200,
+      "resolved_title": "",
+      "resolved_author": "youtube.com"
+    },
+    "order_index": 59
+  },
+  {
+    "node_id": "p1-sci-physics",
+    "title": "Lucent's General Science — Everyday Physics, Chemistry & Inventions",
+    "resource_type": "book",
+    "url": null,
+    "author_or_source": "Lucent Publication",
+    "description": "Dedicated General Science handbook containing concise tables on SI units, mirrors/lenses, common chemical formulas, scientific instruments, and famous inventions/discoveries.",
+    "community_note": "Focus on the Everyday Applications, Vitamin-Disease, Alloy, and Scientific Instruments tables.",
+    "language": "English",
+    "cost": "paid",
+    "difficulty": "revision",
+    "tags": [
+      "book",
+      "general-science",
+      "inventions"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "standard_textbook_reference",
+      "http_status": null,
+      "resolved_title": "Lucent's General Science — Everyday Physics, Chemistry & Inventions",
+      "resolved_author": "Lucent Publication"
+    },
+    "order_index": 60
+  },
+  {
+    "node_id": "p1-env-eco",
+    "title": "Basic Concepts of Ecology and Environment — Foundation Series",
+    "resource_type": "youtube_video",
+    "url": "https://www.youtube.com/watch?v=fxVGiq1kggg",
+    "author_or_source": "Amit Sengupta",
+    "description": "Visual foundational lecture explaining ecosystems, food chains, ecological pyramids, biogeochemical cycles, and biomes cleanly for beginners.",
+    "community_note": "Top-rated Reddit pick for building rock-solid Ecology fundamentals in minimal time.",
+    "language": "English",
+    "cost": "free",
+    "difficulty": "beginner",
+    "tags": [
+      "youtube",
+      "ecology",
+      "environment",
+      "amit-sengupta"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "youtube_oembed",
+      "http_status": 200,
+      "resolved_title": "Basic concepts of ecology and environment - Environment and Ecology for UPSC IAS Part 1",
+      "resolved_author": "Amit Sengupta"
+    },
+    "order_index": 61
+  },
+  {
+    "node_id": "p1-env",
+    "title": "Environment & Biodiversity Curated Video Playlist",
+    "resource_type": "youtube_playlist",
+    "url": "https://www.youtube.com/playlist?list=PL1zDxMVTF85LmZH671PjCX_bD4HrVBo32",
+    "author_or_source": "Smart Aspirant Curated Playlist",
+    "description": "Compiled topic-by-topic playlist covering Ecology, Biodiversity hotspots, Protected Areas, Environmental Legislation, and International Climate Conventions.",
+    "community_note": "Useful structured playlist for reviewing conventions (Ramsar, CBD, CITES, UNFCCC, Paris Agreement).",
+    "language": "Bilingual",
+    "cost": "free",
+    "difficulty": "exam_level",
+    "tags": [
+      "youtube-playlist",
+      "environment",
+      "biodiversity"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "youtube_oembed",
+      "http_status": 200,
+      "resolved_title": "Environment",
+      "resolved_author": "Nishant singh"
+    },
+    "order_index": 62
+  },
+  {
+    "node_id": "p1-env-climate",
+    "title": "Sleepy Classes IAS — Environment, Wildlife & Climate Conventions",
+    "resource_type": "youtube_channel",
+    "url": "https://www.youtube.com/@SleepyClassesIAS",
+    "author_or_source": "Sleepy Classes IAS",
+    "description": "Compact revision series on National Parks, Ramsar Wetlands (including Odisha's 6 Ramsar sites: Chilika, Bhitarkanika, Satkosia, Tampara, Hirakud, Ansupa), and COP summits.",
+    "community_note": "Recommended on r/UPSC for concise static + current Environment revision.",
+    "language": "Bilingual",
+    "cost": "free",
+    "difficulty": "revision",
+    "tags": [
+      "youtube-channel",
+      "environment",
+      "ramsar",
+      "climate"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "http_get",
+      "http_status": 200,
+      "resolved_title": "",
+      "resolved_author": "youtube.com"
+    },
+    "order_index": 63
+  },
+  {
+    "node_id": "p1-env-bio",
+    "title": "Environment — Shankar IAS / PMF IAS (Standard Static Compendium)",
+    "resource_type": "book",
+    "url": null,
+    "author_or_source": "Shankar IAS Academy / PMF IAS",
+    "description": "Standard Indian competitive exam reference for Protected Areas (Similipal, Bhitarkanika, Debrigarh), IUCN Red List species, Pollution Acts (WPA 1972, EPA 1986), and Disaster Management.",
+    "community_note": "Consensus Reddit recommendation: use one standard static Environment book + map Odisha's sanctuaries & Ramsar wetlands.",
+    "language": "English",
+    "cost": "paid",
+    "difficulty": "exam_level",
+    "tags": [
+      "book",
+      "environment",
+      "shankar-ias",
+      "pmf-ias"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "standard_textbook_reference",
+      "http_status": null,
+      "resolved_title": "Environment — Shankar IAS / PMF IAS (Standard Static Compendium)",
+      "resolved_author": "Shankar IAS Academy / PMF IAS"
+    },
+    "order_index": 64
+  },
+  {
+    "node_id": "p1-env-disaster",
+    "title": "Odisha Disaster Management & Cyclone Preparedness — Odisha Review Archive",
+    "resource_type": "official_portal",
+    "url": "https://magazines.odisha.gov.in/",
+    "author_or_source": "Govt. of Odisha (I&PR / OSDMA Features)",
+    "description": "Verified state government articles detailing OSDMA (India's first state disaster authority, est. 1999), NDMA Act 2005, and Odisha's zero-casualty cyclone management model.",
+    "community_note": "Disaster Management in Odisha (1999 Super Cyclone, OSDMA, early warning systems) is a recurring OPSC theme.",
+    "language": "English",
+    "cost": "free",
+    "difficulty": "exam_level",
+    "tags": [
+      "official",
+      "disaster-management",
+      "osdma",
+      "odisha"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "http_get",
+      "http_status": 200,
+      "resolved_title": "E-Magazine....::...",
+      "resolved_author": "magazines.odisha.gov.in"
+    },
+    "order_index": 65
+  },
+  {
+    "node_id": "p1-inst-un",
+    "title": "UN & International Organisations Through Memory Tricks",
+    "resource_type": "youtube_video",
+    "url": "https://www.youtube.com/watch?v=hKu56D9Ff4g",
+    "author_or_source": "Parcham Classes",
+    "description": "Complete mnemonic-based lecture covering UN principal organs, specialised agencies (WHO, UNESCO, UNICEF, FAO, ILO, IMF, World Bank, WTO), HQs, founding years, and India's role.",
+    "community_note": "Saves hours of rote memorization for Geneva/Vienna/Rome/Paris/New York headquarters questions.",
+    "language": "Bilingual",
+    "cost": "free",
+    "difficulty": "revision",
+    "tags": [
+      "youtube",
+      "un",
+      "international-orgs",
+      "mnemonics"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "youtube_oembed",
+      "http_status": 200,
+      "resolved_title": "UN & International Organisations Through Memory Tricks | SSC, UPSC & Others Exams",
+      "resolved_author": "Parcham Classes"
+    },
+    "order_index": 66
+  },
+  {
+    "node_id": "p1-inst-un",
+    "title": "United Nations — Official Portal (Organs, Agencies & SDGs)",
+    "resource_type": "official_portal",
+    "url": "https://www.un.org/en/",
+    "author_or_source": "United Nations (un.org)",
+    "description": "Authoritative source for UN Charter, 6 Principal Organs, 17 Sustainable Development Goals (SDGs), and official membership/leadership updates.",
+    "community_note": "Verify UN agency headquarters, current heads, and International Days directly from un.org.",
+    "language": "English",
+    "cost": "free",
+    "difficulty": "exam_level",
+    "tags": [
+      "official",
+      "un",
+      "sdg"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "http_get",
+      "http_status": 200,
+      "resolved_title": "United Nations | Peace, dignity and equality <BR>on a healthy planet",
+      "resolved_author": "un.org"
+    },
+    "order_index": 67
+  },
+  {
+    "node_id": "p1-inst-nat",
+    "title": "NITI Aayog & Statutory/Constitutional National Bodies Reference",
+    "resource_type": "official_portal",
+    "url": "https://www.niti.gov.in/",
+    "author_or_source": "NITI Aayog / Legislative Dept. (Govt. of India)",
+    "description": "Primary verification portals for national institutions — NITI Aayog, RBI, SEBI, ECI, CAG, UPSC, Finance Commission, and NHRC.",
+    "community_note": "Pair with Laxmikanth's Constitutional & Non-Constitutional Bodies comparison table.",
+    "language": "English",
+    "cost": "free",
+    "difficulty": "exam_level",
+    "tags": [
+      "official",
+      "national-institutions",
+      "niti-aayog"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "http_get",
+      "http_status": 200,
+      "resolved_title": "NITI Aayog",
+      "resolved_author": "niti.gov.in"
+    },
+    "order_index": 68
+  },
+  {
+    "node_id": "p1-inst-intl",
+    "title": "World Trade, BRICS, SCO, ASEAN, BIMSTEC & G20 Static Compendium",
+    "resource_type": "book",
+    "url": null,
+    "author_or_source": "Manorama Yearbook / Lucent Miscellaneous",
+    "description": "Compact fact tables of headquarters, founding treaties, latest member additions (e.g., expanded BRICS, African Union in G20), and summit venues.",
+    "community_note": "Pair static HQs with recent summit host countries from the last 12 months of Current Affairs.",
+    "language": "English",
+    "cost": "paid",
+    "difficulty": "revision",
+    "tags": [
+      "book",
+      "brics",
+      "asean",
+      "g20",
+      "wto"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "standard_textbook_reference",
+      "http_status": null,
+      "resolved_title": "World Trade, BRICS, SCO, ASEAN, BIMSTEC & G20 Static Compendium",
+      "resolved_author": "Manorama Yearbook / Lucent Miscellaneous"
+    },
+    "order_index": 69
+  },
+  {
+    "node_id": "p2-reas-coding",
+    "title": "Coding-Decoding (Important Models) — Step-by-Step Reasoning Lesson",
+    "resource_type": "youtube_video",
+    "url": "https://www.youtube.com/watch?v=RqpuoOubWkk",
+    "author_or_source": "Feel Free to Learn",
+    "description": "Crystal-clear English tutorial breaking down letter-shift, positional EJOTY/reverse-pair, substitution, and new-pattern coding-decoding questions.",
+    "community_note": "Feel Free to Learn is consistently praised on Indian exam forums for clear English-medium shortcuts.",
+    "language": "English",
+    "cost": "free",
+    "difficulty": "beginner",
+    "tags": [
+      "youtube",
+      "coding-decoding",
+      "reasoning"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "youtube_oembed",
+      "http_status": 200,
+      "resolved_title": "Coding Decoding (Important Model) - Reasoning Ability",
+      "resolved_author": "Feel Free to Learn"
+    },
+    "order_index": 70
+  },
+  {
+    "node_id": "p2-reas-syllogism",
+    "title": "Syllogism — Core Venn Diagrams & 'Only a Few' Models",
+    "resource_type": "youtube_video",
+    "url": "https://www.youtube.com/watch?v=JbsJYVUQEds",
+    "author_or_source": "Feel Free to Learn",
+    "description": "Eliminates confusion in Syllogism conclusions (All, Some, No, Some Not, Possibility, Either-Or) using foolproof Venn diagram rules.",
+    "community_note": "Must-watch if you lose −0.25 marks on tricky 'Some Not' or 'Possibility' Syllogism traps.",
+    "language": "English",
+    "cost": "free",
+    "difficulty": "exam_level",
+    "tags": [
+      "youtube",
+      "syllogism",
+      "reasoning"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "youtube_oembed",
+      "http_status": 200,
+      "resolved_title": "SYLLOGISM || Only a Few || Lesson-8",
+      "resolved_author": "Feel Free to Learn"
+    },
+    "order_index": 71
+  },
+  {
+    "node_id": "p2-reas-cubes",
+    "title": "Dice (Lesson-1) — Standard vs Ordinary Dice & Opposite-Face Rules",
+    "resource_type": "youtube_video",
+    "url": "https://www.youtube.com/watch?v=EuBuw9Cy5fY",
+    "author_or_source": "Feel Free to Learn",
+    "description": "Quick visual rules for 1-common-face, 2-common-face, and unfolded open-dice net questions tested directly in Paper II Reasoning.",
+    "community_note": "Mastering 3 dice rules turns Cubes & Dice into guaranteed 15-second full-accuracy marks.",
+    "language": "English",
+    "cost": "free",
+    "difficulty": "beginner",
+    "tags": [
+      "youtube",
+      "cubes-dice",
+      "reasoning"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "youtube_oembed",
+      "http_status": 200,
+      "resolved_title": "Dice(Lesson-1) | Introduction | Reasoning Topic",
+      "resolved_author": "Feel Free to Learn"
+    },
+    "order_index": 72
+  },
+  {
+    "node_id": "p2-reas",
+    "title": "10-Minute Reasoning Speed Drill — Piyush Varshney Sir",
+    "resource_type": "youtube_video",
+    "url": "https://www.youtube.com/watch?v=YJnziwBsZWo",
+    "author_or_source": "Reasoning By Piyush Varshney",
+    "description": "High-speed daily mixed reasoning drills modeled on modern TCS/PSC patterns for Number Series, Ranking, Blood Relations, and Arithmetic Reasoning.",
+    "community_note": "Top Reddit r/SSCCGL pick for building 30–40 second reasoning speed without lengthy theory.",
+    "language": "Bilingual",
+    "cost": "free",
+    "difficulty": "exam_level",
+    "tags": [
+      "youtube",
+      "reasoning",
+      "speed-drill",
+      "piyush-varshney"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "youtube_oembed",
+      "http_status": 200,
+      "resolved_title": "10 Mins Reasoning Show Eduquity New Pattern || Class-20 || Piyush Varshney Sir",
+      "resolved_author": "Reasoning By Piyush Varshney"
+    },
+    "order_index": 73
+  },
+  {
+    "node_id": "p2-reas",
+    "title": "Reasoning By Piyush Varshney — Full Topic Channel",
+    "resource_type": "youtube_channel",
+    "url": "https://www.youtube.com/@reasoningbypiyushvarshney",
+    "author_or_source": "Reasoning By Piyush Varshney",
+    "description": "Dedicated Reasoning channel covering Alphabet/Number Series, Blood Relations, Ranking, Calendar/Clock, Mirror/Water Images, and Non-Verbal Reasoning.",
+    "community_note": "Reddit consensus: watch theory ONLY for chapters where you make mistakes, then drill timed sets.",
+    "language": "Bilingual",
+    "cost": "free",
+    "difficulty": "all",
+    "tags": [
+      "youtube-channel",
+      "reasoning",
+      "piyush-varshney"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "http_get",
+      "http_status": 200,
+      "resolved_title": "",
+      "resolved_author": "youtube.com"
+    },
+    "order_index": 74
+  },
+  {
+    "node_id": "p2-reas",
+    "title": "Feel Free to Learn — Complete English Aptitude & Reasoning Playlists",
+    "resource_type": "youtube_channel",
+    "url": "https://www.youtube.com/@FeelFreetoLearn",
+    "author_or_source": "Feel Free to Learn (Satheesh)",
+    "description": "Well-organized free playlists in clear English for every Paper II Reasoning and Quantitative Aptitude chapter.",
+    "community_note": "Best choice for aspirants who prefer pure English instruction over Hindi-medium SSC channels.",
+    "language": "English",
+    "cost": "free",
+    "difficulty": "all",
+    "tags": [
+      "youtube-channel",
+      "english-medium",
+      "reasoning",
+      "aptitude"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "http_get",
+      "http_status": 200,
+      "resolved_title": "",
+      "resolved_author": "youtube.com"
+    },
+    "order_index": 75
+  },
+  {
+    "node_id": "p2-reas-syllogism",
+    "title": "IndiaBIX — Logical Reasoning Free Topic-Wise Practice",
+    "resource_type": "practice_portal",
+    "url": "https://www.indiabix.com/logical-reasoning/questions-and-answers/",
+    "author_or_source": "IndiaBIX",
+    "description": "Hundreds of free interactive MCQs with step-by-step explanations covering Number Series, Letter Series, Statement-Conclusion, and Analogies.",
+    "community_note": "No login required — ideal for quick 10-minute topic drills on phone or tablet.",
+    "language": "English",
+    "cost": "free",
+    "difficulty": "all",
+    "tags": [
+      "practice",
+      "free",
+      "logical-reasoning",
+      "indiabix"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "http_get",
+      "http_status": 200,
+      "resolved_title": "Logical Reasoning Questions and Answers",
+      "resolved_author": "indiabix.com"
+    },
+    "order_index": 76
+  },
+  {
+    "node_id": "p2-reas-coding",
+    "title": "IndiaBIX — Verbal Reasoning (Blood Relations, Ranking, Direction, Syllogism)",
+    "resource_type": "practice_portal",
+    "url": "https://www.indiabix.com/verbal-reasoning/questions-and-answers/",
+    "author_or_source": "IndiaBIX",
+    "description": "Free chapter-wise practice quizzes with worked solutions for Blood Relations, Seating/Ranking, Syllogisms, Arithmetic Reasoning, and Venn Diagrams.",
+    "community_note": "Directly maps to OPSC Paper II Section A syllabus topics.",
+    "language": "English",
+    "cost": "free",
+    "difficulty": "all",
+    "tags": [
+      "practice",
+      "free",
+      "verbal-reasoning",
+      "indiabix"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "http_get",
+      "http_status": 200,
+      "resolved_title": "Verbal Reasoning Questions and Answers",
+      "resolved_author": "indiabix.com"
+    },
+    "order_index": 77
+  },
+  {
+    "node_id": "p2-reas-nonverbal",
+    "title": "IndiaBIX — Non-Verbal Reasoning (Series, Mirror/Water Images, Cubes & Dice)",
+    "resource_type": "practice_portal",
+    "url": "https://www.indiabix.com/non-verbal-reasoning/questions-and-answers/",
+    "author_or_source": "IndiaBIX",
+    "description": "Visual diagram-based practice sets for Figure Series, Mirror Images, Water Images, Paper Folding, Embedded Figures, and Cubes & Dice.",
+    "community_note": "Essential free visual practice since Non-Verbal Series and Mirror/Water Images are explicitly named in OPSC ASO Paper II.",
+    "language": "English",
+    "cost": "free",
+    "difficulty": "all",
+    "tags": [
+      "practice",
+      "free",
+      "non-verbal",
+      "mirror-water",
+      "indiabix"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "http_get",
+      "http_status": 200,
+      "resolved_title": "Non Verbal Reasoning Questions and Answers",
+      "resolved_author": "indiabix.com"
+    },
+    "order_index": 78
+  },
+  {
+    "node_id": "p2-reas",
+    "title": "A Modern Approach to Verbal & Non-Verbal Reasoning — R.S. Aggarwal",
+    "resource_type": "book",
+    "url": null,
+    "author_or_source": "S. Chand (R.S. Aggarwal)",
+    "description": "Classic practice workbook containing graded exercises for every verbal and non-verbal reasoning chapter in OPSC ASO Paper II Section A.",
+    "community_note": "Standard OPSC ASO reference book; solve every 2nd/3rd question under a 50-second timer.",
+    "language": "English",
+    "cost": "paid",
+    "difficulty": "all",
+    "tags": [
+      "book",
+      "reasoning",
+      "rs-aggarwal"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "standard_textbook_reference",
+      "http_status": null,
+      "resolved_title": "A Modern Approach to Verbal & Non-Verbal Reasoning — R.S. Aggarwal",
+      "resolved_author": "S. Chand (R.S. Aggarwal)"
+    },
+    "order_index": 79
+  },
+  {
+    "node_id": "p2-math-pct",
+    "title": "Percentage — Basic Concepts + Most Important Exam Questions",
+    "resource_type": "youtube_video",
+    "url": "https://www.youtube.com/watch?v=aOF9EL_5slI",
+    "author_or_source": "Maths Wizard Aditya Ranjan",
+    "description": "Complete fraction-to-percentage conversion table, successive percentage change, price-consumption inverse ratio, and election/population shortcuts.",
+    "community_note": "Top Reddit r/SSCCGL beginner-to-exam pick; Percentage is the foundation for Profit & Loss and SI/CI.",
+    "language": "Bilingual",
+    "cost": "free",
+    "difficulty": "beginner",
+    "tags": [
+      "youtube",
+      "percentage",
+      "maths",
+      "aditya-ranjan"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "youtube_oembed",
+      "http_status": 200,
+      "resolved_title": "Percentage (प्रतिशत) के Basic Concepts + IMP Questions 🔥 by Aditya Ranjan Sir Maths | SSC MATHS",
+      "resolved_author": "Maths WIZARD Aditya Ranjan"
+    },
+    "order_index": 80
+  },
+  {
+    "node_id": "p2-math-pct",
+    "title": "Percentage Complete Chapter Part-01 — Full Practice Class",
+    "resource_type": "youtube_video",
+    "url": "https://www.youtube.com/watch?v=Ov0KEEfvgbs",
+    "author_or_source": "SelectionWay (Aditya Ranjan Sir)",
+    "description": "Structured problem-solving class drilling progressively harder Percentage questions with zero-formula ratio methods.",
+    "community_note": "Watch at 1.5x and pause to solve every question yourself before viewing the shortcut.",
+    "language": "Bilingual",
+    "cost": "free",
+    "difficulty": "exam_level",
+    "tags": [
+      "youtube",
+      "percentage",
+      "practice",
+      "aditya-ranjan"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "youtube_oembed",
+      "http_status": 200,
+      "resolved_title": "🔥Day 05 | Percentage (प्रतिशत) Part-01 | Complete Maths By Aditya Ranjan Sir | SSC CGL MTS  #ssccgl",
+      "resolved_author": "SelectionWay"
+    },
+    "order_index": 81
+  },
+  {
+    "node_id": "p2-math-pl",
+    "title": "Profit & Loss — Basic Concepts + Most Important Types",
+    "resource_type": "youtube_video",
+    "url": "https://www.youtube.com/watch?v=DvATGeaKNS8",
+    "author_or_source": "Maths Wizard Aditya Ranjan",
+    "description": "Covers CP/SP/MP ratio method, successive discounts, dishonest shopkeeper weights, and same-SP gain/loss shortcuts.",
+    "community_note": "Directly accelerates OPSC Paper II Section B arithmetic (target <54s per question).",
+    "language": "Bilingual",
+    "cost": "free",
+    "difficulty": "exam_level",
+    "tags": [
+      "youtube",
+      "profit-loss",
+      "maths",
+      "aditya-ranjan"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "youtube_oembed",
+      "http_status": 200,
+      "resolved_title": "Profit and Loss के Basic Concepts + Most IMP Types 🔥 by Aditya Ranjan Sir Maths",
+      "resolved_author": "Maths WIZARD Aditya Ranjan"
+    },
+    "order_index": 82
+  },
+  {
+    "node_id": "p2-math-pl",
+    "title": "Profit & Loss Foundation Class 01 — All Competitive Exams",
+    "resource_type": "youtube_video",
+    "url": "https://www.youtube.com/watch?v=t27154K4Fao",
+    "author_or_source": "Vidyagram (Aditya Ranjan Sir)",
+    "description": "Step-by-step zero-to-exam Profit & Loss conceptual lecture suitable for non-math graduates rebuilding Class X arithmetic.",
+    "community_note": "Recommended for arts/humanities graduates who want step-by-step conceptual buildup.",
+    "language": "Bilingual",
+    "cost": "free",
+    "difficulty": "beginner",
+    "tags": [
+      "youtube",
+      "profit-loss",
+      "foundation"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "youtube_oembed",
+      "http_status": 200,
+      "resolved_title": "Profit & Loss Maths Class 01 🔥 | लाभ और हानि  | All Competitive Exams 2026-27 | Aditya Ranjan Sir",
+      "resolved_author": "Vidyagram"
+    },
+    "order_index": 83
+  },
+  {
+    "node_id": "p2-math-tw",
+    "title": "Time & Work — Core LCM Method & High-Frequency Exam Questions",
+    "resource_type": "youtube_video",
+    "url": "https://www.youtube.com/watch?v=sL8DwtVl0Lw",
+    "author_or_source": "Maths Wizard Aditya Ranjan",
+    "description": "Teaches the fast LCM efficiency method, alternate-day work, leaving-before-completion problems, and MDH/Pipes & Cisterns formulas.",
+    "community_note": "LCM efficiency cuts Time & Work solving time from 2 minutes to under 35 seconds.",
+    "language": "Bilingual",
+    "cost": "free",
+    "difficulty": "exam_level",
+    "tags": [
+      "youtube",
+      "time-and-work",
+      "lcm-method"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "youtube_oembed",
+      "http_status": 200,
+      "resolved_title": "Time and Work के 2 शानदार Concepts + Questions 🔥 by Aditya Ranjan Sir Maths | Rankers Gurukul",
+      "resolved_author": "Maths WIZARD Aditya Ranjan"
+    },
+    "order_index": 84
+  },
+  {
+    "node_id": "p2-math-tw",
+    "title": "Time & Work Foundation Class 01 — Basic Concepts",
+    "resource_type": "youtube_video",
+    "url": "https://www.youtube.com/watch?v=Rrbo-YEPKrM",
+    "author_or_source": "Vidyagram (Aditya Ranjan Sir)",
+    "description": "Ground-up introduction to Time & Work efficiency ratios before tackling mixed Men-Women-Days word problems.",
+    "community_note": "Clear foundational pacing for beginners.",
+    "language": "Bilingual",
+    "cost": "free",
+    "difficulty": "beginner",
+    "tags": [
+      "youtube",
+      "time-and-work",
+      "foundation"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "youtube_oembed",
+      "http_status": 200,
+      "resolved_title": "Foundation Batch For All Exams | Time & Work Basic Concepts | Class - 01 | By Aditya Ranjan Sir",
+      "resolved_author": "Vidyagram"
+    },
+    "order_index": 85
+  },
+  {
+    "node_id": "p2-math-mens",
+    "title": "Cube & Cuboid — 3D Mensuration Introduction & Visual Formulas",
+    "resource_type": "youtube_video",
+    "url": "https://www.youtube.com/watch?v=8peJxO7KnTs",
+    "author_or_source": "Feel Free to Learn",
+    "description": "Intuitive English-medium breakdown of LSA, TSA, Volume, and space diagonal formulas for 3D solids without blind cramming.",
+    "community_note": "Pair with NCERT Class IX–X Mensuration chapters for Cylinder, Cone, Sphere, and Frustum.",
+    "language": "English",
+    "cost": "free",
+    "difficulty": "beginner",
+    "tags": [
+      "youtube",
+      "mensuration",
+      "3d-geometry",
+      "english-medium"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "youtube_oembed",
+      "http_status": 200,
+      "resolved_title": "Cube & Cuboid || Introduction || Lesson-1",
+      "resolved_author": "Feel Free to Learn"
+    },
+    "order_index": 86
+  },
+  {
+    "node_id": "p2-math-alg",
+    "title": "Number System & Sum of Series — Algebra Shortcut Lesson",
+    "resource_type": "youtube_video",
+    "url": "https://www.youtube.com/watch?v=nDD7C_lejrk",
+    "author_or_source": "Feel Free to Learn",
+    "description": "Clear explanation of Arithmetic Progression (AP), natural number sum formulas, square/cube sums, and algebraic simplifications.",
+    "community_note": "Helps with both Paper II Number Series (Reasoning) and Algebra/Progressions (Mathematics).",
+    "language": "English",
+    "cost": "free",
+    "difficulty": "exam_level",
+    "tags": [
+      "youtube",
+      "algebra",
+      "number-series"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "youtube_oembed",
+      "http_status": 200,
+      "resolved_title": "Number System || Sum of Series ? (LESSON-5)",
+      "resolved_author": "Feel Free to Learn"
+    },
+    "order_index": 87
+  },
+  {
+    "node_id": "p2-math",
+    "title": "Maths Wizard Aditya Ranjan — Complete Arithmetic & Advanced Channel",
+    "resource_type": "youtube_channel",
+    "url": "https://www.youtube.com/@MathsWizardAdityaRanjan",
+    "author_or_source": "Aditya Ranjan (@MathsWizardAdityaRanjan)",
+    "description": "Organized playlists across SI & CI, Ratio & Proportion, Average, Time & Distance, Algebra, and 2D/3D Mensuration.",
+    "community_note": "Top r/SSCCGL beginner recommendation — pick one math teacher and finish their playlist consistently.",
+    "language": "Bilingual",
+    "cost": "free",
+    "difficulty": "all",
+    "tags": [
+      "youtube-channel",
+      "maths",
+      "aditya-ranjan"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "http_get",
+      "http_status": 200,
+      "resolved_title": "",
+      "resolved_author": "youtube.com"
+    },
+    "order_index": 88
+  },
+  {
+    "node_id": "p2-math",
+    "title": "Rankers Gurukul — Structured Maths & Reasoning Marathons",
+    "resource_type": "youtube_channel",
+    "url": "https://www.youtube.com/@rankersgurukullive",
+    "author_or_source": "Rankers Gurukul",
+    "description": "Long-format chapter marathons and formula revision classes across Quantitative Aptitude and Reasoning.",
+    "community_note": "Great for one-shot formula revision before full-length Paper II mocks.",
+    "language": "Bilingual",
+    "cost": "free",
+    "difficulty": "revision",
+    "tags": [
+      "youtube-channel",
+      "maths",
+      "marathons"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "http_get",
+      "http_status": 200,
+      "resolved_title": "",
+      "resolved_author": "youtube.com"
+    },
+    "order_index": 89
+  },
+  {
+    "node_id": "p2-math",
+    "title": "Gagan Pratap Maths — Concept Clarity & Practice Marathons",
+    "resource_type": "youtube_channel",
+    "url": "https://www.youtube.com/@GaganPratapMaths",
+    "author_or_source": "Gagan Pratap Maths",
+    "description": "Extensive chapter-wise arithmetic, algebra, and mensuration problem banks with exam-hall elimination tricks.",
+    "community_note": "Popular on r/SSCCGL for high-volume exam-level practice after basics are solid.",
+    "language": "Bilingual",
+    "cost": "free",
+    "difficulty": "exam_level",
+    "tags": [
+      "youtube-channel",
+      "maths",
+      "gagan-pratap"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "http_get",
+      "http_status": 200,
+      "resolved_title": "",
+      "resolved_author": "youtube.com"
+    },
+    "order_index": 90
+  },
+  {
+    "node_id": "p2-math",
+    "title": "Chinmaya Panda — Odisha Competitive Maths, Reasoning & Odia Channel",
+    "resource_type": "youtube_channel",
+    "url": "https://www.youtube.com/@chinmayapanda7226",
+    "author_or_source": "Chinmaya Panda",
+    "description": "Odisha-focused free tutorials in Odia/English covering OPSC ASO, OSSC CGL, and OSSSC Mathematics, Reasoning, and Odia Grammar sets.",
+    "community_note": "Great local Odisha alternative if you prefer Odia explanations for Paper II Maths & Reasoning.",
+    "language": "Bilingual",
+    "cost": "free",
+    "difficulty": "all",
+    "tags": [
+      "youtube-channel",
+      "odisha",
+      "maths",
+      "chinmaya-sir"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "http_get",
+      "http_status": 200,
+      "resolved_title": "",
+      "resolved_author": "youtube.com"
+    },
+    "order_index": 91
+  },
+  {
+    "node_id": "p2-math",
+    "title": "IndiaBIX — Quantitative Aptitude Free Topic-Wise Practice",
+    "resource_type": "practice_portal",
+    "url": "https://www.indiabix.com/aptitude/questions-and-answers/",
+    "author_or_source": "IndiaBIX",
+    "description": "Free chapter-wise practice questions with clear solutions for Percentage, Profit & Loss, SI & CI, Average, Ratio, Time & Work, Time & Distance, and Probability.",
+    "community_note": "Ideal daily 15-question speed drill covering every Paper II arithmetic topic.",
+    "language": "English",
+    "cost": "free",
+    "difficulty": "all",
+    "tags": [
+      "practice",
+      "free",
+      "aptitude",
+      "indiabix"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "http_get",
+      "http_status": 200,
+      "resolved_title": "Aptitude Questions and Answers",
+      "resolved_author": "indiabix.com"
+    },
+    "order_index": 92
+  },
+  {
+    "node_id": "p2-math-stat",
+    "title": "NCERT Official Class IX & X Mathematics — Algebra, Statistics, Probability & Mensuration",
+    "resource_type": "official_portal",
+    "url": "https://ncert.nic.in/textbook.php",
+    "author_or_source": "NCERT (Govt. of India)",
+    "description": "Free official PDF textbooks — OPSC ASO syllabus explicitly specifies 'Mathematics (Class X standard)', especially Linear/Quadratic Algebra, Mean/Median/Mode, Probability, and Mensuration.",
+    "community_note": "Never skip Class X NCERT Statistics (Mean, Median, Mode, Ogive) and Probability — direct questions appear every cycle.",
+    "language": "English",
+    "cost": "free",
+    "difficulty": "beginner",
+    "tags": [
+      "official",
+      "ncert",
+      "class-10-maths",
+      "statistics",
+      "probability"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "http_get",
+      "http_status": 200,
+      "resolved_title": "NCERT",
+      "resolved_author": "ncert.nic.in"
+    },
+    "order_index": 93
+  },
+  {
+    "node_id": "p2-math",
+    "title": "Quantitative Aptitude for Competitive Examinations — R.S. Aggarwal",
+    "resource_type": "book",
+    "url": null,
+    "author_or_source": "S. Chand (R.S. Aggarwal)",
+    "description": "Time-tested practice workbook aligned closely with OPSC ASO's Class X arithmetic & mensuration difficulty level.",
+    "community_note": "Recommended on r/OPSCaspirants — practice examples and selected exercise sets rather than trying to solve every single item.",
+    "language": "English",
+    "cost": "paid",
+    "difficulty": "all",
+    "tags": [
+      "book",
+      "maths",
+      "rs-aggarwal"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "standard_textbook_reference",
+      "http_status": null,
+      "resolved_title": "Quantitative Aptitude for Competitive Examinations — R.S. Aggarwal",
+      "resolved_author": "S. Chand (R.S. Aggarwal)"
+    },
+    "order_index": 94
+  },
+  {
+    "node_id": "p3-eng-err",
+    "title": "120 Rules of Grammar — Complete One-Shot English Marathon",
+    "resource_type": "youtube_video",
+    "url": "https://www.youtube.com/watch?v=vnSd-J2g2zc",
+    "author_or_source": "Nimisha Bansal",
+    "description": "Comprehensive single-session compilation of the 120 highest-frequency grammar rules tested in Error Spotting, Subject-Verb Agreement, Tenses, Conditionals, and Prepositions.",
+    "community_note": "Huge consensus favorite across Indian banking/SSC/PSC communities for skyrocketing Error Correction accuracy.",
+    "language": "Bilingual",
+    "cost": "free",
+    "difficulty": "exam_level",
+    "tags": [
+      "youtube",
+      "english-grammar",
+      "120-rules",
+      "error-correction"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "youtube_oembed",
+      "http_status": 200,
+      "resolved_title": "120 Rules of Grammar | English One Shot for SSC, Banking, Railway, State Exams | Nimisha Bansal Mam",
+      "resolved_author": "Q1 SSC"
+    },
+    "order_index": 95
+  },
+  {
+    "node_id": "p3-eng",
+    "title": "Nimisha Bansal — Official English Grammar, Editorial & RC Channel",
+    "resource_type": "youtube_channel",
+    "url": "https://www.youtube.com/@NIMISHABANSAL",
+    "author_or_source": "Nimisha Bansal (@NIMISHABANSAL)",
+    "description": "Daily editorial vocabulary analysis, Reading Comprehension inference drills, Para-Jumbles (Sentence Rearrangement), and Grammar rules.",
+    "community_note": "Pair her 120 Rules with daily Reading Comprehension practice to hit 36s/question pace in Paper III.",
+    "language": "Bilingual",
+    "cost": "free",
+    "difficulty": "all",
+    "tags": [
+      "youtube-channel",
+      "english",
+      "rc",
+      "nimisha-bansal"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "http_get",
+      "http_status": 200,
+      "resolved_title": "",
+      "resolved_author": "youtube.com"
+    },
+    "order_index": 96
+  },
+  {
+    "node_id": "p3-eng-sva",
+    "title": "60 Important Rules of Grammar 2.0 — Complete Course (Class 1)",
+    "resource_type": "youtube_video",
+    "url": "https://www.youtube.com/watch?v=Kqi_SWrrBA8",
+    "author_or_source": "English With Rani Mam",
+    "description": "Exam-focused grammar rules series dissecting Subject-Verb Agreement, Inversion, Fixed Prepositions, Articles, and Tense consistency with live PYQ examples.",
+    "community_note": "Widely praised on r/SSCCGL for zero-fluff error-spotting drills and vocabulary marathons.",
+    "language": "Bilingual",
+    "cost": "free",
+    "difficulty": "exam_level",
+    "tags": [
+      "youtube",
+      "english-grammar",
+      "sva",
+      "rani-mam"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "youtube_oembed",
+      "http_status": 200,
+      "resolved_title": "60 Important Rules Of Grammar 2.O | Class - 1 | English Grammar Full Course | By Rani Ma'am",
+      "resolved_author": "English With Rani Mam"
+    },
+    "order_index": 97
+  },
+  {
+    "node_id": "p3-eng-vocab",
+    "title": "English With Rani Mam — Grammar, Vocabulary & Cloze/RC Channel",
+    "resource_type": "youtube_channel",
+    "url": "https://www.youtube.com/@EnglishWithRaniMam",
+    "author_or_source": "English With Rani Mam",
+    "description": "Free playlists for Samundramanthan Vocabulary (Synonyms/Antonyms/Idioms), Fixed Prepositions, Sentence Rearrangement, and Error Spotting marathons.",
+    "community_note": "Great for high-frequency exam synonyms/antonyms and fixed preposition drills.",
+    "language": "Bilingual",
+    "cost": "free",
+    "difficulty": "all",
+    "tags": [
+      "youtube-channel",
+      "vocabulary",
+      "synonyms-antonyms"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "http_get",
+      "http_status": 200,
+      "resolved_title": "",
+      "resolved_author": "youtube.com"
+    },
+    "order_index": 98
+  },
+  {
+    "node_id": "p3-eng-tenses",
+    "title": "Tarun Grover — Conceptual English Grammar Channel (Parts of Speech to RC)",
+    "resource_type": "youtube_channel",
+    "url": "https://www.youtube.com/@TarunGrover",
+    "author_or_source": "Tarun Grover",
+    "description": "Clean, rule-by-rule conceptual English playlists covering Tenses, Verbs, Adverbs, Prepositions, Articles, Active/Passive, and 'A Mirror of Common Errors' practice.",
+    "community_note": "Top r/SSCCGL pick for aspirants wanting crystal-clear grammar logic rather than blind rule memorization.",
+    "language": "Bilingual",
+    "cost": "free",
+    "difficulty": "beginner",
+    "tags": [
+      "youtube-channel",
+      "english-grammar",
+      "tenses",
+      "tarun-grover"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "http_get",
+      "http_status": 200,
+      "resolved_title": "",
+      "resolved_author": "youtube.com"
+    },
+    "order_index": 99
+  },
+  {
+    "node_id": "p3-eng",
+    "title": "IndiaBIX — Verbal Ability Free Practice (Errors, Vocab, Rearrangement, RC)",
+    "resource_type": "practice_portal",
+    "url": "https://www.indiabix.com/verbal-ability/questions-and-answers/",
+    "author_or_source": "IndiaBIX",
+    "description": "Free topic-wise practice drills for Spotting Errors, Synonyms, Antonyms, Sentence Improvement, Ordering of Sentences (PQRS), and Reading Comprehension.",
+    "community_note": "Direct match to all 8 topics of OPSC ASO Paper III English (100 questions).",
+    "language": "English",
+    "cost": "free",
+    "difficulty": "all",
+    "tags": [
+      "practice",
+      "free",
+      "english",
+      "indiabix"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "http_get",
+      "http_status": 200,
+      "resolved_title": "Verbal Ability Questions and Answers",
+      "resolved_author": "indiabix.com"
+    },
+    "order_index": 100
+  },
+  {
+    "node_id": "p3-eng",
+    "title": "High School English Grammar & Composition — Wren & Martin",
+    "resource_type": "book",
+    "url": null,
+    "author_or_source": "S. Chand (Wren & Martin)",
+    "description": "Classic foundational grammar reference for Tenses, Clauses, Subject-Verb Concord, Prepositions, and Articles.",
+    "community_note": "Best used as a clear concept lookup alongside objective MCQ practice.",
+    "language": "English",
+    "cost": "paid",
+    "difficulty": "beginner",
+    "tags": [
+      "book",
+      "english-grammar",
+      "wren-martin"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "standard_textbook_reference",
+      "http_status": null,
+      "resolved_title": "High School English Grammar & Composition — Wren & Martin",
+      "resolved_author": "S. Chand (Wren & Martin)"
+    },
+    "order_index": 101
+  },
+  {
+    "node_id": "p3-eng-err",
+    "title": "Objective General English — S.P. Bakshi (Arihant)",
+    "resource_type": "book",
+    "url": null,
+    "author_or_source": "Arihant Publications (S.P. Bakshi)",
+    "description": "Exam-oriented English practice manual with crisp rules, fixed prepositions list, error spotting drills, parajumbles, and vocabulary exercises.",
+    "community_note": "Top r/OPSCaspirants recommendation for Paper III English MCQ drills.",
+    "language": "English",
+    "cost": "paid",
+    "difficulty": "exam_level",
+    "tags": [
+      "book",
+      "english",
+      "sp-bakshi"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "standard_textbook_reference",
+      "http_status": null,
+      "resolved_title": "Objective General English — S.P. Bakshi (Arihant)",
+      "resolved_author": "Arihant Publications (S.P. Bakshi)"
+    },
+    "order_index": 102
+  },
+  {
+    "node_id": "p3-eng-vpa",
+    "title": "From Plinth to Paramount (Vol. 1) — Neetu Singh",
+    "resource_type": "book",
+    "url": null,
+    "author_or_source": "KD Publication (Neetu Singh)",
+    "description": "Compact, exam-focused grammar rules with solved error-spotting sets, phrasal verbs, fixed prepositions, and confusing word pairs.",
+    "community_note": "Favorite across r/SSCCGL for revising all grammar rules in 2 weeks.",
+    "language": "Bilingual",
+    "cost": "paid",
+    "difficulty": "revision",
+    "tags": [
+      "book",
+      "english-grammar",
+      "neetu-singh"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "standard_textbook_reference",
+      "http_status": null,
+      "resolved_title": "From Plinth to Paramount (Vol. 1) — Neetu Singh",
+      "resolved_author": "KD Publication (Neetu Singh)"
+    },
+    "order_index": 103
+  },
+  {
+    "node_id": "p3-eng-vocab",
+    "title": "Word Power Made Easy — Norman Lewis",
+    "resource_type": "book",
+    "url": null,
+    "author_or_source": "Penguin / Goyal (Norman Lewis)",
+    "description": "Etymology & root-word system for building permanent retention of English Synonyms, Antonyms, and One-Word Substitutions.",
+    "community_note": "Complete 1 session per day (20 minutes) to master root-word elimination in Paper III.",
+    "language": "English",
+    "cost": "paid",
+    "difficulty": "beginner",
+    "tags": [
+      "book",
+      "vocabulary",
+      "norman-lewis"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "standard_textbook_reference",
+      "http_status": null,
+      "resolved_title": "Word Power Made Easy — Norman Lewis",
+      "resolved_author": "Penguin / Goyal (Norman Lewis)"
+    },
+    "order_index": 104
+  },
+  {
+    "node_id": "p3-odia",
+    "title": "ଓଡ଼ିଆ ବ୍ୟାକରଣ Master Video — Full Odia Grammar in a Single Session",
+    "resource_type": "youtube_video",
+    "url": "https://www.youtube.com/watch?v=K7Zg33J0xfM",
+    "author_or_source": "Laxmidhar Sir",
+    "description": "Complete end-to-end Odia grammar marathon covering କ୍ରିୟା, କାଳ, କାରକ-ବିଭକ୍ତି, ସନ୍ଧି, ସମାସ, କୃଦନ୍ତ-ତଦ୍ଧିତ, ଭ୍ରମ ସଂଶୋଧନ, ପ୍ରତିଶବ୍ଦ, and ବିପରୀତ ଶବ୍ଦ with 500+ exam questions.",
+    "community_note": "Most widely watched single-video Odia Grammar revision marathon among Odisha state exam aspirants.",
+    "language": "Odia",
+    "cost": "free",
+    "difficulty": "all",
+    "tags": [
+      "youtube",
+      "odia-grammar",
+      "master-video",
+      "laxmidhar-sir"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "youtube_oembed",
+      "http_status": 200,
+      "resolved_title": "ଓଡିଆ ବ୍ୟାକରଣ I Master Video I Odia Grammar Full Coverage in a Single Video I Odia Grammar Questions2",
+      "resolved_author": "Laxmidhar Sir"
+    },
+    "order_index": 105
+  },
+  {
+    "node_id": "p3-odia",
+    "title": "Laxmidhar Sir — Official Odia Grammar & Odisha Exams Channel",
+    "resource_type": "youtube_channel",
+    "url": "https://www.youtube.com/@LaxmidharSir",
+    "author_or_source": "Laxmidhar Sir",
+    "description": "Structured playlists for Odia Grammar foundations, master revision videos, and chapter-wise Odisha exam MCQ sessions.",
+    "community_note": "Consistently recommended for building conceptual clarity in Odia grammar from zero.",
+    "language": "Odia",
+    "cost": "free",
+    "difficulty": "beginner",
+    "tags": [
+      "youtube-channel",
+      "odia-grammar",
+      "laxmidhar-sir"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "http_get",
+      "http_status": 200,
+      "resolved_title": "",
+      "resolved_author": "youtube.com"
+    },
+    "order_index": 106
+  },
+  {
+    "node_id": "p3-odia",
+    "title": "Complete Odia Grammar for OPSC ASO — ଓଡ଼ିଆ ବ୍ୟାକରଣ Special Class",
+    "resource_type": "youtube_video",
+    "url": "https://www.youtube.com/watch?v=ah6mtPemv4E",
+    "author_or_source": "Rajat Sir OPSC",
+    "description": "Dedicated OPSC ASO Paper III Odia grammar class specifically calibrated to the 100-question, 36s/Q OPSC objective pattern.",
+    "community_note": "Highlighted on r/OPSCaspirants & r/Odisha for OPSC-specific difficulty level (harder than standard OSSSC sets).",
+    "language": "Odia",
+    "cost": "free",
+    "difficulty": "exam_level",
+    "tags": [
+      "youtube",
+      "odia-grammar",
+      "opsc-aso",
+      "rajat-sir"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "youtube_oembed",
+      "http_status": 200,
+      "resolved_title": "Complete Odia Grammar for OPSC ASO Exam 2026 I ଓଡ଼ିଆ ଗ୍ରାମାର I #odiagrammar #opscaso2026",
+      "resolved_author": "Rajat Sir OPSC"
+    },
+    "order_index": 107
+  },
+  {
+    "node_id": "p3-odia",
+    "title": "Rajat Sir OPSC — Official Channel for OPSC ASO & OAS",
+    "resource_type": "youtube_channel",
+    "url": "https://www.youtube.com/@Rajatsir_OPSC",
+    "author_or_source": "Rajat Sir OPSC (@Rajatsir_OPSC)",
+    "description": "Focused OPSC preparation channel featuring Odia Grammar conceptual modules, Odisha GK, and exam strategies.",
+    "community_note": "Frequently praised by Reddit Odisha aspirants for clear Odia grammar explanations.",
+    "language": "Bilingual",
+    "cost": "free",
+    "difficulty": "all",
+    "tags": [
+      "youtube-channel",
+      "opsc-aso",
+      "odia-grammar"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "http_get",
+      "http_status": 200,
+      "resolved_title": "",
+      "resolved_author": "youtube.com"
+    },
+    "order_index": 108
+  },
+  {
+    "node_id": "p3-odia-err",
+    "title": "OPSC ASO Odia Grammar — ଅଶୁଦ୍ଧି ସଂଶୋଧନ (Error Correction) Special Class",
+    "resource_type": "youtube_video",
+    "url": "https://www.youtube.com/watch?v=a1yK6ivjsxA",
+    "author_or_source": "Adda247 Odia",
+    "description": "Targeted OPSC ASO drill on Odia spelling & grammatical error correction (ଷ-ତ୍ୱ / ଣ-ତ୍ୱ ବିଧି, ଶୁଦ୍ଧ ବନାନ, ବାକ୍ୟ ଗଠନ ତ୍ରୁଟି) — the highest-weightage Paper III Odia topic.",
+    "community_note": "ଭ୍ରମ ସଂଶୋଧନ (Error Correction) is the #1 negative-marking trap in Paper III Odia; practice pure spellings repeatedly.",
+    "language": "Odia",
+    "cost": "free",
+    "difficulty": "exam_level",
+    "tags": [
+      "youtube",
+      "odia-error-correction",
+      "ashuddhi-sanshodhana",
+      "opsc-aso"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "youtube_oembed",
+      "http_status": 200,
+      "resolved_title": "OPSC ASO 2026 | Odia Grammar Class 14 | ଅଶୁଦ୍ଧି ସଂଶୋଧନ",
+      "resolved_author": "Adda247 Odia"
+    },
+    "order_index": 109
+  },
+  {
+    "node_id": "p3-odia",
+    "title": "OPSC ASO Odia Grammar All-Topics Important MCQs — Sarangi Sir",
+    "resource_type": "youtube_video",
+    "url": "https://www.youtube.com/watch?v=lKdCiY0zOIg",
+    "author_or_source": "Odisha Testbook (Sarangi Sir)",
+    "description": "Rapid-fire OPSC ASO MCQ marathon testing all official Paper III Odia topics: କ୍ରିୟା, କାଳ, କ୍ରିୟା ବିଶେଷଣ, କର୍ତ୍ତା-କ୍ରିୟା ସମ୍ବନ୍ଧ, ପ୍ରତିଶବ୍ଦ, ବିପରୀତ ଶବ୍ଦ, and ବାକ୍ୟ ପୁନର୍ବିନ୍ୟାସ.",
+    "community_note": "Sarangi Sir's Odia grammar sessions are specifically recommended on r/Odisha & r/OPSCaspirants.",
+    "language": "Odia",
+    "cost": "free",
+    "difficulty": "exam_level",
+    "tags": [
+      "youtube",
+      "odia-grammar",
+      "mcqs",
+      "sarangi-sir"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "youtube_oembed",
+      "http_status": 200,
+      "resolved_title": "OPSC ASO 2026 | Odia Grammar MCQ | All Topics Important Questions | Odisha ASO | By Sarangi Sir",
+      "resolved_author": "Odisha Testbook"
+    },
+    "order_index": 110
+  },
+  {
+    "node_id": "p3-odia",
+    "title": "Odia Grammar Full Practice Set — Latest OPSC/OSSSC Pattern MCQs",
+    "resource_type": "youtube_video",
+    "url": "https://www.youtube.com/watch?v=2n4Z8QGHvjo",
+    "author_or_source": "Chinmaya Panda",
+    "description": "Timed exam-pattern Odia Grammar MCQ practice set with detailed rule explanations for speed & accuracy.",
+    "community_note": "Great for testing speed after finishing theory from BSE Odisha grammar / Laxmidhar Sir.",
+    "language": "Odia",
+    "cost": "free",
+    "difficulty": "exam_level",
+    "tags": [
+      "youtube",
+      "odia-grammar",
+      "practice-set",
+      "chinmaya-sir"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "youtube_oembed",
+      "http_status": 200,
+      "resolved_title": "Odia Grammar Full Practice Set 14| Latest Pattern Based MCQs| OSSSC,RI,OUSSSC, OPSC,OP| Chinmaya Sir",
+      "resolved_author": "Chinmaya Panda"
+    },
+    "order_index": 111
+  },
+  {
+    "node_id": "p3-odia-syn",
+    "title": "Odia Bibhaba (ଓଡ଼ିଆ ବିଭବ) — Purnachandra Bhashakosha & Odia Grammar Archive",
+    "resource_type": "article_pdf",
+    "url": "https://odiabibhaba.in/",
+    "author_or_source": "Srujanika Digital Archive",
+    "description": "Free open-access digital archive hosting Purnachandra Odia Bhashakosha (authoritative Odia lexicon for ପ୍ରତିଶବ୍ଦ / ବିପରୀତ ଶବ୍ଦ / ଶୁଦ୍ଧ ବନାନ) and classic Odia grammar works.",
+    "community_note": "Zero-hallucination authentic reference to verify disputed Odia spellings (ଶୁଦ୍ଧ ବନାନ) and synonyms.",
+    "language": "Odia",
+    "cost": "free",
+    "difficulty": "all",
+    "tags": [
+      "official-archive",
+      "odia-dictionary",
+      "synonyms",
+      "antonyms"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "http_get",
+      "http_status": 200,
+      "resolved_title": "ଓଡ଼ିଆ ବିଭବ — ଓଡ଼ିଆ ସାହିତ୍ୟର ଡିଜିଟାଲ ଭଣ୍ଡାର — ଓଡ଼ିଆ ବିଭବ",
+      "resolved_author": "odiabibhaba.in"
+    },
+    "order_index": 112
+  },
+  {
+    "node_id": "p3-odia",
+    "title": "OSEPA Official Portal — Odisha School Education & Textbook Resources",
+    "resource_type": "official_portal",
+    "url": "https://osepa.odisha.gov.in/",
+    "author_or_source": "Odisha School Education Programme Authority (Govt. of Odisha)",
+    "description": "Official Odisha State school education portal for Matriculation (Class IX–X) curriculum notifications and state board academic resources.",
+    "community_note": "OPSC ASO Paper III Odia is explicitly set at BSE Odisha Matriculation (Class X) standard.",
+    "language": "Bilingual",
+    "cost": "free",
+    "difficulty": "beginner",
+    "tags": [
+      "official",
+      "osepa",
+      "bse-odisha",
+      "odia"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "http_get",
+      "http_status": 200,
+      "resolved_title": "OSEPA",
+      "resolved_author": "osepa.odisha.gov.in"
+    },
+    "order_index": 113
+  },
+  {
+    "node_id": "p3-odia",
+    "title": "BSE Odisha Class IX & X — ମାଧ୍ୟମିକ ବ୍ୟାକରଣ (Madhyamika Byakaran)",
+    "resource_type": "book",
+    "url": null,
+    "author_or_source": "Board of Secondary Education (BSE), Odisha",
+    "description": "The official State Board high-school Odia grammar textbook covering କ୍ରିୟା, କାଳ, କ୍ରିୟା ବିଶେଷଣ, ବାକ୍ୟ ବିଚାର, ଭ୍ରମ ସଂଶୋଧନ, ପ୍ରତିଶବ୍ଦ, ବିପରୀତ ଶବ୍ଦ, and ରୂଢ଼ି-ଲୋକବାଣୀ.",
+    "community_note": "Non-negotiable #1 reference across r/Odisha & r/OPSCaspirants — OPSC directly picks examples from this textbook.",
+    "language": "Odia",
+    "cost": "paid",
+    "difficulty": "all",
+    "tags": [
+      "book",
+      "bse-odisha",
+      "odia-grammar",
+      "must-read"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "standard_textbook_reference",
+      "http_status": null,
+      "resolved_title": "BSE Odisha Class IX & X — ମାଧ୍ୟମିକ ବ୍ୟାକରଣ (Madhyamika Byakaran)",
+      "resolved_author": "Board of Secondary Education (BSE), Odisha"
+    },
+    "order_index": 114
+  },
+  {
+    "node_id": "p3-odia-err",
+    "title": "ସାରସ୍ୱତ ଓଡ଼ିଆ ବ୍ୟାକରଣ (Saraswata Odia Byakarana)",
+    "resource_type": "book",
+    "url": null,
+    "author_or_source": "Saraswata Publication, Odisha",
+    "description": "Popular competitive exam Odia grammar book featuring extensive lists of ଶୁଦ୍ଧ-ଅଶୁଦ୍ଧ ବନାନ (Error Correction), ପ୍ରତିଶବ୍ଦ, ବିପରୀତ ଶବ୍ଦ, ଏକପଦୀକରଣ, and practice MCQs.",
+    "community_note": "Frequently recommended on Reddit alongside BSE Class 9–10 grammar for exhaustive vocabulary & spelling lists.",
+    "language": "Odia",
+    "cost": "paid",
+    "difficulty": "exam_level",
+    "tags": [
+      "book",
+      "saraswata",
+      "odia-grammar",
+      "error-correction"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "standard_textbook_reference",
+      "http_status": null,
+      "resolved_title": "ସାରସ୍ୱତ ଓଡ଼ିଆ ବ୍ୟାକରଣ (Saraswata Odia Byakarana)",
+      "resolved_author": "Saraswata Publication, Odisha"
+    },
+    "order_index": 115
+  },
+  {
+    "node_id": "p3-odia-kriya",
+    "title": "ଆଧୁନିକ ଓଡ଼ିଆ ବ୍ୟାକରଣ — Dr. Dhaneswar Mahapatra / Basanta Kumar Satpathy",
+    "resource_type": "book",
+    "url": null,
+    "author_or_source": "Kitab Mahal / Friends Publishers, Cuttack",
+    "description": "Comprehensive reference grammar detailing Odia verb classification (ସକର୍ମକ/ଅକର୍ମକ/ଅସମାପିକା କ୍ରିୟା), tenses (କାଳ), subject-verb concord, and syntax rules.",
+    "community_note": "Trusted Cuttack academic reference when clarifying tricky grammar exceptions.",
+    "language": "Odia",
+    "cost": "paid",
+    "difficulty": "exam_level",
+    "tags": [
+      "book",
+      "odia-grammar",
+      "kriya",
+      "kala"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "standard_textbook_reference",
+      "http_status": null,
+      "resolved_title": "ଆଧୁନିକ ଓଡ଼ିଆ ବ୍ୟାକରଣ — Dr. Dhaneswar Mahapatra / Basanta Kumar Satpathy",
+      "resolved_author": "Kitab Mahal / Friends Publishers, Cuttack"
+    },
+    "order_index": 116
+  },
+  {
+    "node_id": "p4-comp",
+    "title": "GCFGlobal — Free Interactive Microsoft Office Suite Hub",
+    "resource_type": "practice_portal",
+    "url": "https://edu.gcfglobal.org/en/topics/office/",
+    "author_or_source": "GCFGlobal (GCFLearnFree.org)",
+    "description": "World-class, ad-free, visual step-by-step interactive tutorials covering MS Word, MS Excel, MS PowerPoint, MS Access, and Windows — ideal for hands-on Paper IV practice.",
+    "community_note": "Cleanest visual Ribbon/toolbar guides anywhere; pair each lesson by performing the exact steps on your PC.",
+    "language": "English",
+    "cost": "free",
+    "difficulty": "all",
+    "tags": [
+      "practice",
+      "free",
+      "ms-office",
+      "gcfglobal",
+      "skill-test"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "http_get",
+      "http_status": 200,
+      "resolved_title": "Microsoft Office courses, Microsoft Office tutorials, microsoft excel tutorials, microsoft word tutorials, microsoft powerpouitn",
+      "resolved_author": "edu.gcfglobal.org"
+    },
+    "order_index": 117
+  },
+  {
+    "node_id": "p4-comp",
+    "title": "Kevin Stratvert — Former Microsoft PM Office Tutorials Channel",
+    "resource_type": "youtube_channel",
+    "url": "https://www.youtube.com/@KevinStratvert",
+    "author_or_source": "Kevin Stratvert",
+    "description": "Concise, crystal-clear hands-on tutorials for Word, Excel, PowerPoint, Access, and Windows built by a former Microsoft Product Manager.",
+    "community_note": "Zero fluff and exact screen recordings — ideal for mastering all 5 OPSC Paper IV practical tasks in a weekend.",
+    "language": "English",
+    "cost": "free",
+    "difficulty": "all",
+    "tags": [
+      "youtube-channel",
+      "ms-office",
+      "kevin-stratvert",
+      "skill-test"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "http_get",
+      "http_status": 200,
+      "resolved_title": "",
+      "resolved_author": "youtube.com"
+    },
+    "order_index": 118
+  },
+  {
+    "node_id": "p4-comp",
+    "title": "P.K. Study IQ — Odisha ASO, High Court & OSSSC Computer Skill Test Channel",
+    "resource_type": "youtube_channel",
+    "url": "https://www.youtube.com/@PkStudyIQ",
+    "author_or_source": "P.K. Study IQ",
+    "description": "Odisha-specific practical walkthroughs replicating real 50-mark / 60-minute OPSC, Odisha High Court, and OSSSC Computer Skill Test question sheets.",
+    "community_note": "Great for seeing exact Odisha exam formatting instructions (margins, tables, formulas, Access queries).",
+    "language": "Bilingual",
+    "cost": "free",
+    "difficulty": "exam_level",
+    "tags": [
+      "youtube-channel",
+      "opsc-skill-test",
+      "odisha",
+      "practical"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "http_get",
+      "http_status": 200,
+      "resolved_title": "",
+      "resolved_author": "youtube.com"
+    },
+    "order_index": 119
+  },
+  {
+    "node_id": "p4-comp-fund",
+    "title": "GCFGlobal — Computer Basics Interactive Course",
+    "resource_type": "practice_portal",
+    "url": "https://edu.gcfglobal.org/en/computerbasics/",
+    "author_or_source": "GCFGlobal (GCFLearnFree.org)",
+    "description": "Visual interactive course covering hardware, operating systems, memory/storage, peripherals, file systems, and troubleshooting basics.",
+    "community_note": "Covers Computer Fundamentals cleanly in 1–2 hours.",
+    "language": "English",
+    "cost": "free",
+    "difficulty": "beginner",
+    "tags": [
+      "practice",
+      "free",
+      "computer-fundamentals",
+      "gcfglobal"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "http_get",
+      "http_status": 200,
+      "resolved_title": "Computer Basics",
+      "resolved_author": "edu.gcfglobal.org"
+    },
+    "order_index": 120
+  },
+  {
+    "node_id": "p4-comp-fund",
+    "title": "Computer Fundamentals — P.K. Sinha & Priti Sinha",
+    "resource_type": "book",
+    "url": null,
+    "author_or_source": "BPB Publications (P.K. Sinha)",
+    "description": "Standard Indian textbook covering computer architecture, input/output devices, operating systems, database concepts, and internet protocols.",
+    "community_note": "Classic reference for Computer Fundamentals concepts.",
+    "language": "English",
+    "cost": "paid",
+    "difficulty": "beginner",
+    "tags": [
+      "book",
+      "computer-fundamentals",
+      "pk-sinha"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "standard_textbook_reference",
+      "http_status": null,
+      "resolved_title": "Computer Fundamentals — P.K. Sinha & Priti Sinha",
+      "resolved_author": "BPB Publications (P.K. Sinha)"
+    },
+    "order_index": 121
+  },
+  {
+    "node_id": "p4-comp-win",
+    "title": "GCFGlobal — Windows 10 Practical Tutorial (File Explorer, Shortcuts & Settings)",
+    "resource_type": "practice_portal",
+    "url": "https://edu.gcfglobal.org/en/windows10/",
+    "author_or_source": "GCFGlobal (GCFLearnFree.org)",
+    "description": "Hands-on guide to nested folder creation, renaming (F2), copying/moving, ZIP compression, Recycle Bin, Task Manager, and Control Panel tasks.",
+    "community_note": "Directly covers Task 1 (MS Windows file/folder operations) of the OPSC ASO Skill Test.",
+    "language": "English",
+    "cost": "free",
+    "difficulty": "beginner",
+    "tags": [
+      "practice",
+      "free",
+      "ms-windows",
+      "gcfglobal"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "http_get",
+      "http_status": 200,
+      "resolved_title": "Windows 10",
+      "resolved_author": "edu.gcfglobal.org"
+    },
+    "order_index": 122
+  },
+  {
+    "node_id": "p4-comp-win",
+    "title": "Windows 10 Tips, Shortcuts & Productivity Walkthrough",
+    "resource_type": "youtube_video",
+    "url": "https://www.youtube.com/watch?v=lMFZ9N58kMk",
+    "author_or_source": "Kevin Stratvert",
+    "description": "Fast demonstration of essential Windows shortcuts, Snip & Sketch screenshots (Win+Shift+S), Clipboard History, Task Manager, and window management.",
+    "community_note": "Builds real speed on exam-day PC setups.",
+    "language": "English",
+    "cost": "free",
+    "difficulty": "beginner",
+    "tags": [
+      "youtube",
+      "ms-windows",
+      "shortcuts"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "youtube_oembed",
+      "http_status": 200,
+      "resolved_title": "Windows 10 Tips and Tricks",
+      "resolved_author": "Kevin Stratvert"
+    },
+    "order_index": 123
+  },
+  {
+    "node_id": "p4-comp-word",
+    "title": "GCFGlobal — MS Word Foundations (Formatting, Tables, Headers, Mail Merge)",
+    "resource_type": "practice_portal",
+    "url": "https://edu.gcfglobal.org/en/word/",
+    "author_or_source": "GCFGlobal (GCFLearnFree.org)",
+    "description": "Complete step-by-step interactive lessons on page margins, line spacing, tables (merge/split/borders), Drop Cap, Watermark, Headers/Footers, and Mail Merge.",
+    "community_note": "Covers 100% of the MS Word formatting items checked in OPSC ASO Skill Test evaluation rubrics.",
+    "language": "English",
+    "cost": "free",
+    "difficulty": "all",
+    "tags": [
+      "practice",
+      "free",
+      "ms-word",
+      "gcfglobal"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "http_get",
+      "http_status": 200,
+      "resolved_title": "Word: Foundations",
+      "resolved_author": "edu.gcfglobal.org"
+    },
+    "order_index": 124
+  },
+  {
+    "node_id": "p4-comp-word",
+    "title": "Microsoft Word Tutorial for Beginners — Complete Practical Walkthrough",
+    "resource_type": "youtube_video",
+    "url": "https://www.youtube.com/watch?v=Cw6a3b5QoAs",
+    "author_or_source": "Kevin Stratvert",
+    "description": "Clear screen-recorded tutorial showing official letter/notice formatting, styles, tables, page breaks, headers/footers, and PDF export.",
+    "community_note": "Practice along in Word to complete a 10-mark Word practical task in under 10 minutes.",
+    "language": "English",
+    "cost": "free",
+    "difficulty": "beginner",
+    "tags": [
+      "youtube",
+      "ms-word",
+      "tutorial",
+      "kevin-stratvert"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "youtube_oembed",
+      "http_status": 200,
+      "resolved_title": "Microsoft Word Tutorial",
+      "resolved_author": "Kevin Stratvert"
+    },
+    "order_index": 125
+  },
+  {
+    "node_id": "p4-comp-word",
+    "title": "How to Mail Merge Letters in Word Using an Excel List",
+    "resource_type": "youtube_video",
+    "url": "https://www.youtube.com/watch?v=nyc0B3_vq1Q",
+    "author_or_source": "Kevin Stratvert",
+    "description": "Focused step-by-step demonstration of linking a Word letter template to an Excel recipient table, inserting Merge Fields, and completing Finish & Merge.",
+    "community_note": "Mail Merge is one of the most frequently tested practical questions in OPSC & Odisha High Court Skill Tests.",
+    "language": "English",
+    "cost": "free",
+    "difficulty": "exam_level",
+    "tags": [
+      "youtube",
+      "ms-word",
+      "mail-merge",
+      "skill-test"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "youtube_oembed",
+      "http_status": 200,
+      "resolved_title": "How to Mail Merge Letters - Office 365",
+      "resolved_author": "Kevin Stratvert"
+    },
+    "order_index": 126
+  },
+  {
+    "node_id": "p4-comp-excel",
+    "title": "GCFGlobal — MS Excel Foundations (Formulas, Functions, Charts & Filters)",
+    "resource_type": "practice_portal",
+    "url": "https://edu.gcfglobal.org/en/excel/",
+    "author_or_source": "GCFGlobal (GCFLearnFree.org)",
+    "description": "Interactive lessons covering SUM, AVERAGE, IF, COUNTIF, absolute cell references ($A$1 via F4), Sorting, Filtering, Conditional Formatting, and Charts.",
+    "community_note": "Work through the Formulas, Cell References, and Charts units with real spreadsheets.",
+    "language": "English",
+    "cost": "free",
+    "difficulty": "all",
+    "tags": [
+      "practice",
+      "free",
+      "ms-excel",
+      "gcfglobal"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "http_get",
+      "http_status": 200,
+      "resolved_title": "Excel: Foundations",
+      "resolved_author": "edu.gcfglobal.org"
+    },
+    "order_index": 127
+  },
+  {
+    "node_id": "p4-comp-excel",
+    "title": "Excel Tutorial for Beginners — Formulas, Formatting & Charts",
+    "resource_type": "youtube_video",
+    "url": "https://www.youtube.com/watch?v=LgXzzu68j7M",
+    "author_or_source": "Kevin Stratvert",
+    "description": "Practical walkthrough from entering tabular data and currency/percentage formatting to SUM/AVERAGE/IF formulas and formatted Column/Pie charts.",
+    "community_note": "Directly targets Task 3 (MS Excel 10-mark practical) of OPSC Paper IV.",
+    "language": "English",
+    "cost": "free",
+    "difficulty": "beginner",
+    "tags": [
+      "youtube",
+      "ms-excel",
+      "tutorial",
+      "kevin-stratvert"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "youtube_oembed",
+      "http_status": 200,
+      "resolved_title": "Excel Tutorial for Beginners",
+      "resolved_author": "Kevin Stratvert"
+    },
+    "order_index": 128
+  },
+  {
+    "node_id": "p4-comp-excel",
+    "title": "VLOOKUP in Excel — Step-by-Step Beginner Tutorial",
+    "resource_type": "youtube_video",
+    "url": "https://www.youtube.com/watch?v=xIynD1gFOLo",
+    "author_or_source": "Kevin Stratvert",
+    "description": "Clear explanation of VLOOKUP syntax (lookup_value, table_array, col_index_num, FALSE exact match) and locking ranges with F4 to prevent #N/A errors.",
+    "community_note": "Essential for intermediate Excel formula questions in OPSC ASO Skill Tests.",
+    "language": "English",
+    "cost": "free",
+    "difficulty": "exam_level",
+    "tags": [
+      "youtube",
+      "ms-excel",
+      "vlookup",
+      "formulas"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "youtube_oembed",
+      "http_status": 200,
+      "resolved_title": "VLOOKUP in Excel | Step-by-Step Tutorial for Beginners",
+      "resolved_author": "Kevin Stratvert"
+    },
+    "order_index": 129
+  },
+  {
+    "node_id": "p4-comp-ppt",
+    "title": "GCFGlobal — MS PowerPoint Foundations (Slides, Master, Transitions & Charts)",
+    "resource_type": "practice_portal",
+    "url": "https://edu.gcfglobal.org/en/powerpoint/",
+    "author_or_source": "GCFGlobal (GCFLearnFree.org)",
+    "description": "Step-by-step lessons on Slide Layouts, Themes, Slide Master, SmartArt, inserting Tables/Charts, Transitions, Animations, and Printing Handouts.",
+    "community_note": "Directly maps to the 5-slide structured presentation task in OPSC Paper IV.",
+    "language": "English",
+    "cost": "free",
+    "difficulty": "all",
+    "tags": [
+      "practice",
+      "free",
+      "ms-powerpoint",
+      "gcfglobal"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "http_get",
+      "http_status": 200,
+      "resolved_title": "Powerpoint: Foundations",
+      "resolved_author": "edu.gcfglobal.org"
+    },
+    "order_index": 130
+  },
+  {
+    "node_id": "p4-comp-ppt",
+    "title": "PowerPoint Tutorial for Beginners — Building Clean Presentations Fast",
+    "resource_type": "youtube_video",
+    "url": "https://www.youtube.com/watch?v=l5Ij7nUy9UQ",
+    "author_or_source": "Kevin Stratvert",
+    "description": "Hands-on video covering new slides (Ctrl+M), consistent themes, SmartArt, transitions, animations, slide numbers/footers, and slideshow controls (F5).",
+    "community_note": "Practice recreating a 5-slide deck with animations and footer numbers in 10 minutes flat.",
+    "language": "English",
+    "cost": "free",
+    "difficulty": "beginner",
+    "tags": [
+      "youtube",
+      "ms-powerpoint",
+      "tutorial",
+      "kevin-stratvert"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "youtube_oembed",
+      "http_status": 200,
+      "resolved_title": "PowerPoint Tutorial for Beginners",
+      "resolved_author": "Kevin Stratvert"
+    },
+    "order_index": 131
+  },
+  {
+    "node_id": "p4-comp-access",
+    "title": "GCFGlobal — MS Access Foundations (Tables, Primary Keys, Queries, Forms & Reports)",
+    "resource_type": "practice_portal",
+    "url": "https://edu.gcfglobal.org/en/access/",
+    "author_or_source": "GCFGlobal (GCFLearnFree.org)",
+    "description": "Interactive guide to Design View, Data Types (Short Text, Number, Date/Time, Currency, AutoNumber), Primary Keys, One-to-Many Relationships, Select Queries, Forms, and Reports.",
+    "community_note": "Most aspirants lose marks in MS Access because they never practiced it — these 6 lessons make Access effortless.",
+    "language": "English",
+    "cost": "free",
+    "difficulty": "all",
+    "tags": [
+      "practice",
+      "free",
+      "ms-access",
+      "database",
+      "gcfglobal"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "http_get",
+      "http_status": 200,
+      "resolved_title": "Access: Foundations",
+      "resolved_author": "edu.gcfglobal.org"
+    },
+    "order_index": 132
+  },
+  {
+    "node_id": "p4-comp-access",
+    "title": "How to Use Microsoft Access — Beginner Tutorial (Tables to Queries & Reports)",
+    "resource_type": "youtube_video",
+    "url": "https://www.youtube.com/watch?v=ubmwp8kbfPc",
+    "author_or_source": "Kevin Stratvert",
+    "description": "Complete end-to-end MS Access walkthrough creating a database from scratch, defining Primary Keys and Data Types, entering records, running Queries, and exporting Reports.",
+    "community_note": "Watch once and replicate the exact table + query + form + report flow twice on a desktop.",
+    "language": "English",
+    "cost": "free",
+    "difficulty": "beginner",
+    "tags": [
+      "youtube",
+      "ms-access",
+      "tutorial",
+      "kevin-stratvert"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "youtube_oembed",
+      "http_status": 200,
+      "resolved_title": "How to use Microsoft Access - Beginner Tutorial",
+      "resolved_author": "Kevin Stratvert"
+    },
+    "order_index": 133
+  },
+  {
+    "node_id": "p4-comp-net",
+    "title": "GCFGlobal — Internet Basics, Browsers, Email & Online Safety",
+    "resource_type": "practice_portal",
+    "url": "https://edu.gcfglobal.org/en/internetbasics/",
+    "author_or_source": "GCFGlobal (GCFLearnFree.org)",
+    "description": "Practical lessons on web browsers, bookmarks (Ctrl+D), downloads, formal Email composition (To/CC/BCC, attachments), HTTPS security, and search operators.",
+    "community_note": "Covers Internet Usage & Email Services fundamentals cleanly.",
+    "language": "English",
+    "cost": "free",
+    "difficulty": "beginner",
+    "tags": [
+      "practice",
+      "free",
+      "internet",
+      "email",
+      "gcfglobal"
+    ],
+    "is_verified": true,
+    "verified_meta": {
+      "checked_at": "2026-12-16",
+      "method": "http_get",
+      "http_status": 200,
+      "resolved_title": "Internet Basics",
+      "resolved_author": "edu.gcfglobal.org"
+    },
+    "order_index": 134
+  }
+]

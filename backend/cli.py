@@ -17,6 +17,7 @@ from backend.models import (
     SourceProfile,
     StudyPlan,
     StudyPlanDay,
+    StudyResource,
     SyllabusNode,
 )
 from backend.seed import load_seed
@@ -61,6 +62,7 @@ def _cmd_stats(_args: argparse.Namespace) -> int:
         ("study_plans", StudyPlan),
         ("study_plan_days", StudyPlanDay),
         ("source_profiles", SourceProfile),
+        ("study_resources", StudyResource),
     ]
     with SessionLocal() as db:
         for name, model in tables:

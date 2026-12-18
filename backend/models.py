@@ -214,3 +214,40 @@ class SourceProfile(Base):
     )
     is_current_affairs: Mapped[bool] = mapped_column(Boolean, default=True, nullable=False)
     enabled: Mapped[bool] = mapped_column(Boolean, default=True, nullable=False)
+
+
+class StudyResource(Base):
+    __tablename__ = "study_resources"
+    __table_args__ = (
+        UniqueConstraint("exam_id", "content_hash", name="uq_study_resources_exam_hash"),
+        Index("ix_study_resources_exam_node", "exam_id", "node_id"),
+    )
+
+    id: Mapped[int] = mapped_column(Integer, primary_key=True, autoincrement=True)
+    exam_id: Mapped[str] = mapped_column(
+        String(64), ForeignKey("exams.id", ondelete="CASCADE"), nullable=False
+    )
+    node_id: Mapped[str] = mapped_column(
+        String(128), ForeignKey("syllabus_nodes.id", ondelete="CASCADE"), nullable=False
+    )
+    paper_code: Mapped[Optional[str]] = mapped_column(String(32), nullable=True, index=True)
+    title: Mapped[str] = mapped_column(String(300), nullable=False)
+    resource_type: Mapped[str] = mapped_column(String(32), nullable=False)
+    url: Mapped[Optional[str]] = mapped_column(String(1024), nullable=True)
+    author_or_source: Mapped[str] = mapped_column(String(200), default="", nullable=False)
+    description: Mapped[str] = mapped_column(Text, default="", nullable=False)
+    community_note: Mapped[Optional[str]] = mapped_column(Text, nullable=True)
+    language: Mapped[str] = mapped_column(String(24), default="English", nullable=False)
+    cost: Mapped[str] = mapped_column(String(16), default="free", nullable=False)
+    difficulty: Mapped[str] = mapped_column(String(16), default="all", nullable=False)
+    tags_json: Mapped[list[str]] = mapped_column(JSON, default=list, nullable=False)
+    is_curated: Mapped[bool] = mapped_column(Boolean, default=False, nullable=False)
+    is_verified: Mapped[bool] = mapped_column(Boolean, default=False, nullable=False)
+    verified_meta_json: Mapped[Optional[dict[str, Any]]] = mapped_column(JSON, nullable=True)
+    is_bookmarked: Mapped[bool] = mapped_column(Boolean, default=False, nullable=False)
+    is_completed: Mapped[bool] = mapped_column(Boolean, default=False, nullable=False)
+    user_notes: Mapped[str] = mapped_column(Text, default="", nullable=False)
+    user_rating: Mapped[Optional[int]] = mapped_column(Integer, nullable=True)
+    order_index: Mapped[int] = mapped_column(Integer, default=100, nullable=False)
+    content_hash: Mapped[str] = mapped_column(String(64), nullable=False)
+    created_at: Mapped[datetime] = mapped_column(UTCDateTime, default=now_utc, nullable=False)

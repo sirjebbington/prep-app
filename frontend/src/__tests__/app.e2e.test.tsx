@@ -20,6 +20,8 @@ interface MockServerState {
   mockSubmissions: number;
   inboxPending: Array<Record<string, unknown>>;
   bulkActions: Array<{ ids: string[]; action: string }>;
+  resources: Array<Record<string, unknown>>;
+  urlChecksReceived: string[];
   csrfViolations: number;
 }
 
@@ -612,6 +614,90 @@ function installStatefulMockApi(state: MockServerState) {
     if (path === '/api/admin/sources') {
       return jsonRes([]);
     }
+    if (path === '/api/resources' && method === 'GET') {
+      const items = state.resources;
+      return jsonRes({
+        items,
+        counts: {
+          total: items.length,
+          curated_verified: items.filter((r) => r.is_curated && r.is_verified).length,
+          user_added: items.filter((r) => !r.is_curated).length,
+          bookmarked: items.filter((r) => r.is_bookmarked).length,
+          completed: items.filter((r) => r.is_completed).length,
+          by_paper: { paper_1: 1, paper_3: 1 },
+          by_type: {},
+        },
+      });
+    }
+    if (path === '/api/resources/check-url' && method === 'POST') {
+      state.urlChecksReceived.push(String(body.url));
+      return jsonRes({
+        url: body.url,
+        reachable: true,
+        http_status: 200,
+        detected_type: 'youtube_video',
+        suggested_title: 'Odisha Geography Rivers Quick Revision',
+        suggested_author: 'OPSC StudyIQ',
+        verified_meta: {
+          checked_at: todayIso,
+          method: 'youtube_oembed',
+          http_status: 200,
+          resolved_title: 'Odisha Geography Rivers Quick Revision',
+          resolved_author: 'OPSC StudyIQ',
+        },
+        note: 'Verified live public YouTube resource via YouTube oEmbed.',
+      });
+    }
+    if (path === '/api/resources' && method === 'POST') {
+      const nextId = 500 + state.resources.length + 1;
+      const created = {
+        id: nextId,
+        exam_id: 'opsc-aso',
+        node_id: body.node_id,
+        node_level: 'topic',
+        node_title: 'Fundamental Rights, DPSP & Fundamental Duties',
+        node_title_local: null,
+        subject_id: 'opsc-aso:p1-polity',
+        subject_title: 'Indian Constitution',
+        paper_code: 'paper_1',
+        title: body.title,
+        resource_type: body.resource_type,
+        url: body.url ?? null,
+        author_or_source: body.author_or_source ?? '',
+        description: body.description ?? '',
+        community_note: null,
+        language: body.language ?? 'English',
+        cost: body.cost ?? 'free',
+        difficulty: body.difficulty ?? 'all',
+        tags: body.tags ?? [],
+        is_curated: false,
+        is_verified: Boolean(body.verify_url_now),
+        verified_meta: body.verify_url_now
+          ? { checked_at: todayIso, method: 'youtube_oembed', http_status: 200 }
+          : null,
+        is_bookmarked: Boolean(body.is_bookmarked),
+        is_completed: false,
+        user_notes: body.user_notes ?? '',
+        user_rating: body.user_rating ?? null,
+        is_direct_match: true,
+        order_index: 500,
+        created_at: new Date().toISOString(),
+      };
+      state.resources.unshift(created);
+      return jsonRes(created, 201);
+    }
+    if (/^\/api\/resources\/\d+$/.test(path) && method === 'PATCH') {
+      const id = Number(path.split('/').pop());
+      const target = state.resources.find((r) => r.id === id);
+      if (!target) return jsonRes({ detail: 'Not found' }, 404);
+      Object.assign(target, body);
+      return jsonRes(target);
+    }
+    if (/^\/api\/resources\/\d+$/.test(path) && method === 'DELETE') {
+      const id = Number(path.split('/').pop());
+      state.resources = state.resources.filter((r) => r.id !== id);
+      return jsonRes({ deleted: true, id });
+    }
 
     return jsonRes({ detail: `Unhandled mock path ${method} ${path}` }, 404);
   });
@@ -655,6 +741,83 @@ describe('OPSC ASO Exam Prep PWA — Frontend End-to-End Tests', () => {
         },
       ],
       bulkActions: [],
+      resources: [
+        {
+          id: 101,
+          exam_id: 'opsc-aso',
+          node_id: 'opsc-aso:p1-polity',
+          node_level: 'subject',
+          node_title: 'Indian Constitution',
+          node_title_local: null,
+          subject_id: 'opsc-aso:p1-polity',
+          subject_title: 'Indian Constitution',
+          paper_code: 'paper_1',
+          title: 'Indian Polity Complete Playlist — Bookstawa',
+          resource_type: 'youtube_playlist',
+          url: 'https://www.youtube.com/playlist?list=PLZfz5K8XpMW2mGIuerMSMDc5LjeoAABjN',
+          author_or_source: 'Bookstawa',
+          description: 'Visual animated playlist covering Preamble, FR, DPSP, Parliament & Judiciary.',
+          community_note: 'Top Reddit pick alongside M. Laxmikanth.',
+          language: 'Bilingual',
+          cost: 'free',
+          difficulty: 'all',
+          tags: ['polity'],
+          is_curated: true,
+          is_verified: true,
+          verified_meta: {
+            checked_at: '2026-12-16',
+            method: 'youtube_oembed',
+            http_status: 200,
+            resolved_title: 'Indian Polity for UPSC | Bookstawa',
+            resolved_author: 'Bookstawa',
+          },
+          is_bookmarked: false,
+          is_completed: false,
+          user_notes: '',
+          user_rating: null,
+          is_direct_match: true,
+          order_index: 1,
+          created_at: new Date().toISOString(),
+        },
+        {
+          id: 102,
+          exam_id: 'opsc-aso',
+          node_id: 'opsc-aso:p3-odia',
+          node_level: 'subject',
+          node_title: 'Odia Language',
+          node_title_local: 'ଓଡ଼ିଆ ବ୍ୟାକରଣ',
+          subject_id: 'opsc-aso:p3-odia',
+          subject_title: 'Odia Language',
+          paper_code: 'paper_3',
+          title: 'ଓଡ଼ିଆ ବ୍ୟାକରଣ Master Video — Laxmidhar Sir',
+          resource_type: 'youtube_video',
+          url: 'https://www.youtube.com/watch?v=K7Zg33J0xfM',
+          author_or_source: 'Laxmidhar Sir',
+          description: 'Single-video Odia Grammar revision with 500+ questions.',
+          community_note: 'Consensus Odisha exam marathon.',
+          language: 'Odia',
+          cost: 'free',
+          difficulty: 'all',
+          tags: ['odia'],
+          is_curated: true,
+          is_verified: true,
+          verified_meta: {
+            checked_at: '2026-12-16',
+            method: 'youtube_oembed',
+            http_status: 200,
+            resolved_title: 'Odia Grammar Master Video',
+            resolved_author: 'Laxmidhar Sir',
+          },
+          is_bookmarked: false,
+          is_completed: false,
+          user_notes: '',
+          user_rating: null,
+          is_direct_match: true,
+          order_index: 2,
+          created_at: new Date().toISOString(),
+        },
+      ],
+      urlChecksReceived: [],
       csrfViolations: 0,
     };
     fetchSpy = installStatefulMockApi(state);
@@ -802,6 +965,62 @@ describe('OPSC ASO Exam Prep PWA — Frontend End-to-End Tests', () => {
       expect(state.bulkActions).toHaveLength(1);
       expect(state.bulkActions[0]).toEqual({ ids: ['pending-card-1'], action: 'approve' });
     });
+    expect(state.csrfViolations).toBe(0);
+  });
+
+  it('browses Verified Resource Hub, inspects Verification InfoTip, auto-fills via Check URL, saves, annotates, and deletes a custom resource', async () => {
+    const user = userEvent.setup();
+    state.role = 'learner';
+    renderApp('/resources?node=opsc-aso:p1-polity-fr');
+
+    // Curated parent-subject resource appears via subject-wide inheritance
+    expect(await screen.findByText(/Verified Resource Hub/i)).toBeInTheDocument();
+    expect(await screen.findByText(/Indian Polity Complete Playlist — Bookstawa/i)).toBeInTheDocument();
+    expect(screen.getByText(/^Subject-Wide Core$/)).toBeInTheDocument();
+
+    // Open Verification Evidence InfoTip ("i")
+    const verifyInfoBtn = screen.getAllByRole('button', { name: /Info: Verification Evidence/i })[0];
+    await user.click(verifyInfoBtn);
+    expect(screen.getByRole('tooltip')).toHaveTextContent(/YouTube oEmbed API \(HTTP 200\)/i);
+    await user.keyboard('{Escape}');
+
+    // Open "+ Add My Resource" modal, paste YouTube URL, run Verify & Auto-Fill
+    await user.click(screen.getByRole('button', { name: /\+ Add My Resource/i }));
+    const dialog = await screen.findByRole('dialog');
+    const urlInput = within(dialog).getByLabelText(/Resource Link \/ URL/i);
+    await user.type(urlInput, 'https://www.youtube.com/watch?v=ekGc1SYdXHg');
+    await user.click(within(dialog).getByRole('button', { name: /^Verify & Auto-Fill$/i }));
+
+    expect(await within(dialog).findByText(/Link Verified/i)).toBeInTheDocument();
+    expect(within(dialog).getByLabelText(/Resource Title/i)).toHaveValue(
+      'Odisha Geography Rivers Quick Revision'
+    );
+    expect(state.urlChecksReceived).toContain('https://www.youtube.com/watch?v=ekGc1SYdXHg');
+
+    // Add personal note, bookmark immediately, and submit
+    await user.type(
+      within(dialog).getByLabelText(/My Personal Notes/i),
+      'Watch from 12:00 for Mahanadi tributaries'
+    );
+    await user.click(within(dialog).getByLabelText(/Pin to Saved/i));
+    await user.click(within(dialog).getByRole('button', { name: /^Save Resource$/i }));
+
+    // Custom resource renders with "My Resource" badge and saved note
+    expect(
+      await screen.findByRole('heading', { name: /Odisha Geography Rivers Quick Revision/i })
+    ).toBeInTheDocument();
+    expect(screen.getByText(/^My Resource$/)).toBeInTheDocument();
+    expect(screen.getByText(/Watch from 12:00 for Mahanadi tributaries/i)).toBeInTheDocument();
+
+    // Delete the custom resource
+    await user.click(screen.getByRole('button', { name: /^Delete$/i }));
+    await user.click(screen.getByRole('button', { name: /^Confirm Delete$/i }));
+    await waitFor(() => {
+      expect(
+        screen.queryByRole('heading', { name: /Odisha Geography Rivers Quick Revision/i })
+      ).not.toBeInTheDocument();
+    });
+    expect(screen.getByText(/Resource deleted/i)).toBeInTheDocument();
     expect(state.csrfViolations).toBe(0);
   });
 });

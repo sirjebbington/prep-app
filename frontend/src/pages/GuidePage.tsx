@@ -638,7 +638,11 @@ export function GuidePage() {
                         )}
                       </div>
                       <div className="text-xs text-stone-500 dark:text-stone-400 mt-0.5">
-                        {paper.card_count} cards · {paper.pyq_count} PYQs · Mastery{' '}
+                        {paper.card_count} cards · {paper.pyq_count} PYQs
+                        {typeof paper.resource_count === 'number' && paper.resource_count > 0
+                          ? ` · ${paper.resource_count} resources`
+                          : ''}{' '}
+                        · Mastery{' '}
                         <strong className="text-teal-700 dark:text-teal-400">
                           {paper.mastery_pct}%
                         </strong>
@@ -697,7 +701,11 @@ export function GuidePage() {
                                 </div>
                                 <div className="text-[11px] text-stone-500 dark:text-stone-400">
                                   {subj.children.length} topics · {subj.card_count} cards ·{' '}
-                                  {subj.pyq_count} PYQs · {subj.mastery_pct}% mastered
+                                  {subj.pyq_count} PYQs
+                                  {typeof subj.resource_count === 'number' && subj.resource_count > 0
+                                    ? ` · ${subj.resource_count} resources`
+                                    : ''}{' '}
+                                  · {subj.mastery_pct}% mastered
                                 </div>
                               </div>
                               <svg
@@ -765,7 +773,7 @@ export function GuidePage() {
                                         </div>
                                       </div>
 
-                                      <div className="flex items-center gap-2 shrink-0">
+                                      <div className="flex flex-wrap items-center gap-2 shrink-0">
                                         <Link
                                           to={`/cards?mode=all&topic=${encodeURIComponent(topic.id)}`}
                                           className="px-2.5 py-1.5 rounded-lg text-xs font-semibold bg-teal-50 dark:bg-teal-950/60 text-teal-800 dark:text-teal-300 hover:bg-teal-100 dark:hover:bg-teal-900/60"
@@ -777,6 +785,12 @@ export function GuidePage() {
                                           className="px-2.5 py-1.5 rounded-lg text-xs font-semibold bg-stone-100 dark:bg-stone-800 text-stone-700 dark:text-stone-200 hover:bg-stone-200 dark:hover:bg-stone-700"
                                         >
                                           PYQs
+                                        </Link>
+                                        <Link
+                                          to={`/resources?node=${encodeURIComponent(topic.id)}`}
+                                          className="px-2.5 py-1.5 rounded-lg text-xs font-semibold bg-amber-50 dark:bg-amber-950/60 text-amber-800 dark:text-amber-300 hover:bg-amber-100 dark:hover:bg-amber-900/60"
+                                        >
+                                          Resources
                                         </Link>
                                       </div>
                                     </div>
@@ -814,9 +828,17 @@ export function GuidePage() {
       <div id="section-booklist" className="grid grid-cols-1 lg:grid-cols-2 gap-5 items-start">
         {booklist.length > 0 && (
           <section className="rounded-2xl bg-white dark:bg-stone-900 border border-stone-200/90 dark:border-stone-800 p-5 sm:p-6 space-y-4 shadow-sm">
-            <h2 className="text-lg font-bold text-stone-900 dark:text-stone-100">
-              Recommended Booklist
-            </h2>
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <h2 className="text-lg font-bold text-stone-900 dark:text-stone-100">
+                Recommended Booklist
+              </h2>
+              <Link
+                to="/resources"
+                className="inline-flex items-center gap-1 px-3 py-1.5 rounded-xl text-xs font-semibold bg-teal-700 hover:bg-teal-800 text-white transition-colors"
+              >
+                <span>Open Verified Resource Hub →</span>
+              </Link>
+            </div>
             <div className="space-y-4">
               {booklist.map((group) => (
                 <div key={group.paper_code} className="space-y-2">

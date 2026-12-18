@@ -7,7 +7,7 @@ from typing import Any
 from sqlalchemy import select
 from sqlalchemy.orm import Session
 
-from backend.models import Card, Exam, Pyq, SourceProfile, SyllabusNode
+from backend.models import Card, Exam, Pyq, SourceProfile, StudyResource, SyllabusNode
 from backend.utils import content_hash
 
 
@@ -35,6 +35,11 @@ def _load_seed_dict(data_or_path: dict[str, Any] | str | Path) -> dict[str, Any]
             pyqs_path = base_dir / includes["pyqs"]
             with pyqs_path.open("r", encoding="utf-8") as fh:
                 data["pyqs"] = json.load(fh)
+        if "resources" in includes and "resources" not in data:
+            res_path = base_dir / includes["resources"]
+            if res_path.exists():
+                with res_path.open("r", encoding="utf-8") as fh:
+                    data["resources"] = json.load(fh)
         if "prep_guide_markdown_file" in includes:
             guide_path = base_dir / includes["prep_guide_markdown_file"]
             with guide_path.open("r", encoding="utf-8") as fh:
@@ -143,9 +148,11 @@ def load_seed(db: Session, data_or_path: dict[str, Any] | str | Path) -> dict[st
     syllabus_count = _upsert_syllabus_nodes(db, exam_id, data.get("syllabus") or [])
     db.flush()
 
-    valid_node_ids = set(
-        db.execute(select(SyllabusNode.id).where(SyllabusNode.exam_id == exam_id)).scalars().all()
+    all_nodes = list(
+        db.execute(select(SyllabusNode).where(SyllabusNode.exam_id == exam_id)).scalars().all()
     )
+    nodes_by_id = {n.id: n for n in all_nodes}
+    valid_node_ids = set(nodes_by_id.keys())
 
     unknown_topics: set[str] = set()
 
@@ -161,6 +168,7 @@ def load_seed(db: Session, data_or_path: dict[str, Any] | str | Path) -> dict[st
     cards_in = data.get("cards") or []
     pyqs_in = data.get("pyqs") or []
     sources_in = data.get("source_profiles") or []
+    resources_in = data.get("resources") or []
 
     resolved_card_topics: list[str] = []
     for c in cards_in:
@@ -174,6 +182,13 @@ def load_seed(db: Session, data_or_path: dict[str, Any] | str | Path) -> dict[st
     resolved_src_topics: list[str | None] = [
         _resolve_topic(s.get("default_topic_id")) for s in sources_in
     ]
+    resolved_res_nodes: list[str] = []
+    for res in resources_in:
+        nid = _resolve_topic(res.get("node_id") or res.get("topic_id"))
+        if nid is None:
+            unknown_topics.add(str(res.get("node_id") or res.get("topic_id")))
+        else:
+            resolved_res_nodes.append(nid)
 
     if unknown_topics:
         db.rollback()
@@ -301,6 +316,66 @@ def load_seed(db: Session, data_or_path: dict[str, Any] | str | Path) -> dict[st
             row.enabled = bool(s.get("enabled", True))
         sources_upserted += 1
 
+    existing_resources = {
+        r.content_hash: r
+        for r in db.execute(
+            select(StudyResource).where(StudyResource.exam_id == exam_id)
+        )
+        .scalars()
+        .all()
+    }
+    resources_upserted = 0
+    for idx, (res, node_id) in enumerate(zip(resources_in, resolved_res_nodes)):
+        rtype = str(res["resource_type"])
+        title = str(res["title"]).strip()
+        url_val = str(res["url"]).strip() if res.get("url") else None
+        key_part = (url_val or title).strip().lower()
+        ch = content_hash("curated", node_id, rtype, key_part)
+        node_obj = nodes_by_id.get(node_id)
+        paper_code = res.get("paper_code") or (node_obj.paper_code if node_obj else None)
+        row = existing_resources.get(ch)
+        if row is None:
+            row = StudyResource(
+                exam_id=exam_id,
+                node_id=node_id,
+                paper_code=paper_code,
+                title=title,
+                resource_type=rtype,
+                url=url_val,
+                author_or_source=str(res.get("author_or_source") or ""),
+                description=str(res.get("description") or ""),
+                community_note=res.get("community_note"),
+                language=str(res.get("language") or "English"),
+                cost=str(res.get("cost") or "free"),
+                difficulty=str(res.get("difficulty") or "all"),
+                tags_json=list(res.get("tags") or []),
+                is_curated=True,
+                is_verified=bool(res.get("is_verified", True)),
+                verified_meta_json=res.get("verified_meta"),
+                order_index=int(res.get("order_index", idx)),
+                content_hash=ch,
+            )
+            db.add(row)
+            existing_resources[ch] = row
+        else:
+            row.node_id = node_id
+            row.paper_code = paper_code
+            row.title = title
+            row.resource_type = rtype
+            row.url = url_val
+            row.author_or_source = str(res.get("author_or_source") or "")
+            row.description = str(res.get("description") or "")
+            row.community_note = res.get("community_note")
+            row.language = str(res.get("language") or "English")
+            row.cost = str(res.get("cost") or "free")
+            row.difficulty = str(res.get("difficulty") or "all")
+            row.tags_json = list(res.get("tags") or [])
+            row.is_curated = True
+            row.is_verified = bool(res.get("is_verified", True))
+            row.verified_meta_json = res.get("verified_meta")
+            row.order_index = int(res.get("order_index", idx))
+        resources_upserted += 1
+
     db.commit()
     return {
         "exams": 1,
@@ -308,4 +383,5 @@ def load_seed(db: Session, data_or_path: dict[str, Any] | str | Path) -> dict[st
         "cards": cards_upserted,
         "pyqs": pyqs_upserted,
         "source_profiles": sources_upserted,
+        "study_resources": resources_upserted,
     }

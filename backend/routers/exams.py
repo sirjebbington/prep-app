@@ -8,7 +8,7 @@ from sqlalchemy import select
 from sqlalchemy.orm import Session
 
 from backend.db import get_db
-from backend.models import Card, Exam, Pyq, SyllabusNode
+from backend.models import Card, Exam, Pyq, StudyResource, SyllabusNode
 from backend.schemas import ExamDetailOut, ExamSummaryOut, SyllabusTreeNodeOut
 from backend.security import require_user
 from backend.services.stats import topic_mastery_map
@@ -84,6 +84,10 @@ def get_syllabus(
         .all()
     )
     pyqs = list(db.execute(select(Pyq).where(Pyq.exam_id == exam.id)).scalars().all())
+    StudyResource.__table__.create(bind=db.get_bind(), checkfirst=True)
+    resources = list(
+        db.execute(select(StudyResource).where(StudyResource.exam_id == exam.id)).scalars().all()
+    )
 
     card_counts: dict[str, int] = defaultdict(int)
     for c in cards:
@@ -93,6 +97,11 @@ def get_syllabus(
     for p in pyqs:
         if p.topic_id:
             pyq_counts[p.topic_id] += 1
+
+    resource_counts: dict[str, int] = defaultdict(int)
+    for r in resources:
+        if r.node_id:
+            resource_counts[r.node_id] += 1
 
     mastery = topic_mastery_map(cards)
     children_map: dict[str | None, list[SyllabusNode]] = defaultdict(list)
@@ -104,6 +113,7 @@ def get_syllabus(
         built_children: list[SyllabusTreeNodeOut] = []
         total_cards = card_counts.get(node.id, 0)
         total_pyqs = pyq_counts.get(node.id, 0)
+        total_resources = resource_counts.get(node.id, 0)
         mastered_weighted = mastery.get(node.id, 0.0) * card_counts.get(node.id, 0)
 
         for ch in child_nodes:
@@ -111,6 +121,7 @@ def get_syllabus(
             built_children.append(ch_out)
             total_cards += ch_cards
             total_pyqs += ch_out.pyq_count
+            total_resources += ch_out.resource_count
             mastered_weighted += ch_mastered_weighted
 
         node_mastery = (
@@ -130,6 +141,7 @@ def get_syllabus(
             paper_code=node.paper_code,
             card_count=total_cards,
             pyq_count=total_pyqs,
+            resource_count=total_resources,
             mastery_pct=node_mastery,
             children=built_children,
         )

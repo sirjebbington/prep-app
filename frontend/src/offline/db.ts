@@ -1,7 +1,7 @@
 import { openDB, type DBSchema, type IDBPDatabase } from 'idb';
 import type { BatchReviewItemIn, PlanDayPatchIn } from '../api/types';
 
-export type KvKey = 'dueSnapshot' | 'todayPlan' | 'activeExam';
+export type KvKey = 'dueSnapshot' | 'todayPlan' | 'activeExam' | 'resourcesSnapshot';
 
 export type OutboxItem =
   | {
