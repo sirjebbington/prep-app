@@ -8,7 +8,10 @@ from datetime import datetime, timezone
 from typing import Any
 from urllib.parse import urljoin, urlparse
 
-import httpx
+try:
+    import httpx
+except ImportError:  # pragma: no cover - defensive guard for minimal serverless runtimes
+    httpx = None  # type: ignore[assignment]
 
 USER_AGENT = (
     "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 "
@@ -148,6 +151,18 @@ def check_resource_url(raw_url: str, timeout: float = 6.0) -> dict[str, Any]:
     url = validate_public_http_url(raw_url, resolve_dns=True)
     detected_type = detect_resource_type(url)
     today_iso = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+
+    if httpx is None:
+        return {
+            "url": url,
+            "reachable": False,
+            "http_status": None,
+            "detected_type": detected_type,
+            "suggested_title": None,
+            "suggested_author": None,
+            "verified_meta": None,
+            "note": "HTTP verification client is unavailable in this runtime — you can still save manually.",
+        }
 
     headers = {"User-Agent": USER_AGENT, "Accept-Language": "en-US,en;q=0.9"}
 

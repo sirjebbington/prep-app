@@ -34,7 +34,7 @@ def ensure_resources_table(db: Session) -> None:
     bind = db.get_bind()
     bind_key = id(bind)
     if bind_key not in _ensured_binds:
-        StudyResource.__table__.create(bind=bind, checkfirst=True)
+        StudyResource.__table__.create(bind=db.connection(), checkfirst=True)
         _ensured_binds.add(bind_key)
 
 

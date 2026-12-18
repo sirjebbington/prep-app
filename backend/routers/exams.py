@@ -84,7 +84,9 @@ def get_syllabus(
         .all()
     )
     pyqs = list(db.execute(select(Pyq).where(Pyq.exam_id == exam.id)).scalars().all())
-    StudyResource.__table__.create(bind=db.get_bind(), checkfirst=True)
+    from backend.routers.resources import ensure_resources_table
+
+    ensure_resources_table(db)
     resources = list(
         db.execute(select(StudyResource).where(StudyResource.exam_id == exam.id)).scalars().all()
     )

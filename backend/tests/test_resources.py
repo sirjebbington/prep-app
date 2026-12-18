@@ -231,3 +231,42 @@ def test_check_url_ssrf_guard_and_oembed_autofill(learner_client: TestClient) ->
         assert body["suggested_title"] == "OPSC ASO Odia Grammar Marathon"
         assert body["suggested_author"] == "Laxmidhar Sir"
         assert body["verified_meta"]["method"] == "youtube_oembed"
+
+
+def test_production_requirements_cover_all_top_level_backend_imports() -> None:
+    """Prevent Vercel FUNCTION_INVOCATION_FAILED from missing packages in root requirements.txt."""
+    import ast
+    import re
+    import sys
+
+    repo_root = Path(__file__).resolve().parent.parent.parent
+    req_lines = (repo_root / "requirements.txt").read_text(encoding="utf-8").splitlines()
+    declared = set()
+    for line in req_lines:
+        clean = line.strip()
+        if not clean or clean.startswith("#"):
+            continue
+        pkg = re.split(r"[<>=!~;\[\s]", clean, maxsplit=1)[0].lower().replace("-", "_")
+        if pkg:
+            declared.add(pkg)
+
+    stdlib = sys.stdlib_module_names
+    missing: list[str] = []
+    scan_files = list((repo_root / "api").rglob("*.py")) + [
+        p for p in (repo_root / "backend").rglob("*.py") if "tests" not in p.parts
+    ]
+    for path in scan_files:
+        tree = ast.parse(path.read_text(encoding="utf-8"), filename=str(path))
+        # Inspect top-level module statements (import-time cold-start dependencies)
+        for node in tree.body:
+            if isinstance(node, ast.Import):
+                for alias in node.names:
+                    top = alias.name.split(".")[0].lower()
+                    if top not in stdlib and top != "backend" and top not in declared:
+                        missing.append(f"{top} (in {path.relative_to(repo_root)})")
+            elif isinstance(node, ast.ImportFrom) and node.level == 0 and node.module:
+                top = node.module.split(".")[0].lower()
+                if top not in stdlib and top != "backend" and top not in declared:
+                    missing.append(f"{top} (in {path.relative_to(repo_root)})")
+
+    assert missing == [], f"Missing production dependencies in requirements.txt: {missing}"
